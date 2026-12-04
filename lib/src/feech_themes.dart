@@ -5,21 +5,16 @@ import "models/theme/app_spacing.dart";
 import "models/theme/app_theme.dart";
 
 class FeechThemes {
-  static ThemeData theme(ColorScheme colorScheme, {
-    String fontFamily = "Creepster",
+  static ThemeData buildThemeData(
+    ColorScheme colorScheme, {
+    String? fontFamily,
   }) {
     final tempThemeData = ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
       fontFamily: fontFamily,
       extensions: [
-        const AppSpacing(xxs: 4,
-            xs: 8,
-            s: 12,
-            m: 16,
-            l: 24,
-            xl: 32,
-            xxl: 48),
+        const AppSpacing(xxs: 4, xs: 8, s: 12, m: 16, l: 24, xl: 32, xxl: 48),
         const AppMotion(
           fast: Duration(milliseconds: 100),
           normal: Duration(milliseconds: 200),
@@ -818,72 +813,102 @@ class FeechThemes {
 
   static final appThemeBlackMythWukong = AppTheme(
     name: "Black Myth: Wukong",
-    lightThemeData: theme(blackMythWukongLightScheme()),
-    darkThemeData: theme(blackMythWukongDarkScheme()),
+    lightThemeData: buildThemeData(
+      blackMythWukongLightScheme(),
+      fontFamily: "HYBlackMythU",
+    ),
+    darkThemeData: buildThemeData(
+      blackMythWukongDarkScheme(),
+      fontFamily: "HYBlackMythU",
+    ),
   );
   static final appThemeBrisbaneOlympic = AppTheme(
     name: "Brisbane Olympic",
-    lightThemeData: theme(brisbaneOlympicLightScheme()),
-    darkThemeData: theme(brisbaneOlympicDarkScheme()),
+    lightThemeData: buildThemeData(brisbaneOlympicLightScheme()),
+    darkThemeData: buildThemeData(brisbaneOlympicDarkScheme()),
   );
   static final appThemeChinesePaladin1 = AppTheme(
     name: "Chinese Paladin 1",
-    lightThemeData: theme(chinesePaladin1LightScheme()),
-    darkThemeData: theme(chinesePaladin1DarkScheme()),
+    lightThemeData: buildThemeData(chinesePaladin1LightScheme()),
+    darkThemeData: buildThemeData(chinesePaladin1DarkScheme()),
   );
   static final appThemeChristmas = AppTheme(
     name: "Christmas",
-    lightThemeData: theme(christmasLightScheme()),
-    darkThemeData: theme(christmasDarkScheme()),
+    lightThemeData: buildThemeData(christmasLightScheme()),
+    darkThemeData: buildThemeData(christmasDarkScheme()),
   );
   static final appThemeChronoTrigger = AppTheme(
     name: "Chrono Trigger",
-    lightThemeData: theme(chronoTriggerLightScheme()),
-    darkThemeData: theme(chronoTriggerDarkScheme()),
+    lightThemeData: buildThemeData(
+      chronoTriggerLightScheme(),
+      fontFamily: "ChronoType",
+    ),
+    darkThemeData: buildThemeData(
+      chronoTriggerDarkScheme(),
+      fontFamily: "ChronoType",
+    ),
   );
   static final appThemeFinalFantasy6 = AppTheme(
     name: "Final Fantasy 6",
-    lightThemeData: theme(finalFantasy6LightScheme()),
-    darkThemeData: theme(finalFantasy6DarkScheme()),
+    lightThemeData: buildThemeData(finalFantasy6LightScheme()),
+    darkThemeData: buildThemeData(finalFantasy6DarkScheme()),
   );
   static final appThemeFriends = AppTheme(
     name: "Friends",
-    lightThemeData: theme(friendsLightScheme()),
-    darkThemeData: theme(friendsDarkScheme()),
+    lightThemeData: buildThemeData(friendsLightScheme(), fontFamily: "GabrWFF"),
+    darkThemeData: buildThemeData(friendsDarkScheme(), fontFamily: "GabrWFF"),
   );
   static final appThemeHarryPotter = AppTheme(
     name: "Harry Potter",
-    lightThemeData: theme(harryPotterLightScheme()),
-    darkThemeData: theme(harryPotterDarkScheme()),
+    lightThemeData: buildThemeData(
+      harryPotterLightScheme(),
+      fontFamily: "HarryP",
+    ),
+    darkThemeData: buildThemeData(
+      harryPotterDarkScheme(),
+      fontFamily: "HarryP",
+    ),
   );
   static final appThemeJurassicPark = AppTheme(
     name: "Jurassic Park",
-    lightThemeData: theme(jurassicParkLightScheme()),
-    darkThemeData: theme(jurassicParkDarkScheme()),
+    lightThemeData: buildThemeData(
+      jurassicParkLightScheme(),
+      fontFamily: "JurassicPark",
+    ),
+    darkThemeData: buildThemeData(
+      jurassicParkDarkScheme(),
+      fontFamily: "JurassicPark",
+    ),
   );
   static final appThemeLordOfTheRings = AppTheme(
     name: "Lord of the Rings",
-    lightThemeData: theme(lordOfTheRingsLightScheme()),
-    darkThemeData: theme(lordOfTheRingsDarkScheme()),
+    lightThemeData: buildThemeData(
+      lordOfTheRingsLightScheme(),
+      fontFamily: "Ringbearer",
+    ),
+    darkThemeData: buildThemeData(
+      lordOfTheRingsDarkScheme(),
+      fontFamily: "Ringbearer",
+    ),
   );
   static final appThemeMarioKart8 = AppTheme(
     name: "Mario Kart 8",
-    lightThemeData: theme(marioKart8LightScheme()),
-    darkThemeData: theme(marioKart8DarkScheme()),
+    lightThemeData: buildThemeData(marioKart8LightScheme()),
+    darkThemeData: buildThemeData(marioKart8DarkScheme()),
   );
   static final appThemeSimples = AppTheme(
     name: "Simples",
-    lightThemeData: theme(simplesColorScheme()),
-    darkThemeData: theme(simplesColorScheme()),
+    lightThemeData: buildThemeData(simplesColorScheme()),
+    darkThemeData: buildThemeData(simplesColorScheme()),
   );
   static final appThemeSunbreak = AppTheme(
     name: "Sunbreak",
-    lightThemeData: theme(sunbreakLightScheme()),
-    darkThemeData: theme(sunbreakDarkScheme()),
+    lightThemeData: buildThemeData(sunbreakLightScheme()),
+    darkThemeData: buildThemeData(sunbreakDarkScheme()),
   );
   static final appThemeTraditional = AppTheme(
     name: "Traditional",
-    lightThemeData: theme(lightScheme()),
-    darkThemeData: theme(darkScheme()),
+    lightThemeData: buildThemeData(lightScheme()),
+    darkThemeData: buildThemeData(darkScheme()),
   );
 }
