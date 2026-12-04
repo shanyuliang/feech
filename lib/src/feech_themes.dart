@@ -1,0 +1,991 @@
+import "dart:ui";
+
+import "package:material_ui/material_ui.dart";
+
+import "models/app_theme.dart";
+
+class MaterialTheme {
+  final TextTheme textTheme;
+
+  const MaterialTheme(this.textTheme);
+
+  static ThemeData theme(
+    ColorScheme colorScheme, {
+    String fontFamily = "Creepster",
+  }) {
+    final isDark = colorScheme.brightness == Brightness.dark;
+
+    final tempThemeData = ThemeData(
+      colorScheme: colorScheme,
+      extensions: [
+        const AppSpacing(small: 8, medium: 12, large: 24),
+        const MotionTokens(
+          fast: Duration(milliseconds: 100),
+          normal: Duration(milliseconds: 200),
+          slow: Duration(milliseconds: 300),
+        ),
+      ],
+      fontFamily: fontFamily,
+      applyElevationOverlayColor: isDark,
+      useMaterial3: true,
+    );
+    // return tempThemeData;
+    // final finalThemeData = tempThemeData.copyWith(
+    //   textTheme: tempThemeData.textTheme.apply(
+    //     fontFamily: "Creepster",
+    //   ),
+    // );
+    // final finalThemeData = tempThemeData2.copyWith(
+    //   listTileTheme: ListTileThemeData(leadingAndTrailingTextStyle: tempThemeData2.textTheme.labelSmall?.apply(fontSizeFactor: 0.8)),
+    // );
+    return tempThemeData;
+  }
+
+  static ColorScheme lightScheme() {
+    return const ColorScheme(
+      brightness: Brightness.light,
+      primary: Color(0xff006a37),
+      surfaceTint: Color(0xff006d38),
+      onPrimary: Color(0xffffffff),
+      primaryContainer: Color(0xff058647),
+      onPrimaryContainer: Color(0xfff6fff4),
+      secondary: Color(0xff41674a),
+      onSecondary: Color(0xffffffff),
+      secondaryContainer: Color(0xffbfeac6),
+      onSecondaryContainer: Color(0xff456b4e),
+      tertiary: Color(0xff2e57b3),
+      onTertiary: Color(0xffffffff),
+      tertiaryContainer: Color(0xff4b70cd),
+      onTertiaryContainer: Color(0xfffefcff),
+      error: Color(0xffba1a1a),
+      onError: Color(0xffffffff),
+      errorContainer: Color(0xffffdad6),
+      onErrorContainer: Color(0xff93000a),
+      surface: Color(0xfff5fbf2),
+      onSurface: Color(0xff171d18),
+      onSurfaceVariant: Color(0xff3e4a3f),
+      outline: Color(0xff6e7a6f),
+      outlineVariant: Color(0xffbdcabd),
+      shadow: Color(0xff000000),
+      scrim: Color(0xff000000),
+      inverseSurface: Color(0xff2c322c),
+      inversePrimary: Color(0xff71dc92),
+      primaryFixed: Color(0xff8ef9ad),
+      onPrimaryFixed: Color(0xff00210d),
+      primaryFixedDim: Color(0xff71dc92),
+      onPrimaryFixedVariant: Color(0xff005229),
+      secondaryFixed: Color(0xffc2edc9),
+      onSecondaryFixed: Color(0xff00210d),
+      secondaryFixedDim: Color(0xffa7d1ae),
+      onSecondaryFixedVariant: Color(0xff294f34),
+      tertiaryFixed: Color(0xffdae2ff),
+      onTertiaryFixed: Color(0xff001848),
+      tertiaryFixedDim: Color(0xffb2c5ff),
+      onTertiaryFixedVariant: Color(0xff0e419c),
+      surfaceDim: Color(0xffd6dcd3),
+      surfaceBright: Color(0xfff5fbf2),
+      surfaceContainerLowest: Color(0xffffffff),
+      surfaceContainerLow: Color(0xfff0f5ed),
+      surfaceContainer: Color(0xffeaf0e7),
+      surfaceContainerHigh: Color(0xffe4eae1),
+      surfaceContainerHighest: Color(0xffdee4dc),
+    );
+  }
+
+  static ColorScheme darkScheme() {
+    return const ColorScheme(
+      brightness: Brightness.dark,
+      primary: Color(0xff71dc92),
+      surfaceTint: Color(0xff71dc92),
+      onPrimary: Color(0xff00391a),
+      primaryContainer: Color(0xff37a461),
+      onPrimaryContainer: Color(0xff001f0b),
+      secondary: Color(0xffa7d1ae),
+      onSecondary: Color(0xff11371f),
+      secondaryContainer: Color(0xff294f34),
+      onSecondaryContainer: Color(0xff96bf9d),
+      tertiary: Color(0xffb2c5ff),
+      onTertiary: Color(0xff002b74),
+      tertiaryContainer: Color(0xff698dec),
+      onTertiaryContainer: Color(0xff001644),
+      error: Color(0xffffb4ab),
+      onError: Color(0xff690005),
+      errorContainer: Color(0xff93000a),
+      onErrorContainer: Color(0xffffdad6),
+      surface: Color(0xff0f1510),
+      onSurface: Color(0xffdee4dc),
+      onSurfaceVariant: Color(0xffbdcabd),
+      outline: Color(0xff889488),
+      outlineVariant: Color(0xff3e4a3f),
+      shadow: Color(0xff000000),
+      scrim: Color(0xff000000),
+      inverseSurface: Color(0xffdee4dc),
+      inversePrimary: Color(0xff006d38),
+      primaryFixed: Color(0xff8ef9ad),
+      onPrimaryFixed: Color(0xff00210d),
+      primaryFixedDim: Color(0xff71dc92),
+      onPrimaryFixedVariant: Color(0xff005229),
+      secondaryFixed: Color(0xffc2edc9),
+      onSecondaryFixed: Color(0xff00210d),
+      secondaryFixedDim: Color(0xffa7d1ae),
+      onSecondaryFixedVariant: Color(0xff294f34),
+      tertiaryFixed: Color(0xffdae2ff),
+      onTertiaryFixed: Color(0xff001848),
+      tertiaryFixedDim: Color(0xffb2c5ff),
+      onTertiaryFixedVariant: Color(0xff0e419c),
+      surfaceDim: Color(0xff0f1510),
+      surfaceBright: Color(0xff353b35),
+      surfaceContainerLowest: Color(0xff0a100b),
+      surfaceContainerLow: Color(0xff171d18),
+      surfaceContainer: Color(0xff1b211c),
+      surfaceContainerHigh: Color(0xff262b26),
+      surfaceContainerHighest: Color(0xff303630),
+    );
+  }
+
+  static ColorScheme simplesColorScheme() {
+    return const ColorScheme(
+      brightness: Brightness.light,
+      primary: Color(0xff0b60b7),
+      surfaceTint: Color(0xff063a6d),
+      onPrimary: Color(0xffffffff),
+      primaryContainer: Color(0xffe7f0fb),
+      onPrimaryContainer: Color(0xff042649),
+      secondary: Color(0xff0f58ab),
+      onSecondary: Color(0xffffffff),
+      secondaryContainer: Color(0xffe8f3ff),
+      onSecondaryContainer: Color(0xff00458d),
+      tertiary: Color(0xff0f8a28),
+      onTertiary: Color(0xffffffff),
+      tertiaryContainer: Color(0xffe7f3ea),
+      onTertiaryContainer: Color(0xff0b611c),
+      error: Color(0xffd2202f),
+      onError: Color(0xffffffff),
+      errorContainer: Color(0xfffbe4e6),
+      onErrorContainer: Color(0xffa41925),
+      surface: Color(0xffffffff),
+      onSurface: Color(0xff25130e),
+      onSurfaceVariant: Color(0xff757575),
+      outline: Color(0xff9e9e9e),
+      outlineVariant: Color(0xff9ca4af),
+      shadow: Color(0xff000000),
+      scrim: Color(0xff000000),
+      inverseSurface: Color(0xff424242),
+      inversePrimary: Color(0xff90bdea),
+      primaryFixed: Color(0xffc2d9f0),
+      onPrimaryFixed: Color(0xff021324),
+      primaryFixedDim: Color(0xff5a94ce),
+      onPrimaryFixedVariant: Color(0xff042649),
+      secondaryFixed: Color(0xffe8f3ff),
+      onSecondaryFixed: Color(0xff001443),
+      secondaryFixedDim: Color(0xffb1d9ff),
+      onSecondaryFixedVariant: Color(0xff00458d),
+      tertiaryFixed: Color(0xffe7f3ea),
+      onTertiaryFixed: Color(0xff0b611c),
+      tertiaryFixedDim: Color(0xff57ad69),
+      onTertiaryFixedVariant: Color(0xff0b611c),
+      surfaceDim: Color(0xffe8eaed),
+      surfaceBright: Color(0xfff6f8fa),
+      surfaceContainerLowest: Color(0xfffafafa),
+      surfaceContainerLow: Color(0xfff6f6f6),
+      surfaceContainer: Color(0xffeeeeee),
+      surfaceContainerHigh: Color(0xffe0e0e0),
+      surfaceContainerHighest: Color(0xffc4c4c4),
+    );
+  }
+
+  static ColorScheme brisbaneOlympicLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffe5007d),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffc90068),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffffd9e9),
+      onPrimaryContainer: const Color(0xff3f0020),
+      secondary: const Color(0xffe86f1c),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffffdcc5),
+      onSecondaryContainer: const Color(0xff351000),
+      tertiary: const Color(0xff008f83),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xff9af2e6),
+      onTertiaryContainer: const Color(0xff00201c),
+      surface: const Color(0xfffff8f6),
+      onSurface: const Color(0xff25171d),
+      onSurfaceVariant: const Color(0xff554149),
+      outline: const Color(0xff867078),
+      outlineVariant: const Color(0xffd9c1ca),
+    );
+  }
+
+  static ColorScheme brisbaneOlympicDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffff5ca8),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffff8cbd),
+      onPrimary: const Color(0xff5b0030),
+      primaryContainer: const Color(0xff93004f),
+      onPrimaryContainer: const Color(0xffffd9e9),
+      secondary: const Color(0xffffa66f),
+      onSecondary: const Color(0xff512000),
+      secondaryContainer: const Color(0xff8e3f00),
+      onSecondaryContainer: const Color(0xffffdcc5),
+      tertiary: const Color(0xff6edacc),
+      onTertiary: const Color(0xff003731),
+      tertiaryContainer: const Color(0xff00695f),
+      onTertiaryContainer: const Color(0xff9af2e6),
+      surface: const Color(0xff1d1218),
+      onSurface: const Color(0xfff5dfe7),
+      onSurfaceVariant: const Color(0xffd9c1ca),
+      outline: const Color(0xffa58d96),
+      outlineVariant: const Color(0xff554149),
+    );
+  }
+
+  static ColorScheme christmasLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffb71c1c),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffb71c1c),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffffdad6),
+      onPrimaryContainer: const Color(0xff410002),
+      secondary: const Color(0xff2e7d32),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffb8f5b5),
+      onSecondaryContainer: const Color(0xff002107),
+      tertiary: const Color(0xff996b00),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffffdfa0),
+      onTertiaryContainer: const Color(0xff2b1d00),
+      surface: const Color(0xfffffbf9),
+      onSurface: const Color(0xff201a19),
+      onSurfaceVariant: const Color(0xff534342),
+      outline: const Color(0xff857371),
+      outlineVariant: const Color(0xffd8c2bf),
+    );
+  }
+
+  static ColorScheme christmasDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffff867e),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffffb4ab),
+      onPrimary: const Color(0xff690005),
+      primaryContainer: const Color(0xff93000a),
+      onPrimaryContainer: const Color(0xffffdad6),
+      secondary: const Color(0xff8bd28a),
+      onSecondary: const Color(0xff00390c),
+      secondaryContainer: const Color(0xff005319),
+      onSecondaryContainer: const Color(0xffa6f2a5),
+      tertiary: const Color(0xffffcF5a),
+      onTertiary: const Color(0xff3d2e00),
+      tertiaryContainer: const Color(0xff735000),
+      onTertiaryContainer: const Color(0xffffdfa0),
+      surface: const Color(0xff1a1110),
+      onSurface: const Color(0xfff3dfdc),
+      onSurfaceVariant: const Color(0xffd8c2bf),
+      outline: const Color(0xffa18c89),
+      outlineVariant: const Color(0xff534342),
+    );
+  }
+
+  static ColorScheme sunbreakLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff9f2135),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff9f2135),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffffdadb),
+      onPrimaryContainer: const Color(0xff410008),
+      secondary: const Color(0xffb47716),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffffdfa4),
+      onSecondaryContainer: const Color(0xff271900),
+      tertiary: const Color(0xff315f83),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffc7e7ff),
+      onTertiaryContainer: const Color(0xff001d32),
+      surface: const Color(0xfffaf8fb),
+      onSurface: const Color(0xff1d1b20),
+      onSurfaceVariant: const Color(0xff4b454b),
+      outline: const Color(0xff7c747b),
+      outlineVariant: const Color(0xffcec5cd),
+    );
+  }
+
+  static ColorScheme sunbreakDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffff8790),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffffb3b7),
+      onPrimary: const Color(0xff650015),
+      primaryContainer: const Color(0xff830022),
+      onPrimaryContainer: const Color(0xffffdadb),
+      secondary: const Color(0xffe6bd63),
+      onSecondary: const Color(0xff3f2d00),
+      secondaryContainer: const Color(0xff5d4300),
+      onSecondaryContainer: const Color(0xffffdfa4),
+      tertiary: const Color(0xff9bcaef),
+      onTertiary: const Color(0xff003354),
+      tertiaryContainer: const Color(0xff174a6c),
+      onTertiaryContainer: const Color(0xffc7e7ff),
+      surface: const Color(0xff15131a),
+      onSurface: const Color(0xffe8e1e9),
+      onSurfaceVariant: const Color(0xffcec5cd),
+      outline: const Color(0xff968e96),
+      outlineVariant: const Color(0xff4b454b),
+    );
+  }
+
+  static ColorScheme chronoTriggerLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff2456a6),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff2456a6),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffd8e2ff),
+      onPrimaryContainer: const Color(0xff001945),
+      secondary: const Color(0xffbd2c38),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffffdadb),
+      onSecondaryContainer: const Color(0xff410006),
+      tertiary: const Color(0xffa56b00),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffffdfa1),
+      onTertiaryContainer: const Color(0xff2b1d00),
+      surface: const Color(0xfff9f9ff),
+      onSurface: const Color(0xff191b20),
+      onSurfaceVariant: const Color(0xff44474f),
+      outline: const Color(0xff747780),
+      outlineVariant: const Color(0xffc4c6cf),
+    );
+  }
+
+  static ColorScheme chronoTriggerDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff8eafff),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffadc6ff),
+      onPrimary: const Color(0xff002d6b),
+      primaryContainer: const Color(0xff06458f),
+      onPrimaryContainer: const Color(0xffd8e2ff),
+      secondary: const Color(0xffffb3b6),
+      onSecondary: const Color(0xff68000e),
+      secondaryContainer: const Color(0xff920019),
+      onSecondaryContainer: const Color(0xffffdadb),
+      tertiary: const Color(0xffffc964),
+      onTertiary: const Color(0xff402d00),
+      tertiaryContainer: const Color(0xff5d4300),
+      onTertiaryContainer: const Color(0xffffdfa1),
+      surface: const Color(0xff111318),
+      onSurface: const Color(0xffe2e2e9),
+      onSurfaceVariant: const Color(0xffc4c6cf),
+      outline: const Color(0xff8e9099),
+      outlineVariant: const Color(0xff44474f),
+    );
+  }
+
+  static ColorScheme lordOfTheRingsLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff496b45),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff355e3b),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffd7e8ce),
+      onPrimaryContainer: const Color(0xff102812),
+      secondary: const Color(0xff8a6725),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xfff3e2b8),
+      onSecondaryContainer: const Color(0xff2b1d00),
+      tertiary: const Color(0xff725b4b),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xfff3dfd0),
+      onTertiaryContainer: const Color(0xff29190e),
+      surface: const Color(0xfffaf8f0),
+      onSurface: const Color(0xff1b1c17),
+      onSurfaceVariant: const Color(0xff45483f),
+      outline: const Color(0xff76796f),
+      outlineVariant: const Color(0xffc6c8bc),
+    );
+  }
+
+  static ColorScheme lordOfTheRingsDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffa4c493),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffb5d3a6),
+      onPrimary: const Color(0xff203820),
+      primaryContainer: const Color(0xff354f34),
+      onPrimaryContainer: const Color(0xffd7e8ce),
+      secondary: const Color(0xffe6c77e),
+      onSecondary: const Color(0xff402d00),
+      secondaryContainer: const Color(0xff5b4510),
+      onSecondaryContainer: const Color(0xfff3e2b8),
+      tertiary: const Color(0xffd7bda9),
+      onTertiary: const Color(0xff3e2d20),
+      tertiaryContainer: const Color(0xff584436),
+      onTertiaryContainer: const Color(0xfff3dfd0),
+      surface: const Color(0xff151812),
+      onSurface: const Color(0xffe3e3d8),
+      onSurfaceVariant: const Color(0xffc6c8bc),
+      outline: const Color(0xff909388),
+      outlineVariant: const Color(0xff45483f),
+    );
+  }
+
+  static ColorScheme blackMythWukongLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff7c2d26),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff702b25),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffffdad2),
+      onPrimaryContainer: const Color(0xff3d0805),
+      secondary: const Color(0xff755b2f),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xfff8e1ae),
+      onSecondaryContainer: const Color(0xff261900),
+      tertiary: const Color(0xff50634b),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffd5e8cb),
+      onTertiaryContainer: const Color(0xff10200f),
+      surface: const Color(0xfffaf7f0),
+      onSurface: const Color(0xff1d1b16),
+      onSurfaceVariant: const Color(0xff4b463d),
+      outline: const Color(0xff7c766b),
+      outlineVariant: const Color(0xffcec6b8),
+    );
+  }
+
+  static ColorScheme blackMythWukongDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffe6a49a),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffffb4a7),
+      onPrimary: const Color(0xff561e18),
+      primaryContainer: const Color(0xff71332b),
+      onPrimaryContainer: const Color(0xffffdad2),
+      secondary: const Color(0xffe1c48b),
+      onSecondary: const Color(0xff3e2e0c),
+      secondaryContainer: const Color(0xff59451e),
+      onSecondaryContainer: const Color(0xfff8e1ae),
+      tertiary: const Color(0xffb9cdae),
+      onTertiary: const Color(0xff253522),
+      tertiaryContainer: const Color(0xff394b35),
+      onTertiaryContainer: const Color(0xffd5e8cb),
+      surface: const Color(0xff191711),
+      onSurface: const Color(0xffe8e2d7),
+      onSurfaceVariant: const Color(0xffcec6b8),
+      outline: const Color(0xff989083),
+      outlineVariant: const Color(0xff4b463d),
+    );
+  }
+
+  static ColorScheme jurassicParkLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff49643e),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff31533a),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffd2e8d0),
+      onPrimaryContainer: const Color(0xff0d2716),
+      secondary: const Color(0xffa47a24),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffffe0a2),
+      onSecondaryContainer: const Color(0xff2b1d00),
+      tertiary: const Color(0xff8f392d),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffffdad2),
+      onTertiaryContainer: const Color(0xff3d0805),
+      surface: const Color(0xfff7f8ef),
+      onSurface: const Color(0xff191d17),
+      onSurfaceVariant: const Color(0xff42483f),
+      outline: const Color(0xff72796d),
+      outlineVariant: const Color(0xffc2c9bc),
+    );
+  }
+
+  static ColorScheme jurassicParkDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffa9c59d),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffb5d3b1),
+      onPrimary: const Color(0xff1d3722),
+      primaryContainer: const Color(0xff344f38),
+      onPrimaryContainer: const Color(0xffd2e8d0),
+      secondary: const Color(0xffe6c477),
+      onSecondary: const Color(0xff3d2e05),
+      secondaryContainer: const Color(0xff594414),
+      onSecondaryContainer: const Color(0xffffe0a2),
+      tertiary: const Color(0xffffb4a5),
+      onTertiary: const Color(0xff561f17),
+      tertiaryContainer: const Color(0xff71352b),
+      onTertiaryContainer: const Color(0xffffdad2),
+      surface: const Color(0xff151912),
+      onSurface: const Color(0xffe1e4d9),
+      onSurfaceVariant: const Color(0xffc2c9bc),
+      outline: const Color(0xff8c9387),
+      outlineVariant: const Color(0xff42483f),
+    );
+  }
+
+  static ColorScheme harryPotterLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff3d4d70),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff35476b),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffdce2f9),
+      onPrimaryContainer: const Color(0xff101b37),
+      secondary: const Color(0xff8a671f),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffffe0a1),
+      onSecondaryContainer: const Color(0xff2b1d00),
+      tertiary: const Color(0xff783b31),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffffdad2),
+      onTertiaryContainer: const Color(0xff3d0805),
+      surface: const Color(0xfff8f6f0),
+      onSurface: const Color(0xff1b1b1f),
+      onSurfaceVariant: const Color(0xff45464f),
+      outline: const Color(0xff767780),
+      outlineVariant: const Color(0xffc6c6d0),
+    );
+  }
+
+  static ColorScheme harryPotterDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffaebde8),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffb7c5ff),
+      onPrimary: const Color(0xff1e2d50),
+      primaryContainer: const Color(0xff35476b),
+      onPrimaryContainer: const Color(0xffdce2f9),
+      secondary: const Color(0xffe6c477),
+      onSecondary: const Color(0xff3d2e05),
+      secondaryContainer: const Color(0xff594414),
+      onSecondaryContainer: const Color(0xffffe0a1),
+      tertiary: const Color(0xffffb4a5),
+      onTertiary: const Color(0xff561f17),
+      tertiaryContainer: const Color(0xff71352b),
+      onTertiaryContainer: const Color(0xffffdad2),
+      surface: const Color(0xff121318),
+      onSurface: const Color(0xffe3e1e9),
+      onSurfaceVariant: const Color(0xffc6c6d0),
+      outline: const Color(0xff90909a),
+      outlineVariant: const Color(0xff45464e),
+    );
+  }
+
+  static ColorScheme friendsLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff65549a),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff5d4a91),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffe9ddff),
+      onPrimaryContainer: const Color(0xff1e104c),
+      secondary: const Color(0xffb05a76),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffffd9e2),
+      onSecondaryContainer: const Color(0xff3f001b),
+      tertiary: const Color(0xff2e7180),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffb3edf5),
+      onTertiaryContainer: const Color(0xff001f25),
+      surface: const Color(0xfffff8f6),
+      onSurface: const Color(0xff201a1b),
+      onSurfaceVariant: const Color(0xff4c4447),
+      outline: const Color(0xff7e7477),
+      outlineVariant: const Color(0xffd0c4c7),
+    );
+  }
+
+  static ColorScheme friendsDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffcbb5ff),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffd0bcff),
+      onPrimary: const Color(0xff35245e),
+      primaryContainer: const Color(0xff4c3977),
+      onPrimaryContainer: const Color(0xffe9ddff),
+      secondary: const Color(0xffffb1c8),
+      onSecondary: const Color(0xff641b37),
+      secondaryContainer: const Color(0xff812f4f),
+      onSecondaryContainer: const Color(0xffffd9e2),
+      tertiary: const Color(0xff8fd3df),
+      onTertiary: const Color(0xff00363e),
+      tertiaryContainer: const Color(0xff1c5059),
+      onTertiaryContainer: const Color(0xffb3edf5),
+      surface: const Color(0xff191516),
+      onSurface: const Color(0xffece0e1),
+      onSurfaceVariant: const Color(0xffd0c4c7),
+      outline: const Color(0xff988c90),
+      outlineVariant: const Color(0xff4c4447),
+    );
+  }
+
+  static ColorScheme marioKart8LightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffe52521),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffd71920),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffffdad7),
+      onPrimaryContainer: const Color(0xff410003),
+      secondary: const Color(0xff1769c2),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffd5e3ff),
+      onSecondaryContainer: const Color(0xff001b3f),
+      tertiary: const Color(0xffc28a00),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffffdf91),
+      onTertiaryContainer: const Color(0xff251a00),
+      surface: const Color(0xfff9faff),
+      onSurface: const Color(0xff191b20),
+      onSurfaceVariant: const Color(0xff44474f),
+      outline: const Color(0xff747780),
+      outlineVariant: const Color(0xffc4c6cf),
+    );
+  }
+
+  static ColorScheme marioKart8DarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffff8a86),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffffb3ae),
+      onPrimary: const Color(0xff680008),
+      primaryContainer: const Color(0xff93000d),
+      onPrimaryContainer: const Color(0xffffdad7),
+      secondary: const Color(0xffa8c8ff),
+      onSecondary: const Color(0xff003063),
+      secondaryContainer: const Color(0xff004a91),
+      onSecondaryContainer: const Color(0xffd5e3ff),
+      tertiary: const Color(0xffffc94e),
+      onTertiary: const Color(0xff3f2e00),
+      tertiaryContainer: const Color(0xff5b4300),
+      onTertiaryContainer: const Color(0xffffdf91),
+      surface: const Color(0xff111318),
+      onSurface: const Color(0xffe2e2e9),
+      onSurfaceVariant: const Color(0xffc4c6cf),
+      outline: const Color(0xff8e9099),
+      outlineVariant: const Color(0xff44474f),
+    );
+  }
+
+  static ColorScheme finalFantasy6LightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff3f568f),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff3f568f),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffdbe2ff),
+      onPrimaryContainer: const Color(0xff001944),
+      secondary: const Color(0xffb52b32),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffffdad8),
+      onSecondaryContainer: const Color(0xff410005),
+      tertiary: const Color(0xffa06b00),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffffdfa1),
+      onTertiaryContainer: const Color(0xff2a1c00),
+      surface: const Color(0xfffaf8ff),
+      onSurface: const Color(0xff1a1b20),
+      onSurfaceVariant: const Color(0xff45464e),
+      outline: const Color(0xff767780),
+      outlineVariant: const Color(0xffc6c6d0),
+    );
+  }
+
+  static ColorScheme finalFantasy6DarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff9aafff),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffb7c5ff),
+      onPrimary: const Color(0xff122e63),
+      primaryContainer: const Color(0xff2a447b),
+      onPrimaryContainer: const Color(0xffdbe2ff),
+      secondary: const Color(0xffffb3b2),
+      onSecondary: const Color(0xff68000b),
+      secondaryContainer: const Color(0xff8f111b),
+      onSecondaryContainer: const Color(0xffffdad8),
+      tertiary: const Color(0xffffc95d),
+      onTertiary: const Color(0xff3d2e00),
+      tertiaryContainer: const Color(0xff5d4300),
+      onTertiaryContainer: const Color(0xffffdfa1),
+      surface: const Color(0xff121318),
+      onSurface: const Color(0xffe3e1e9),
+      onSurfaceVariant: const Color(0xffc6c6d0),
+      outline: const Color(0xff90909a),
+      outlineVariant: const Color(0xff45464e),
+    );
+  }
+
+  static ColorScheme chinesePaladin1LightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff3d716e),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff356d69),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffbcebe5),
+      onPrimaryContainer: const Color(0xff00201e),
+      secondary: const Color(0xffb33638),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffffdad8),
+      onSecondaryContainer: const Color(0xff410006),
+      tertiary: const Color(0xffa87518),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffffdea1),
+      onTertiaryContainer: const Color(0xff281900),
+      surface: const Color(0xfffbf9f3),
+      onSurface: const Color(0xff1b1c19),
+      onSurfaceVariant: const Color(0xff444744),
+      outline: const Color(0xff747874),
+      outlineVariant: const Color(0xffc4c8c3),
+    );
+  }
+
+  static ColorScheme chinesePaladin1DarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff8fd6ce),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff8fd6ce),
+      onPrimary: const Color(0xff003734),
+      primaryContainer: const Color(0xff00504c),
+      onPrimaryContainer: const Color(0xffbcebe5),
+      secondary: const Color(0xffffb3b1),
+      onSecondary: const Color(0xff68000b),
+      secondaryContainer: const Color(0xff8f111b),
+      onSecondaryContainer: const Color(0xffffdad8),
+      tertiary: const Color(0xffffc95f),
+      onTertiary: const Color(0xff402d00),
+      tertiaryContainer: const Color(0xff5d4300),
+      onTertiaryContainer: const Color(0xffffdea1),
+      surface: const Color(0xff121412),
+      onSurface: const Color(0xffe4e3dc),
+      onSurfaceVariant: const Color(0xffc4c8c3),
+      outline: const Color(0xff8e928d),
+      outlineVariant: const Color(0xff444744),
+    );
+  }
+
+  static final appThemeBlackMythWukong = AppTheme(
+    name: "Black Myth: Wukong",
+    lightThemeData: theme(blackMythWukongLightScheme()),
+    darkThemeData: theme(blackMythWukongDarkScheme()),
+  );
+  static final appThemeBrisbaneOlympic = AppTheme(
+    name: "Brisbane Olympic",
+    lightThemeData: theme(brisbaneOlympicLightScheme()),
+    darkThemeData: theme(brisbaneOlympicDarkScheme()),
+  );
+  static final appThemeChinesePaladin1 = AppTheme(
+    name: "Chinese Paladin 1",
+    lightThemeData: theme(chinesePaladin1LightScheme()),
+    darkThemeData: theme(chinesePaladin1DarkScheme()),
+  );
+  static final appThemeChristmas = AppTheme(
+    name: "Christmas",
+    lightThemeData: theme(christmasLightScheme()),
+    darkThemeData: theme(christmasDarkScheme()),
+  );
+  static final appThemeChronoTrigger = AppTheme(
+    name: "Chrono Trigger",
+    lightThemeData: theme(chronoTriggerLightScheme()),
+    darkThemeData: theme(chronoTriggerDarkScheme()),
+  );
+  static final appThemeFinalFantasy6 = AppTheme(
+    name: "Final Fantasy 6",
+    lightThemeData: theme(finalFantasy6LightScheme()),
+    darkThemeData: theme(finalFantasy6DarkScheme()),
+  );
+  static final appThemeFriends = AppTheme(
+    name: "Friends",
+    lightThemeData: theme(friendsLightScheme()),
+    darkThemeData: theme(friendsDarkScheme()),
+  );
+  static final appThemeHarryPotter = AppTheme(
+    name: "Harry Potter",
+    lightThemeData: theme(harryPotterLightScheme()),
+    darkThemeData: theme(harryPotterDarkScheme()),
+  );
+  static final appThemeJurassicPark = AppTheme(
+    name: "Jurassic Park",
+    lightThemeData: theme(jurassicParkLightScheme()),
+    darkThemeData: theme(jurassicParkDarkScheme()),
+  );
+  static final appThemeLordOfTheRings = AppTheme(
+    name: "Lord of the Rings",
+    lightThemeData: theme(lordOfTheRingsLightScheme()),
+    darkThemeData: theme(lordOfTheRingsDarkScheme()),
+  );
+  static final appThemeMarioKart8 = AppTheme(
+    name: "Mario Kart 8",
+    lightThemeData: theme(marioKart8LightScheme()),
+    darkThemeData: theme(marioKart8DarkScheme()),
+  );
+  static final appThemeSimples = AppTheme(
+    name: "Simples",
+    lightThemeData: theme(simplesColorScheme()),
+    darkThemeData: theme(simplesColorScheme()),
+  );
+  static final appThemeSunbreak = AppTheme(
+    name: "Sunbreak",
+    lightThemeData: theme(sunbreakLightScheme()),
+    darkThemeData: theme(sunbreakDarkScheme()),
+  );
+  static final appThemeTraditional = AppTheme(
+    name: "Traditional",
+    lightThemeData: theme(lightScheme()),
+    darkThemeData: theme(darkScheme()),
+  );
+}
+
+class ColorFamily {
+  const ColorFamily({
+    required this.color,
+    required this.onColor,
+    required this.colorContainer,
+    required this.onColorContainer,
+  });
+
+  final Color color;
+  final Color onColor;
+  final Color colorContainer;
+  final Color onColorContainer;
+}
+
+@immutable
+class AppSpacing extends ThemeExtension<AppSpacing> {
+  final double small;
+  final double medium;
+  final double large;
+
+  const AppSpacing({
+    required this.small,
+    required this.medium,
+    required this.large,
+  });
+
+  @override
+  AppSpacing copyWith({double? small, double? medium, double? large}) {
+    return AppSpacing(
+      small: small ?? this.small,
+      medium: medium ?? this.medium,
+      large: large ?? this.large,
+    );
+  }
+
+  @override
+  AppSpacing lerp(ThemeExtension<AppSpacing>? other, double t) {
+    if (other is! AppSpacing) return this;
+    return AppSpacing(
+      small: lerpDouble(small, other.small, t)!,
+      medium: lerpDouble(medium, other.medium, t)!,
+      large: lerpDouble(large, other.large, t)!,
+    );
+  }
+}
+
+@immutable
+class MotionTokens extends ThemeExtension<MotionTokens> {
+  final Duration fast;
+  final Duration normal;
+  final Duration slow;
+
+  const MotionTokens({
+    required this.fast,
+    required this.normal,
+    required this.slow,
+  });
+
+  @override
+  ThemeExtension<MotionTokens> copyWith({
+    Duration? fast,
+    Duration? normal,
+    Duration? slow,
+  }) {
+    return MotionTokens(
+      fast: fast ?? this.fast,
+      normal: normal ?? this.normal,
+      slow: slow ?? this.slow,
+    );
+  }
+
+  @override
+  MotionTokens lerp(ThemeExtension<MotionTokens>? other, double t) {
+    if (other is! MotionTokens) return this;
+    return MotionTokens(
+      fast: Duration(
+        milliseconds: lerpDouble(
+          fast.inMilliseconds.toDouble(),
+          other.fast.inMilliseconds.toDouble(),
+          t,
+        )!.toInt(),
+      ),
+      normal: Duration(
+        milliseconds: lerpDouble(
+          normal.inMilliseconds.toDouble(),
+          other.normal.inMilliseconds.toDouble(),
+          t,
+        )!.toInt(),
+      ),
+      slow: Duration(
+        milliseconds: lerpDouble(
+          slow.inMilliseconds.toDouble(),
+          other.slow.inMilliseconds.toDouble(),
+          t,
+        )!.toInt(),
+      ),
+    );
+  }
+}
