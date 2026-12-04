@@ -1,6 +1,7 @@
 import 'package:signals_flutter/signals_flutter.dart';
 
 import '../feech_themes.dart';
+import '../models/theme/app_theme.dart';
 import '../models/theme/app_themes.dart';
 
 class AppThemesSignal extends Signal<AppThemes> {
@@ -28,4 +29,8 @@ class AppThemesSignal extends Signal<AppThemes> {
         ),
         options: const SignalOptions(name: "AppThemesSignal"),
       );
+
+  void setCurrentAppTheme(AppTheme appTheme) {
+    value = value.copyWith(currentAppTheme: appTheme);
+  }
 }
