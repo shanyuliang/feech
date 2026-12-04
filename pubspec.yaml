@@ -107,3 +107,26 @@ flutter:
     - assets/shaders/the_clouds.frag
     - assets/shaders/water_ripple.frag
     - assets/shaders/wave.frag
+  fonts:
+    - family: ChronoType
+      fonts:
+        - asset: lib/fonts/ChronoType.ttf
+    - family: Creepster
+      fonts:
+        - asset: lib/fonts/Creepster.ttf
+    - family: GabrWFF
+      fonts:
+        - asset: lib/fonts/GabrWFF.ttf
+    - family: HarryP
+      fonts:
+        - asset: lib/fonts/HarryP.ttf
+    - family: HYBlackMythU
+      fonts:
+        - asset: lib/fonts/HYBlackMythU.ttf
+    - family: JurassicPark
+      fonts:
+        - asset: lib/fonts/JurassicPark.ttf
+    - family: Ringbearer
+      fonts:
+        - asset: lib/fonts/Ringbearer.ttf
+
