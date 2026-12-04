@@ -16,6 +16,7 @@ class AppThemesSignal extends Signal<AppThemes> {
             FeechThemes.appThemeChronoTrigger,
             FeechThemes.appThemeFinalFantasy6,
             FeechThemes.appThemeFriends,
+            FeechThemes.appThemeHalloween,
             FeechThemes.appThemeHarryPotter,
             FeechThemes.appThemeJurassicPark,
             FeechThemes.appThemeLordOfTheRings,

@@ -239,6 +239,58 @@ class FeechThemes {
     );
   }
 
+  static ColorScheme halloweenLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffd85a00),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffa53a00),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffffdbca),
+      onPrimaryContainer: const Color(0xff351000),
+      secondary: const Color(0xff6750a4),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffe9ddff),
+      onSecondaryContainer: const Color(0xff21005d),
+      tertiary: const Color(0xff4b6700),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffcce976),
+      onTertiaryContainer: const Color(0xff172000),
+      surface: const Color(0xfffff8f5),
+      onSurface: const Color(0xff211a16),
+      onSurfaceVariant: const Color(0xff51443c),
+      outline: const Color(0xff83746a),
+      outlineVariant: const Color(0xffd5c3b8),
+    );
+  }
+
+  static ColorScheme halloweenDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffffb690),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffffb690),
+      onPrimary: const Color(0xff592100),
+      primaryContainer: const Color(0xff7f2a00),
+      onPrimaryContainer: const Color(0xffffdbca),
+      secondary: const Color(0xffcfbdfe),
+      onSecondary: const Color(0xff381e72),
+      secondaryContainer: const Color(0xff4f378b),
+      onSecondaryContainer: const Color(0xffe9ddff),
+      tertiary: const Color(0xffb1cf55),
+      onTertiary: const Color(0xff243600),
+      tertiaryContainer: const Color(0xff364d00),
+      onTertiaryContainer: const Color(0xffcce976),
+      surface: const Color(0xff1c1411),
+      onSurface: const Color(0xfff5dfd4),
+      onSurfaceVariant: const Color(0xffd5c3b8),
+      outline: const Color(0xff9d8d82),
+      outlineVariant: const Color(0xff51443c),
+    );
+  }
+
   static ColorScheme christmasLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffb71c1c),
@@ -857,6 +909,17 @@ class FeechThemes {
     name: "Friends",
     lightThemeData: buildThemeData(friendsLightScheme(), fontFamily: "GabrWFF"),
     darkThemeData: buildThemeData(friendsDarkScheme(), fontFamily: "GabrWFF"),
+  );
+  static final appThemeHalloween = AppTheme(
+    name: "Halloween",
+    lightThemeData: buildThemeData(
+      halloweenLightScheme(),
+      fontFamily: "Creepster",
+    ),
+    darkThemeData: buildThemeData(
+      halloweenDarkScheme(),
+      fontFamily: "Creepster",
+    ),
   );
   static final appThemeHarryPotter = AppTheme(
     name: "Harry Potter",
