@@ -1,28 +1,28 @@
 import 'package:signals_flutter/signals_flutter.dart';
 
 import '../feech_themes.dart';
-import '../models/app_themes.dart';
+import '../models/theme/app_themes.dart';
 
 class AppThemesSignal extends Signal<AppThemes> {
   AppThemesSignal()
     : super(
         AppThemes(
-          currentAppTheme: MaterialTheme.appThemeTraditional,
+          currentAppTheme: FeechThemes.appThemeTraditional,
           availableAppThemes: [
-            MaterialTheme.appThemeBlackMythWukong,
-            MaterialTheme.appThemeBrisbaneOlympic,
-            MaterialTheme.appThemeChinesePaladin1,
-            MaterialTheme.appThemeChristmas,
-            MaterialTheme.appThemeChronoTrigger,
-            MaterialTheme.appThemeFinalFantasy6,
-            MaterialTheme.appThemeFriends,
-            MaterialTheme.appThemeHarryPotter,
-            MaterialTheme.appThemeJurassicPark,
-            MaterialTheme.appThemeLordOfTheRings,
-            MaterialTheme.appThemeMarioKart8,
-            MaterialTheme.appThemeSimples,
-            MaterialTheme.appThemeSunbreak,
-            MaterialTheme.appThemeTraditional,
+            FeechThemes.appThemeBlackMythWukong,
+            FeechThemes.appThemeBrisbaneOlympic,
+            FeechThemes.appThemeChinesePaladin1,
+            FeechThemes.appThemeChristmas,
+            FeechThemes.appThemeChronoTrigger,
+            FeechThemes.appThemeFinalFantasy6,
+            FeechThemes.appThemeFriends,
+            FeechThemes.appThemeHarryPotter,
+            FeechThemes.appThemeJurassicPark,
+            FeechThemes.appThemeLordOfTheRings,
+            FeechThemes.appThemeMarioKart8,
+            FeechThemes.appThemeSimples,
+            FeechThemes.appThemeSunbreak,
+            FeechThemes.appThemeTraditional,
           ],
         ),
         options: const SignalOptions(name: "AppThemesSignal"),

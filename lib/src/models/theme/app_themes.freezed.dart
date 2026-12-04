@@ -51,11 +51,11 @@ abstract mixin class $AppThemesCopyWith<$Res>  {
   factory $AppThemesCopyWith(AppThemes value, $Res Function(AppThemes) _then) = _$AppThemesCopyWithImpl;
 @useResult
 $Res call({
- AppTheme currentAppTheme, List<AppTheme> availableAppThemes
+ AppTheme? currentAppTheme, List<AppTheme> availableAppThemes
 });
 
 
-$AppThemeCopyWith<$Res> get currentAppTheme;
+
 
 }
 /// @nodoc
@@ -68,23 +68,14 @@ class _$AppThemesCopyWithImpl<$Res>
 
 /// Create a copy of AppThemes
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? currentAppTheme = null,Object? availableAppThemes = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? currentAppTheme = freezed,Object? availableAppThemes = null,}) {
   return _then(AppThemes(
-currentAppTheme: null == currentAppTheme ? _self.currentAppTheme : currentAppTheme // ignore: cast_nullable_to_non_nullable
-as AppTheme,availableAppThemes: null == availableAppThemes ? _self.availableAppThemes : availableAppThemes // ignore: cast_nullable_to_non_nullable
+currentAppTheme: freezed == currentAppTheme ? _self.currentAppTheme : currentAppTheme // ignore: cast_nullable_to_non_nullable
+as AppTheme?,availableAppThemes: null == availableAppThemes ? _self.availableAppThemes : availableAppThemes // ignore: cast_nullable_to_non_nullable
 as List<AppTheme>,
   ));
 }
-/// Create a copy of AppThemes
-/// with the given fields replaced by the non-null parameter values.
-@override
-@pragma('vm:prefer-inline')
-$AppThemeCopyWith<$Res> get currentAppTheme {
-  
-  return $AppThemeCopyWith<$Res>(_self.currentAppTheme, (value) {
-    return _then(_self.copyWith(currentAppTheme: value));
-  });
-}
+
 }
 
 

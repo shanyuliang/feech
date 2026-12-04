@@ -1,33 +1,31 @@
-import "dart:ui";
-
 import "package:material_ui/material_ui.dart";
 
-import "models/app_theme.dart";
+import "models/theme/app_motion.dart";
+import "models/theme/app_spacing.dart";
+import "models/theme/app_theme.dart";
 
-class MaterialTheme {
-  final TextTheme textTheme;
-
-  const MaterialTheme(this.textTheme);
-
-  static ThemeData theme(
-    ColorScheme colorScheme, {
+class FeechThemes {
+  static ThemeData theme(ColorScheme colorScheme, {
     String fontFamily = "Creepster",
   }) {
-    final isDark = colorScheme.brightness == Brightness.dark;
-
     final tempThemeData = ThemeData(
+      useMaterial3: true,
       colorScheme: colorScheme,
+      fontFamily: fontFamily,
       extensions: [
-        const AppSpacing(small: 8, medium: 12, large: 24),
-        const MotionTokens(
+        const AppSpacing(xxs: 4,
+            xs: 8,
+            s: 12,
+            m: 16,
+            l: 24,
+            xl: 32,
+            xxl: 48),
+        const AppMotion(
           fast: Duration(milliseconds: 100),
           normal: Duration(milliseconds: 200),
           slow: Duration(milliseconds: 300),
         ),
       ],
-      fontFamily: fontFamily,
-      applyElevationOverlayColor: isDark,
-      useMaterial3: true,
     );
     // return tempThemeData;
     // final finalThemeData = tempThemeData.copyWith(
@@ -888,104 +886,4 @@ class MaterialTheme {
     lightThemeData: theme(lightScheme()),
     darkThemeData: theme(darkScheme()),
   );
-}
-
-class ColorFamily {
-  const ColorFamily({
-    required this.color,
-    required this.onColor,
-    required this.colorContainer,
-    required this.onColorContainer,
-  });
-
-  final Color color;
-  final Color onColor;
-  final Color colorContainer;
-  final Color onColorContainer;
-}
-
-@immutable
-class AppSpacing extends ThemeExtension<AppSpacing> {
-  final double small;
-  final double medium;
-  final double large;
-
-  const AppSpacing({
-    required this.small,
-    required this.medium,
-    required this.large,
-  });
-
-  @override
-  AppSpacing copyWith({double? small, double? medium, double? large}) {
-    return AppSpacing(
-      small: small ?? this.small,
-      medium: medium ?? this.medium,
-      large: large ?? this.large,
-    );
-  }
-
-  @override
-  AppSpacing lerp(ThemeExtension<AppSpacing>? other, double t) {
-    if (other is! AppSpacing) return this;
-    return AppSpacing(
-      small: lerpDouble(small, other.small, t)!,
-      medium: lerpDouble(medium, other.medium, t)!,
-      large: lerpDouble(large, other.large, t)!,
-    );
-  }
-}
-
-@immutable
-class MotionTokens extends ThemeExtension<MotionTokens> {
-  final Duration fast;
-  final Duration normal;
-  final Duration slow;
-
-  const MotionTokens({
-    required this.fast,
-    required this.normal,
-    required this.slow,
-  });
-
-  @override
-  ThemeExtension<MotionTokens> copyWith({
-    Duration? fast,
-    Duration? normal,
-    Duration? slow,
-  }) {
-    return MotionTokens(
-      fast: fast ?? this.fast,
-      normal: normal ?? this.normal,
-      slow: slow ?? this.slow,
-    );
-  }
-
-  @override
-  MotionTokens lerp(ThemeExtension<MotionTokens>? other, double t) {
-    if (other is! MotionTokens) return this;
-    return MotionTokens(
-      fast: Duration(
-        milliseconds: lerpDouble(
-          fast.inMilliseconds.toDouble(),
-          other.fast.inMilliseconds.toDouble(),
-          t,
-        )!.toInt(),
-      ),
-      normal: Duration(
-        milliseconds: lerpDouble(
-          normal.inMilliseconds.toDouble(),
-          other.normal.inMilliseconds.toDouble(),
-          t,
-        )!.toInt(),
-      ),
-      slow: Duration(
-        milliseconds: lerpDouble(
-          slow.inMilliseconds.toDouble(),
-          other.slow.inMilliseconds.toDouble(),
-          t,
-        )!.toInt(),
-      ),
-    );
-  }
 }

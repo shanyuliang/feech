@@ -6,6 +6,6 @@ part 'app_themes.freezed.dart';
 
 @freezed
 class const AppThemes({
-  required final AppTheme currentAppTheme,
-  required final List<AppTheme> availableAppThemes,
+  final AppTheme? currentAppTheme,
+  final List<AppTheme> availableAppThemes = const [],
 }) with _$AppThemes;
