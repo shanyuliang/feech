@@ -110,23 +110,23 @@ flutter:
   fonts:
     - family: ChronoType
       fonts:
-        - asset: packages/feech/fonts/ChronoType.ttf
+        - asset: assets/fonts/ChronoType.ttf
     - family: Creepster
       fonts:
-        - asset: packages/feech/fonts/Creepster.ttf
+        - asset: assets/fonts/Creepster.ttf
     - family: GabrWFF
       fonts:
-        - asset: packages/feech/fonts/GabrWFF.ttf
+        - asset: assets/fonts/GabrWFF.ttf
     - family: HarryP
       fonts:
-        - asset: packages/feech/fonts/HarryP.ttf
+        - asset: assets/fonts/HarryP.ttf
     - family: HYBlackMythU
       fonts:
-        - asset: packages/feech/fonts/HYBlackMythU.ttf
+        - asset: assets/fonts/HYBlackMythU.ttf
     - family: JurassicPark
       fonts:
-        - asset: packages/feech/fonts/JurassicPark.ttf
+        - asset: assets/fonts/JurassicPark.ttf
     - family: Ringbearer
       fonts:
-        - asset: packages/feech/fonts/Ringbearer.ttf
+        - asset: assets/fonts/Ringbearer.ttf
 
