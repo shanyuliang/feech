@@ -138,31 +138,22 @@ flutter:
     - family: NotoSansSC
       fonts:
         - asset: assets/fonts/NotoSansSC-Thin.ttf
-          style: normal
           weight: 100
         - asset: assets/fonts/NotoSansSC-ExtraLight.ttf
-          style: normal
           weight: 200
         - asset: assets/fonts/NotoSansSC-Light.ttf
-          style: normal
           weight: 300
         - asset: assets/fonts/NotoSansSC-Regular.ttf
-          style: normal
           weight: 400
         - asset: assets/fonts/NotoSansSC-Medium.ttf
-          style: normal
           weight: 500
         - asset: assets/fonts/NotoSansSC-SemiBold.ttf
-          style: normal
           weight: 600
         - asset: assets/fonts/NotoSansSC-Bold.ttf
-          style: normal
           weight: 700
         - asset: assets/fonts/NotoSansSC-ExtraBold.ttf
-          style: normal
           weight: 800
         - asset: assets/fonts/NotoSansSC-Black.ttf
-          style: normal
           weight: 900
     - family: Ringbearer
       fonts:
