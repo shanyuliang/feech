@@ -150,6 +150,7 @@ export 'src/widgets/feech_date_selector_field.dart';
 export 'src/widgets/feech_price_widget.dart';
 export 'src/widgets/feech_svg_widget/feech_svg_widget.dart';
 export 'src/widgets/feech_text_form_field.dart';
+export 'src/widgets/feech_text_widget.dart';
 export 'src/widgets/feech_transparent_image.dart';
 export 'src/widgets/feech_web_view/feech_web_view_signal.dart';
 export 'src/widgets/feech_web_view/feech_web_view_state.dart';
