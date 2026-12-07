@@ -55,6 +55,8 @@ export 'src/models/time_granularity.dart';
 export 'src/models/timezone_mode.dart';
 export 'src/models/tts.dart';
 export 'src/models/tts_locale_voices.dart';
+export 'src/models/type_scale.dart';
+export 'src/models/type_style.dart';
 export 'src/models/user_lat_lng.dart';
 export 'src/models/user_location.dart';
 export 'src/models/web_storage_item.dart';
