@@ -887,8 +887,14 @@ class FeechThemes {
   );
   static final appThemeChristmas = AppTheme(
     name: "Christmas",
-    lightThemeData: buildThemeData(christmasLightScheme()),
-    darkThemeData: buildThemeData(christmasDarkScheme()),
+    lightThemeData: buildThemeData(
+      christmasLightScheme(),
+      fontFamily: "MountainsOfChristmas",
+    ),
+    darkThemeData: buildThemeData(
+      christmasDarkScheme(),
+      fontFamily: "MountainsOfChristmas",
+    ),
   );
   static final appThemeChronoTrigger = AppTheme(
     name: "Chrono Trigger",
@@ -972,7 +978,7 @@ class FeechThemes {
   );
   static final appThemeTraditional = AppTheme(
     name: "Traditional",
-    lightThemeData: buildThemeData(lightScheme()),
-    darkThemeData: buildThemeData(darkScheme()),
+    lightThemeData: buildThemeData(lightScheme(), fontFamily: "NotoSansSC"),
+    darkThemeData: buildThemeData(darkScheme(), fontFamily: "NotoSansSC"),
   );
 }

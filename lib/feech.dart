@@ -145,6 +145,7 @@ export 'src/widgets/curved_path_flow_delegate.dart';
 export 'src/widgets/drag_handle.dart';
 export 'src/widgets/enhanced_svg_widget/enhanced_svg_widget.dart';
 export 'src/widgets/feech_date_selector_field.dart';
+export 'src/widgets/feech_price_widget.dart';
 export 'src/widgets/feech_svg_widget/feech_svg_widget.dart';
 export 'src/widgets/feech_text_form_field.dart';
 export 'src/widgets/feech_transparent_image.dart';
