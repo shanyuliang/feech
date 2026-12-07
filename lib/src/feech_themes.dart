@@ -979,8 +979,14 @@ class FeechThemes {
   );
   static final appThemeSunbreak = AppTheme(
     name: "Sunbreak",
-    lightThemeData: buildThemeData(sunbreakLightScheme()),
-    darkThemeData: buildThemeData(sunbreakDarkScheme()),
+    lightThemeData: buildThemeData(
+      sunbreakLightScheme(),
+      fontFamily: "CinzelDecorative",
+    ),
+    darkThemeData: buildThemeData(
+      sunbreakDarkScheme(),
+      fontFamily: "CinzelDecorative",
+    ),
   );
   static final appThemeTraditional = AppTheme(
     name: "Traditional",

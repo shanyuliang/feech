@@ -117,6 +117,12 @@ flutter:
     - family: Creepster
       fonts:
         - asset: assets/fonts/Creepster.ttf
+    - family: CinzelDecorative
+      fonts:
+        - asset: assets/fonts/CinzelDecorative-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/CinzelDecorative-Bold.ttf
+          weight: 700
     - family: GabrWFF
       fonts:
         - asset: assets/fonts/GabrWFF.ttf
