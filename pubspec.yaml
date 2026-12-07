@@ -155,6 +155,9 @@ flutter:
           weight: 800
         - asset: assets/fonts/NotoSansSC-Black.ttf
           weight: 900
+    - family: RacingSansOne
+      fonts:
+        - asset: assets/fonts/RacingSansOne-Regular.ttf
     - family: Ringbearer
       fonts:
         - asset: assets/fonts/Ringbearer.ttf

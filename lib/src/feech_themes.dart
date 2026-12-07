@@ -963,8 +963,14 @@ class FeechThemes {
   );
   static final appThemeMarioKart8 = AppTheme(
     name: "Mario Kart 8",
-    lightThemeData: buildThemeData(marioKart8LightScheme()),
-    darkThemeData: buildThemeData(marioKart8DarkScheme()),
+    lightThemeData: buildThemeData(
+      marioKart8LightScheme(),
+      fontFamily: "RacingSansOne",
+    ),
+    darkThemeData: buildThemeData(
+      marioKart8DarkScheme(),
+      fontFamily: "RacingSansOne",
+    ),
   );
   static final appThemeSimples = AppTheme(
     name: "Simples",
