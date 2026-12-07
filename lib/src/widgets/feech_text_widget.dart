@@ -8,6 +8,10 @@ class FeechTextWidget extends StatelessWidget {
   final TypeScale typeScale;
   final TypeStyle typeStyle;
   final Color? color;
+  final String? fontFamily;
+  final String? fontPackage;
+  final FontStyle? fontStyle;
+  final FontWeight? fontWeight;
   final TextAlign? textAlign;
   final TextOverflow? overflow;
 
@@ -16,6 +20,10 @@ class FeechTextWidget extends StatelessWidget {
     required this.text,
     this.typeScale = TypeScale.baseline,
     this.typeStyle = TypeStyle.bodyMedium,
+    this.fontFamily,
+    this.fontPackage,
+    this.fontStyle,
+    this.fontWeight,
     this.color,
     this.textAlign,
     this.overflow,
@@ -42,7 +50,13 @@ class FeechTextWidget extends StatelessWidget {
     };
     return Text(
       text,
-      style: style?.copyWith(color: color),
+      style: style?.copyWith(
+        color: color,
+        fontFamily: fontFamily,
+        package: fontPackage,
+        fontStyle: fontStyle,
+        fontWeight: fontWeight,
+      ),
       textAlign: textAlign,
       overflow: overflow,
     );
