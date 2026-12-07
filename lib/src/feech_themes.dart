@@ -882,8 +882,14 @@ class FeechThemes {
   );
   static final appThemeChinesePaladin1 = AppTheme(
     name: "Chinese Paladin 1",
-    lightThemeData: buildThemeData(chinesePaladin1LightScheme()),
-    darkThemeData: buildThemeData(chinesePaladin1DarkScheme()),
+    lightThemeData: buildThemeData(
+      chinesePaladin1LightScheme(),
+      fontFamily: "MaShanZheng",
+    ),
+    darkThemeData: buildThemeData(
+      chinesePaladin1DarkScheme(),
+      fontFamily: "MaShanZheng",
+    ),
   );
   static final appThemeChristmas = AppTheme(
     name: "Christmas",
