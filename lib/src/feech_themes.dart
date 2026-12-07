@@ -909,8 +909,14 @@ class FeechThemes {
   );
   static final appThemeFinalFantasy6 = AppTheme(
     name: "Final Fantasy 6",
-    lightThemeData: buildThemeData(finalFantasy6LightScheme()),
-    darkThemeData: buildThemeData(finalFantasy6DarkScheme()),
+    lightThemeData: buildThemeData(
+      finalFantasy6LightScheme(),
+      fontFamily: "PixelifySans",
+    ),
+    darkThemeData: buildThemeData(
+      finalFantasy6DarkScheme(),
+      fontFamily: "PixelifySans",
+    ),
   );
   static final appThemeFriends = AppTheme(
     name: "Friends",

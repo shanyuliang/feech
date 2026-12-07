@@ -114,15 +114,15 @@ flutter:
     - family: ChronoType
       fonts:
         - asset: assets/fonts/ChronoType.ttf
-    - family: Creepster
-      fonts:
-        - asset: assets/fonts/Creepster.ttf
     - family: CinzelDecorative
       fonts:
         - asset: assets/fonts/CinzelDecorative-Regular.ttf
           weight: 400
         - asset: assets/fonts/CinzelDecorative-Bold.ttf
           weight: 700
+    - family: Creepster
+      fonts:
+        - asset: assets/fonts/Creepster.ttf
     - family: GabrWFF
       fonts:
         - asset: assets/fonts/GabrWFF.ttf
@@ -161,6 +161,9 @@ flutter:
           weight: 800
         - asset: assets/fonts/NotoSansSC-Black.ttf
           weight: 900
+    - family: PixelifySans
+      fonts:
+        - asset: assets/fonts/PixelifySans.ttf
     - family: RacingSansOne
       fonts:
         - asset: assets/fonts/RacingSansOne-Regular.ttf
