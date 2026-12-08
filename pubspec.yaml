@@ -132,9 +132,6 @@ flutter:
     - family: HYBlackMythU
       fonts:
         - asset: assets/fonts/HYBlackMythU.ttf
-    - family: JurassicPark
-      fonts:
-        - asset: assets/fonts/JurassicPark.ttf
     - family: MaShanZheng
       fonts:
         - asset: assets/fonts/MaShanZheng-Regular.ttf

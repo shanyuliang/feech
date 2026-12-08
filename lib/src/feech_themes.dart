@@ -9,7 +9,7 @@ class FeechThemes {
     ColorScheme colorScheme, {
     String? fontFamily,
   }) {
-    final tempThemeData = ThemeData(
+    return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
       fontFamily: fontFamily,
@@ -23,16 +23,6 @@ class FeechThemes {
         ),
       ],
     );
-    // return tempThemeData;
-    // final finalThemeData = tempThemeData.copyWith(
-    //   textTheme: tempThemeData.textTheme.apply(
-    //     fontFamily: "Creepster",
-    //   ),
-    // );
-    // final finalThemeData = tempThemeData2.copyWith(
-    //   listTileTheme: ListTileThemeData(leadingAndTrailingTextStyle: tempThemeData2.textTheme.labelSmall?.apply(fontSizeFactor: 0.8)),
-    // );
-    return tempThemeData;
   }
 
   static ColorScheme lightScheme() {
@@ -552,58 +542,6 @@ class FeechThemes {
     );
   }
 
-  static ColorScheme jurassicParkLightScheme() {
-    final scheme = ColorScheme.fromSeed(
-      seedColor: const Color(0xff49643e),
-      brightness: Brightness.light,
-    );
-    return scheme.copyWith(
-      primary: const Color(0xff31533a),
-      onPrimary: const Color(0xffffffff),
-      primaryContainer: const Color(0xffd2e8d0),
-      onPrimaryContainer: const Color(0xff0d2716),
-      secondary: const Color(0xffa47a24),
-      onSecondary: const Color(0xffffffff),
-      secondaryContainer: const Color(0xffffe0a2),
-      onSecondaryContainer: const Color(0xff2b1d00),
-      tertiary: const Color(0xff8f392d),
-      onTertiary: const Color(0xffffffff),
-      tertiaryContainer: const Color(0xffffdad2),
-      onTertiaryContainer: const Color(0xff3d0805),
-      surface: const Color(0xfff7f8ef),
-      onSurface: const Color(0xff191d17),
-      onSurfaceVariant: const Color(0xff42483f),
-      outline: const Color(0xff72796d),
-      outlineVariant: const Color(0xffc2c9bc),
-    );
-  }
-
-  static ColorScheme jurassicParkDarkScheme() {
-    final scheme = ColorScheme.fromSeed(
-      seedColor: const Color(0xffa9c59d),
-      brightness: Brightness.dark,
-    );
-    return scheme.copyWith(
-      primary: const Color(0xffb5d3b1),
-      onPrimary: const Color(0xff1d3722),
-      primaryContainer: const Color(0xff344f38),
-      onPrimaryContainer: const Color(0xffd2e8d0),
-      secondary: const Color(0xffe6c477),
-      onSecondary: const Color(0xff3d2e05),
-      secondaryContainer: const Color(0xff594414),
-      onSecondaryContainer: const Color(0xffffe0a2),
-      tertiary: const Color(0xffffb4a5),
-      onTertiary: const Color(0xff561f17),
-      tertiaryContainer: const Color(0xff71352b),
-      onTertiaryContainer: const Color(0xffffdad2),
-      surface: const Color(0xff151912),
-      onSurface: const Color(0xffe1e4d9),
-      onSurfaceVariant: const Color(0xffc2c9bc),
-      outline: const Color(0xff8c9387),
-      outlineVariant: const Color(0xff42483f),
-    );
-  }
-
   static ColorScheme harryPotterLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff3d4d70),
@@ -949,17 +887,6 @@ class FeechThemes {
     darkThemeData: buildThemeData(
       harryPotterDarkScheme(),
       fontFamily: "HarryP",
-    ),
-  );
-  static final appThemeJurassicPark = AppTheme(
-    name: "Jurassic Park",
-    lightThemeData: buildThemeData(
-      jurassicParkLightScheme(),
-      fontFamily: "JurassicPark",
-    ),
-    darkThemeData: buildThemeData(
-      jurassicParkDarkScheme(),
-      fontFamily: "JurassicPark",
     ),
   );
   static final appThemeLordOfTheRings = AppTheme(

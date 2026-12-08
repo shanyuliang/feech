@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../models/type_scale.dart';
-import '../models/type_style.dart';
+import '../models/theme/type_scale.dart';
+import '../models/theme/type_style.dart';
 
 class FeechTextWidget extends StatelessWidget {
   final String text;
@@ -31,22 +31,23 @@ class FeechTextWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final textTheme = TextTheme.of(context);
     final style = switch (typeStyle) {
-      TypeStyle.displayLarge => TextTheme.of(context).displayLarge,
-      TypeStyle.displayMedium => TextTheme.of(context).displayMedium,
-      TypeStyle.displaySmall => TextTheme.of(context).displaySmall,
-      TypeStyle.headlineLarge => TextTheme.of(context).headlineLarge,
-      TypeStyle.headlineMedium => TextTheme.of(context).headlineMedium,
-      TypeStyle.headlineSmall => TextTheme.of(context).headlineSmall,
-      TypeStyle.titleLarge => TextTheme.of(context).titleLarge,
-      TypeStyle.titleMedium => TextTheme.of(context).titleMedium,
-      TypeStyle.titleSmall => TextTheme.of(context).titleSmall,
-      TypeStyle.bodyLarge => TextTheme.of(context).bodyLarge,
-      TypeStyle.bodyMedium => TextTheme.of(context).bodyMedium,
-      TypeStyle.bodySmall => TextTheme.of(context).bodySmall,
-      TypeStyle.labelLarge => TextTheme.of(context).labelLarge,
-      TypeStyle.labelMedium => TextTheme.of(context).labelMedium,
-      TypeStyle.labelSmall => TextTheme.of(context).labelSmall,
+      TypeStyle.displayLarge => textTheme.displayLarge,
+      TypeStyle.displayMedium => textTheme.displayMedium,
+      TypeStyle.displaySmall => textTheme.displaySmall,
+      TypeStyle.headlineLarge => textTheme.headlineLarge,
+      TypeStyle.headlineMedium => textTheme.headlineMedium,
+      TypeStyle.headlineSmall => textTheme.headlineSmall,
+      TypeStyle.titleLarge => textTheme.titleLarge,
+      TypeStyle.titleMedium => textTheme.titleMedium,
+      TypeStyle.titleSmall => textTheme.titleSmall,
+      TypeStyle.bodyLarge => textTheme.bodyLarge,
+      TypeStyle.bodyMedium => textTheme.bodyMedium,
+      TypeStyle.bodySmall => textTheme.bodySmall,
+      TypeStyle.labelLarge => textTheme.labelLarge,
+      TypeStyle.labelMedium => textTheme.labelMedium,
+      TypeStyle.labelSmall => textTheme.labelSmall,
     };
     return Text(
       text,
