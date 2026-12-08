@@ -815,8 +815,14 @@ class FeechThemes {
   );
   static final appThemeBrisbaneOlympic = AppTheme(
     name: "Brisbane Olympic",
-    lightThemeData: buildThemeData(brisbaneOlympicLightScheme()),
-    darkThemeData: buildThemeData(brisbaneOlympicDarkScheme()),
+    lightThemeData: buildThemeData(
+      brisbaneOlympicLightScheme(),
+      fontFamily: "RobotoCondensed",
+    ),
+    darkThemeData: buildThemeData(
+      brisbaneOlympicDarkScheme(),
+      fontFamily: "RobotoCondensed",
+    ),
   );
   static final appThemeChinesePaladin1 = AppTheme(
     name: "Chinese Paladin 1",
@@ -929,7 +935,7 @@ class FeechThemes {
   );
   static final appThemeTraditional = AppTheme(
     name: "Traditional",
-    lightThemeData: buildThemeData(lightScheme(), fontFamily: "NotoSansSC"),
-    darkThemeData: buildThemeData(darkScheme(), fontFamily: "NotoSansSC"),
+    lightThemeData: buildThemeData(lightScheme(), fontFamily: "Roboto"),
+    darkThemeData: buildThemeData(darkScheme(), fontFamily: "Roboto"),
   );
 }
