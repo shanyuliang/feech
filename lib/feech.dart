@@ -168,4 +168,5 @@ export 'src/widgets/shimmer_text.dart';
 export 'src/widgets/sliver_footer.dart';
 export 'src/widgets/stt_widget/stt_settings_ui.dart';
 export 'src/widgets/stt_widget/stt_widget.dart';
+export 'src/widgets/theme_preview_widget.dart';
 export 'src/widgets/tts_widget/tts_settings_ui.dart';

@@ -31,24 +31,7 @@ class FeechTextWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = TextTheme.of(context);
-    final style = switch (typeStyle) {
-      TypeStyle.displayLarge => textTheme.displayLarge,
-      TypeStyle.displayMedium => textTheme.displayMedium,
-      TypeStyle.displaySmall => textTheme.displaySmall,
-      TypeStyle.headlineLarge => textTheme.headlineLarge,
-      TypeStyle.headlineMedium => textTheme.headlineMedium,
-      TypeStyle.headlineSmall => textTheme.headlineSmall,
-      TypeStyle.titleLarge => textTheme.titleLarge,
-      TypeStyle.titleMedium => textTheme.titleMedium,
-      TypeStyle.titleSmall => textTheme.titleSmall,
-      TypeStyle.bodyLarge => textTheme.bodyLarge,
-      TypeStyle.bodyMedium => textTheme.bodyMedium,
-      TypeStyle.bodySmall => textTheme.bodySmall,
-      TypeStyle.labelLarge => textTheme.labelLarge,
-      TypeStyle.labelMedium => textTheme.labelMedium,
-      TypeStyle.labelSmall => textTheme.labelSmall,
-    };
+    final style = typeStyle.toTextStyle(context);
     return Text(
       text,
       style: style?.copyWith(
