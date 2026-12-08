@@ -16,6 +16,7 @@ class _ThemePreviewWidgetState extends State<ThemePreviewWidget> {
     var radioValue = 0;
     return SingleChildScrollView(
       child: Column(
+        mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           const SizedBox(height: 16),
