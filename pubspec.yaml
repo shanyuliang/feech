@@ -69,7 +69,7 @@ dependencies:
   sqlite3: ">=3.9.3 <4.0.0" # https://pub.dev/packages/sqlite3
   ulid: ">=2.2.2 <3.0.0" # https://pub.dev/packages/ulid
   ulid4d: ">=2.0.0 <3.0.0" # https://pub.dev/packages/ulid4d
-  uuid: ">=4.6.0 <5.0.0" # https://pub.dev/packages/uuid
+  uuid: ">=4.7.0 <5.0.0" # https://pub.dev/packages/uuid
   version: ">=3.0.2 <4.0.0" # https://pub.dev/packages/version
   web: ">=1.1.2 <2.0.0" # https://pub.dev/packages/web
   webview_flutter: ">=4.14.1 <5.0.0" # https://pub.dev/packages/webview_flutter
