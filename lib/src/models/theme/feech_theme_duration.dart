@@ -24,6 +24,11 @@ class const FeechThemeDuration({
   final Duration long3 = const Duration(milliseconds: 550),
   final Duration long4 = const Duration(milliseconds: 600),
 }) extends ThemeExtension<FeechThemeDuration> with _$FeechThemeDuration {
+  factory FeechThemeDuration.fromJson(Map<String, dynamic> json) =>
+      _$FeechThemeDurationFromJson(json);
+
+  Map<String, dynamic> toJson() => _$FeechThemeDurationToJson(this);
+
   @override
   ThemeExtension<FeechThemeDuration> copyWith({
     Duration? short1,

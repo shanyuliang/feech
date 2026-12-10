@@ -18,6 +18,11 @@ class const FeechThemeElevation({
   final int resting4 = 8,
   final int resting5 = 12,
 }) extends ThemeExtension<FeechThemeElevation> with _$FeechThemeElevation {
+  factory FeechThemeElevation.fromJson(Map<String, dynamic> json) =>
+      _$FeechThemeElevationFromJson(json);
+
+  Map<String, dynamic> toJson() => _$FeechThemeElevationToJson(this);
+
   @override
   FeechThemeElevation copyWith({
     int? resting0,

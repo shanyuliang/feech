@@ -30,6 +30,11 @@ class const FeechThemeSpacing({
   final int space800 = 64,
   final int space900 = 72,
 }) extends ThemeExtension<FeechThemeSpacing> with _$FeechThemeSpacing {
+  factory FeechThemeSpacing.fromJson(Map<String, dynamic> json) =>
+      _$FeechThemeSpacingFromJson(json);
+
+  Map<String, dynamic> toJson() => _$FeechThemeSpacingToJson(this);
+
   @override
   FeechThemeSpacing copyWith({
     int? space0,

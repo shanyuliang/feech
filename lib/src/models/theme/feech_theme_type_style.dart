@@ -1,6 +1,8 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:material_ui/material_ui.dart';
+part 'feech_theme_type_style.freezed.dart';
 
-@immutable
+@freezed
 class const FeechThemeTypeStyle({
   final TextStyle displayLarge = const TextStyle(
     fontSize: 57,
@@ -86,42 +88,7 @@ class const FeechThemeTypeStyle({
     fontWeight: FontWeight.w500,
     letterSpacing: 0.5,
   ),
-}) {
-  FeechThemeTypeStyle copyWith({
-    TextStyle? displayLarge,
-    TextStyle? displayMedium,
-    TextStyle? displaySmall,
-    TextStyle? headlineLarge,
-    TextStyle? headlineMedium,
-    TextStyle? headlineSmall,
-    TextStyle? titleLarge,
-    TextStyle? titleMedium,
-    TextStyle? titleSmall,
-    TextStyle? bodyLarge,
-    TextStyle? bodyMedium,
-    TextStyle? bodySmall,
-    TextStyle? labelLarge,
-    TextStyle? labelMedium,
-    TextStyle? labelSmall,
-  }) {
-    return FeechThemeTypeStyle(
-      displayLarge: displayLarge ?? this.displayLarge,
-      displayMedium: displayMedium ?? this.displayMedium,
-      displaySmall: displaySmall ?? this.displaySmall,
-      headlineLarge: headlineLarge ?? this.headlineLarge,
-      headlineMedium: headlineMedium ?? this.headlineMedium,
-      headlineSmall: headlineSmall ?? this.headlineSmall,
-      titleLarge: titleLarge ?? this.titleLarge,
-      titleMedium: titleMedium ?? this.titleMedium,
-      titleSmall: titleSmall ?? this.titleSmall,
-      bodyLarge: bodyLarge ?? this.bodyLarge,
-      bodyMedium: bodyMedium ?? this.bodyMedium,
-      bodySmall: bodySmall ?? this.bodySmall,
-      labelLarge: labelLarge ?? this.labelLarge,
-      labelMedium: labelMedium ?? this.labelMedium,
-      labelSmall: labelSmall ?? this.labelSmall,
-    );
-  }
+})  with _$FeechThemeTypeStyle {
 
   static FeechThemeTypeStyle lerp(
     FeechThemeTypeStyle a,
