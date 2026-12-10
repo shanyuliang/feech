@@ -1,94 +1,124 @@
+import 'dart:ui';
+
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:material_ui/material_ui.dart';
+
+import 'feech_theme_text_style.dart';
+
 part 'feech_theme_type_style.freezed.dart';
 
+part 'feech_theme_type_style.g.dart';
+
 @freezed
+@JsonSerializable()
 class const FeechThemeTypeStyle({
-  final TextStyle displayLarge = const TextStyle(
+  final FeechThemeTextStyle displayLarge = const FeechThemeTextStyle(
     fontSize: 57,
-    height: 64 / 57,
-    fontWeight: FontWeight.w400,
+    lineHeight: 64,
+    fontWeight: 400,
     letterSpacing: -0.25,
   ),
-  final TextStyle displayMedium = const TextStyle(
+  final FeechThemeTextStyle displayMedium = const FeechThemeTextStyle(
     fontSize: 45,
-    height: 52 / 45,
-    fontWeight: FontWeight.w400,
+    lineHeight: 52,
+    fontWeight: 400,
+    letterSpacing: 0,
   ),
-  final TextStyle displaySmall = const TextStyle(
+  final FeechThemeTextStyle displaySmall = const FeechThemeTextStyle(
     fontSize: 36,
-    height: 44 / 36,
-    fontWeight: FontWeight.w400,
+    lineHeight: 44,
+    fontWeight: 400,
+    letterSpacing: 0,
   ),
-  final TextStyle headlineLarge = const TextStyle(
+  final FeechThemeTextStyle headlineLarge = const FeechThemeTextStyle(
     fontSize: 32,
-    height: 40 / 32,
-    fontWeight: FontWeight.w400,
+    lineHeight: 40,
+    fontWeight: 400,
+    letterSpacing: 0,
   ),
-  final TextStyle headlineMedium = const TextStyle(
+  final FeechThemeTextStyle headlineMedium = const FeechThemeTextStyle(
     fontSize: 28,
-    height: 36 / 28,
-    fontWeight: FontWeight.w400,
+    lineHeight: 36,
+    fontWeight: 400,
+    letterSpacing: 0,
   ),
-  final TextStyle headlineSmall = const TextStyle(
+  final FeechThemeTextStyle headlineSmall = const FeechThemeTextStyle(
     fontSize: 24,
-    height: 32 / 24,
-    fontWeight: FontWeight.w400,
+    lineHeight: 32,
+    fontWeight: 400,
+    letterSpacing: 0,
   ),
-  final TextStyle titleLarge = const TextStyle(
+  final FeechThemeTextStyle titleLarge = const FeechThemeTextStyle(
     fontSize: 22,
-    height: 28 / 22,
-    fontWeight: FontWeight.w400,
+    lineHeight: 28,
+    fontWeight: 400,
+    letterSpacing: 0,
   ),
-  final TextStyle titleMedium = const TextStyle(
+  final FeechThemeTextStyle titleMedium = const FeechThemeTextStyle(
     fontSize: 16,
-    height: 24 / 16,
-    fontWeight: FontWeight.w500,
+    lineHeight: 24,
+    fontWeight: 500,
     letterSpacing: 0.15,
   ),
-  final TextStyle titleSmall = const TextStyle(
+  final FeechThemeTextStyle titleSmall = const FeechThemeTextStyle(
     fontSize: 14,
-    height: 20 / 14,
-    fontWeight: FontWeight.w500,
+    lineHeight: 20,
+    fontWeight: 500,
     letterSpacing: 0.1,
   ),
-  final TextStyle bodyLarge = const TextStyle(
+  final FeechThemeTextStyle bodyLarge = const FeechThemeTextStyle(
     fontSize: 16,
-    height: 24 / 16,
-    fontWeight: FontWeight.w400,
+    lineHeight: 24,
+    fontWeight: 400,
     letterSpacing: 0.5,
   ),
-  final TextStyle bodyMedium = const TextStyle(
+  final FeechThemeTextStyle bodyMedium = const FeechThemeTextStyle(
     fontSize: 14,
-    height: 20 / 14,
-    fontWeight: FontWeight.w400,
+    lineHeight: 20,
+    fontWeight: 400,
     letterSpacing: 0.25,
   ),
-  final TextStyle bodySmall = const TextStyle(
+  final FeechThemeTextStyle bodySmall = const FeechThemeTextStyle(
     fontSize: 12,
-    height: 16 / 12,
-    fontWeight: FontWeight.w400,
+    lineHeight: 16,
+    fontWeight: 400,
     letterSpacing: 0.4,
   ),
-  final TextStyle labelLarge = const TextStyle(
+  final FeechThemeTextStyle labelLarge = const FeechThemeTextStyle(
     fontSize: 14,
-    height: 20 / 14,
-    fontWeight: FontWeight.w500,
+    lineHeight: 20,
+    fontWeight: 500,
     letterSpacing: 0.1,
   ),
-  final TextStyle labelMedium = const TextStyle(
+  final FeechThemeTextStyle labelMedium = const FeechThemeTextStyle(
     fontSize: 12,
-    height: 16 / 12,
-    fontWeight: FontWeight.w500,
+    lineHeight: 16,
+    fontWeight: 500,
     letterSpacing: 0.5,
   ),
-  final TextStyle labelSmall = const TextStyle(
+  final FeechThemeTextStyle labelSmall = const FeechThemeTextStyle(
     fontSize: 11,
-    height: 16 / 11,
-    fontWeight: FontWeight.w500,
+    lineHeight: 16,
+    fontWeight: 500,
     letterSpacing: 0.5,
   ),
-})  with _$FeechThemeTypeStyle {
+}) with _$FeechThemeTypeStyle {
+  factory FeechThemeTypeStyle.fromJson(Map<String, dynamic> json) =>
+      _$FeechThemeTypeStyleFromJson(json);
+
+  Map<String, dynamic> toJson() => _$FeechThemeTypeStyleToJson(this);
+
+  static FeechThemeTextStyle lerpTextStyle(
+    FeechThemeTextStyle a,
+    FeechThemeTextStyle b,
+    double t,
+  ) {
+    return FeechThemeTextStyle(
+      fontSize: lerpDouble(a.fontSize, b.fontSize, t)!.round(),
+      lineHeight: lerpDouble(a.lineHeight, b.lineHeight, t)!.round(),
+      fontWeight: lerpDouble(a.fontWeight, b.fontWeight, t)!.round(),
+      letterSpacing: lerpDouble(a.letterSpacing, b.letterSpacing, t)!,
+    );
+  }
 
   static FeechThemeTypeStyle lerp(
     FeechThemeTypeStyle a,
@@ -96,21 +126,21 @@ class const FeechThemeTypeStyle({
     double t,
   ) {
     return FeechThemeTypeStyle(
-      displayLarge: TextStyle.lerp(a.displayLarge, b.displayLarge, t)!,
-      displayMedium: TextStyle.lerp(a.displayMedium, b.displayMedium, t)!,
-      displaySmall: TextStyle.lerp(a.displaySmall, b.displaySmall, t)!,
-      headlineLarge: TextStyle.lerp(a.headlineLarge, b.headlineLarge, t)!,
-      headlineMedium: TextStyle.lerp(a.headlineMedium, b.headlineMedium, t)!,
-      headlineSmall: TextStyle.lerp(a.headlineSmall, b.headlineSmall, t)!,
-      titleLarge: TextStyle.lerp(a.titleLarge, b.titleLarge, t)!,
-      titleMedium: TextStyle.lerp(a.titleMedium, b.titleMedium, t)!,
-      titleSmall: TextStyle.lerp(a.titleSmall, b.titleSmall, t)!,
-      bodyLarge: TextStyle.lerp(a.bodyLarge, b.bodyLarge, t)!,
-      bodyMedium: TextStyle.lerp(a.bodyMedium, b.bodyMedium, t)!,
-      bodySmall: TextStyle.lerp(a.bodySmall, b.bodySmall, t)!,
-      labelLarge: TextStyle.lerp(a.labelLarge, b.labelLarge, t)!,
-      labelMedium: TextStyle.lerp(a.labelMedium, b.labelMedium, t)!,
-      labelSmall: TextStyle.lerp(a.labelSmall, b.labelSmall, t)!,
+      displayLarge: lerpTextStyle(a.displayLarge, b.displayLarge, t),
+      displayMedium: lerpTextStyle(a.displayMedium, b.displayMedium, t),
+      displaySmall: lerpTextStyle(a.displaySmall, b.displaySmall, t),
+      headlineLarge: lerpTextStyle(a.headlineLarge, b.headlineLarge, t),
+      headlineMedium: lerpTextStyle(a.headlineMedium, b.headlineMedium, t),
+      headlineSmall: lerpTextStyle(a.headlineSmall, b.headlineSmall, t),
+      titleLarge: lerpTextStyle(a.titleLarge, b.titleLarge, t),
+      titleMedium: lerpTextStyle(a.titleMedium, b.titleMedium, t),
+      titleSmall: lerpTextStyle(a.titleSmall, b.titleSmall, t),
+      bodyLarge: lerpTextStyle(a.bodyLarge, b.bodyLarge, t),
+      bodyMedium: lerpTextStyle(a.bodyMedium, b.bodyMedium, t),
+      bodySmall: lerpTextStyle(a.bodySmall, b.bodySmall, t),
+      labelLarge: lerpTextStyle(a.labelLarge, b.labelLarge, t),
+      labelMedium: lerpTextStyle(a.labelMedium, b.labelMedium, t),
+      labelSmall: lerpTextStyle(a.labelSmall, b.labelSmall, t),
     );
   }
 }
