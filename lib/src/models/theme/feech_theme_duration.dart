@@ -4,35 +4,20 @@ import 'package:material_ui/material_ui.dart';
 
 // https://m3.material.io/styles/motion/easing-and-duration/tokens-specs
 @immutable
-class FeechThemeDuration extends ThemeExtension<FeechThemeDuration> {
-  final Duration short1;
-  final Duration short2;
-  final Duration short3;
-  final Duration short4;
-  final Duration medium1;
-  final Duration medium2;
-  final Duration medium3;
-  final Duration medium4;
-  final Duration long1;
-  final Duration long2;
-  final Duration long3;
-  final Duration long4;
-
-  const FeechThemeDuration({
-    this.short1 = const Duration(milliseconds: 50),
-    this.short2 = const Duration(milliseconds: 100),
-    this.short3 = const Duration(milliseconds: 150),
-    this.short4 = const Duration(milliseconds: 200),
-    this.medium1 = const Duration(milliseconds: 250),
-    this.medium2 = const Duration(milliseconds: 300),
-    this.medium3 = const Duration(milliseconds: 350),
-    this.medium4 = const Duration(milliseconds: 400),
-    this.long1 = const Duration(milliseconds: 450),
-    this.long2 = const Duration(milliseconds: 500),
-    this.long3 = const Duration(milliseconds: 550),
-    this.long4 = const Duration(milliseconds: 600),
-  });
-
+class const FeechThemeDuration({
+  final Duration short1 = const Duration(milliseconds: 50),
+  final Duration short2 = const Duration(milliseconds: 100),
+  final Duration short3 = const Duration(milliseconds: 150),
+  final Duration short4 = const Duration(milliseconds: 200),
+  final Duration medium1 = const Duration(milliseconds: 250),
+  final Duration medium2 = const Duration(milliseconds: 300),
+  final Duration medium3 = const Duration(milliseconds: 350),
+  final Duration medium4 = const Duration(milliseconds: 400),
+  final Duration long1 = const Duration(milliseconds: 450),
+  final Duration long2 = const Duration(milliseconds: 500),
+  final Duration long3 = const Duration(milliseconds: 550),
+  final Duration long4 = const Duration(milliseconds: 600),
+}) extends ThemeExtension<FeechThemeDuration> {
   @override
   ThemeExtension<FeechThemeDuration> copyWith({
     Duration? short1,

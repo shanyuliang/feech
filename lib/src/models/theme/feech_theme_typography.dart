@@ -4,15 +4,10 @@ import 'feech_theme_type_style.dart';
 
 // https://m3.material.io/styles/typography/type-scale-token
 @immutable
-class FeechThemeTypography extends ThemeExtension<FeechThemeTypography> {
-  final FeechThemeTypeStyle baseline;
-  final FeechThemeTypeStyle? emphasized;
-
-  const FeechThemeTypography({
-    this.baseline = const FeechThemeTypeStyle(),
-    this.emphasized,
-  });
-
+class const FeechThemeTypography({
+  final FeechThemeTypeStyle baseline = const FeechThemeTypeStyle(),
+  final FeechThemeTypeStyle? emphasized,
+}) extends ThemeExtension<FeechThemeTypography> {
   @override
   FeechThemeTypography copyWith({
     FeechThemeTypeStyle? baseline,

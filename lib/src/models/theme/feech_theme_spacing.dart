@@ -4,47 +4,26 @@ import 'package:material_ui/material_ui.dart';
 
 // https://m3.material.io/styles/spacing/tokens
 @immutable
-class FeechThemeSpacing extends ThemeExtension<FeechThemeSpacing> {
-  final int space0;
-  final int space25;
-  final int space50;
-  final int space75;
-  final int space100;
-  final int space125;
-  final int space150;
-  final int space175;
-  final int space200;
-  final int space250;
-  final int space300;
-  final int space400;
-  final int space450;
-  final int space500;
-  final int space600;
-  final int space700;
-  final int space800;
-  final int space900;
-
-  const FeechThemeSpacing({
-    this.space0 = 0,
-    this.space25 = 2,
-    this.space50 = 4,
-    this.space75 = 6,
-    this.space100 = 8,
-    this.space125 = 10,
-    this.space150 = 12,
-    this.space175 = 14,
-    this.space200 = 16,
-    this.space250 = 20,
-    this.space300 = 24,
-    this.space400 = 32,
-    this.space450 = 36,
-    this.space500 = 40,
-    this.space600 = 48,
-    this.space700 = 56,
-    this.space800 = 64,
-    this.space900 = 72,
-  });
-
+class const FeechThemeSpacing({
+  final int space0 = 0,
+  final int space25 = 2,
+  final int space50 = 4,
+  final int space75 = 6,
+  final int space100 = 8,
+  final int space125 = 10,
+  final int space150 = 12,
+  final int space175 = 14,
+  final int space200 = 16,
+  final int space250 = 20,
+  final int space300 = 24,
+  final int space400 = 32,
+  final int space450 = 36,
+  final int space500 = 40,
+  final int space600 = 48,
+  final int space700 = 56,
+  final int space800 = 64,
+  final int space900 = 72,
+}) extends ThemeExtension<FeechThemeSpacing> {
   @override
   FeechThemeSpacing copyWith({
     int? space0,

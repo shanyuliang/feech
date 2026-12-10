@@ -1,116 +1,92 @@
 import 'package:material_ui/material_ui.dart';
 
 @immutable
-class FeechThemeTypeStyle {
-  final TextStyle displayLarge;
-  final TextStyle displayMedium;
-  final TextStyle displaySmall;
-  final TextStyle headlineLarge;
-  final TextStyle headlineMedium;
-  final TextStyle headlineSmall;
-  final TextStyle titleLarge;
-  final TextStyle titleMedium;
-  final TextStyle titleSmall;
-  final TextStyle bodyLarge;
-  final TextStyle bodyMedium;
-  final TextStyle bodySmall;
-  final TextStyle labelLarge;
-  final TextStyle labelMedium;
-  final TextStyle labelSmall;
-
-  const FeechThemeTypeStyle({
-    this.displayLarge = const TextStyle(
-      fontSize: 57,
-      height: 64 / 57,
-      fontWeight: FontWeight.w400,
-      letterSpacing: -0.25,
-    ),
-    this.displayMedium = const TextStyle(
-      fontSize: 45,
-      height: 52 / 45,
-      fontWeight: FontWeight.w400,
-      letterSpacing: 0,
-    ),
-    this.displaySmall = const TextStyle(
-      fontSize: 36,
-      height: 44 / 36,
-      fontWeight: FontWeight.w400,
-      letterSpacing: 0,
-    ),
-    this.headlineLarge = const TextStyle(
-      fontSize: 32,
-      height: 40 / 32,
-      fontWeight: FontWeight.w400,
-      letterSpacing: 0,
-    ),
-    this.headlineMedium = const TextStyle(
-      fontSize: 28,
-      height: 36 / 28,
-      fontWeight: FontWeight.w400,
-      letterSpacing: 0,
-    ),
-    this.headlineSmall = const TextStyle(
-      fontSize: 24,
-      height: 32 / 24,
-      fontWeight: FontWeight.w400,
-      letterSpacing: 0,
-    ),
-    this.titleLarge = const TextStyle(
-      fontSize: 22,
-      height: 28 / 22,
-      fontWeight: FontWeight.w400,
-      letterSpacing: 0,
-    ),
-    this.titleMedium = const TextStyle(
-      fontSize: 16,
-      height: 24 / 16,
-      fontWeight: FontWeight.w500,
-      letterSpacing: 0.15,
-    ),
-    this.titleSmall = const TextStyle(
-      fontSize: 14,
-      height: 20 / 14,
-      fontWeight: FontWeight.w500,
-      letterSpacing: 0.1,
-    ),
-    this.bodyLarge = const TextStyle(
-      fontSize: 16,
-      height: 24 / 16,
-      fontWeight: FontWeight.w400,
-      letterSpacing: 0.5,
-    ),
-    this.bodyMedium = const TextStyle(
-      fontSize: 14,
-      height: 20 / 14,
-      fontWeight: FontWeight.w400,
-      letterSpacing: 0.25,
-    ),
-    this.bodySmall = const TextStyle(
-      fontSize: 12,
-      height: 16 / 12,
-      fontWeight: FontWeight.w400,
-      letterSpacing: 0.4,
-    ),
-    this.labelLarge = const TextStyle(
-      fontSize: 14,
-      height: 20 / 14,
-      fontWeight: FontWeight.w500,
-      letterSpacing: 0.1,
-    ),
-    this.labelMedium = const TextStyle(
-      fontSize: 12,
-      height: 16 / 12,
-      fontWeight: FontWeight.w500,
-      letterSpacing: 0.5,
-    ),
-    this.labelSmall = const TextStyle(
-      fontSize: 11,
-      height: 16 / 11,
-      fontWeight: FontWeight.w500,
-      letterSpacing: 0.5,
-    ),
-  });
-
+class const FeechThemeTypeStyle({
+  final TextStyle displayLarge = const TextStyle(
+    fontSize: 57,
+    height: 64 / 57,
+    fontWeight: FontWeight.w400,
+    letterSpacing: -0.25,
+  ),
+  final TextStyle displayMedium = const TextStyle(
+    fontSize: 45,
+    height: 52 / 45,
+    fontWeight: FontWeight.w400,
+  ),
+  final TextStyle displaySmall = const TextStyle(
+    fontSize: 36,
+    height: 44 / 36,
+    fontWeight: FontWeight.w400,
+  ),
+  final TextStyle headlineLarge = const TextStyle(
+    fontSize: 32,
+    height: 40 / 32,
+    fontWeight: FontWeight.w400,
+  ),
+  final TextStyle headlineMedium = const TextStyle(
+    fontSize: 28,
+    height: 36 / 28,
+    fontWeight: FontWeight.w400,
+  ),
+  final TextStyle headlineSmall = const TextStyle(
+    fontSize: 24,
+    height: 32 / 24,
+    fontWeight: FontWeight.w400,
+  ),
+  final TextStyle titleLarge = const TextStyle(
+    fontSize: 22,
+    height: 28 / 22,
+    fontWeight: FontWeight.w400,
+  ),
+  final TextStyle titleMedium = const TextStyle(
+    fontSize: 16,
+    height: 24 / 16,
+    fontWeight: FontWeight.w500,
+    letterSpacing: 0.15,
+  ),
+  final TextStyle titleSmall = const TextStyle(
+    fontSize: 14,
+    height: 20 / 14,
+    fontWeight: FontWeight.w500,
+    letterSpacing: 0.1,
+  ),
+  final TextStyle bodyLarge = const TextStyle(
+    fontSize: 16,
+    height: 24 / 16,
+    fontWeight: FontWeight.w400,
+    letterSpacing: 0.5,
+  ),
+  final TextStyle bodyMedium = const TextStyle(
+    fontSize: 14,
+    height: 20 / 14,
+    fontWeight: FontWeight.w400,
+    letterSpacing: 0.25,
+  ),
+  final TextStyle bodySmall = const TextStyle(
+    fontSize: 12,
+    height: 16 / 12,
+    fontWeight: FontWeight.w400,
+    letterSpacing: 0.4,
+  ),
+  final TextStyle labelLarge = const TextStyle(
+    fontSize: 14,
+    height: 20 / 14,
+    fontWeight: FontWeight.w500,
+    letterSpacing: 0.1,
+  ),
+  final TextStyle labelMedium = const TextStyle(
+    fontSize: 12,
+    height: 16 / 12,
+    fontWeight: FontWeight.w500,
+    letterSpacing: 0.5,
+  ),
+  final TextStyle labelSmall = const TextStyle(
+    fontSize: 11,
+    height: 16 / 11,
+    fontWeight: FontWeight.w500,
+    letterSpacing: 0.5,
+  ),
+}) {
   FeechThemeTypeStyle copyWith({
     TextStyle? displayLarge,
     TextStyle? displayMedium,

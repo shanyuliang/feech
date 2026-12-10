@@ -1,11 +1,14 @@
 import "package:material_ui/material_ui.dart";
 
 import "../models/theme/feech_theme_duration.dart";
+import "../models/theme/feech_theme_elevation.dart";
 import "../models/theme/feech_theme_spacing.dart";
 import "../models/theme/feech_theme_typography.dart";
+import "../models/theme/feech_theme.dart";
 
 class ThemeCollection {
-  static ThemeData buildThemeData(ColorScheme colorScheme, {
+  static ThemeData buildThemeData(
+    ColorScheme colorScheme, {
     String? fontFamily,
   }) {
     return ThemeData(
@@ -17,6 +20,7 @@ class ThemeCollection {
         const FeechThemeSpacing(),
         const FeechThemeElevation(),
         const FeechThemeDuration(),
+        const FeechThemeTypography(),
       ],
     );
   }
@@ -798,7 +802,7 @@ class ThemeCollection {
     );
   }
 
-  static final appThemeBlackMythWukong = AppTheme(
+  static final appThemeBlackMythWukong = FeechTheme(
     name: "Black Myth: Wukong",
     lightThemeData: buildThemeData(
       blackMythWukongLightScheme(),
@@ -809,7 +813,7 @@ class ThemeCollection {
       fontFamily: "HYBlackMythU",
     ),
   );
-  static final appThemeBrisbaneOlympic = AppTheme(
+  static final appThemeBrisbaneOlympic = FeechTheme(
     name: "Brisbane Olympic",
     lightThemeData: buildThemeData(
       brisbaneOlympicLightScheme(),
@@ -820,7 +824,7 @@ class ThemeCollection {
       fontFamily: "RobotoCondensed",
     ),
   );
-  static final appThemeChinesePaladin1 = AppTheme(
+  static final appThemeChinesePaladin1 = FeechTheme(
     name: "Chinese Paladin 1",
     lightThemeData: buildThemeData(
       chinesePaladin1LightScheme(),
@@ -831,7 +835,7 @@ class ThemeCollection {
       fontFamily: "MaShanZheng",
     ),
   );
-  static final appThemeChristmas = AppTheme(
+  static final appThemeChristmas = FeechTheme(
     name: "Christmas",
     lightThemeData: buildThemeData(
       christmasLightScheme(),
@@ -842,7 +846,7 @@ class ThemeCollection {
       fontFamily: "MountainsOfChristmas",
     ),
   );
-  static final appThemeChronoTrigger = AppTheme(
+  static final appThemeChronoTrigger = FeechTheme(
     name: "Chrono Trigger",
     lightThemeData: buildThemeData(
       chronoTriggerLightScheme(),
@@ -853,7 +857,7 @@ class ThemeCollection {
       fontFamily: "ChronoType",
     ),
   );
-  static final appThemeFinalFantasy6 = AppTheme(
+  static final appThemeFinalFantasy6 = FeechTheme(
     name: "Final Fantasy 6",
     lightThemeData: buildThemeData(
       finalFantasy6LightScheme(),
@@ -864,12 +868,12 @@ class ThemeCollection {
       fontFamily: "PixelifySans",
     ),
   );
-  static final appThemeFriends = AppTheme(
+  static final appThemeFriends = FeechTheme(
     name: "Friends",
     lightThemeData: buildThemeData(friendsLightScheme(), fontFamily: "GabrWFF"),
     darkThemeData: buildThemeData(friendsDarkScheme(), fontFamily: "GabrWFF"),
   );
-  static final appThemeHalloween = AppTheme(
+  static final appThemeHalloween = FeechTheme(
     name: "Halloween",
     lightThemeData: buildThemeData(
       halloweenLightScheme(),
@@ -880,7 +884,7 @@ class ThemeCollection {
       fontFamily: "Creepster",
     ),
   );
-  static final appThemeHarryPotter = AppTheme(
+  static final appThemeHarryPotter = FeechTheme(
     name: "Harry Potter",
     lightThemeData: buildThemeData(
       harryPotterLightScheme(),
@@ -891,7 +895,7 @@ class ThemeCollection {
       fontFamily: "HarryP",
     ),
   );
-  static final appThemeLordOfTheRings = AppTheme(
+  static final appThemeLordOfTheRings = FeechTheme(
     name: "Lord of the Rings",
     lightThemeData: buildThemeData(
       lordOfTheRingsLightScheme(),
@@ -902,7 +906,7 @@ class ThemeCollection {
       fontFamily: "Ringbearer",
     ),
   );
-  static final appThemeMarioKart8 = AppTheme(
+  static final appThemeMarioKart8 = FeechTheme(
     name: "Mario Kart 8",
     lightThemeData: buildThemeData(
       marioKart8LightScheme(),
@@ -913,12 +917,12 @@ class ThemeCollection {
       fontFamily: "RacingSansOne",
     ),
   );
-  static final appThemeSimples = AppTheme(
+  static final appThemeSimples = FeechTheme(
     name: "Simples",
     lightThemeData: buildThemeData(simplesColorScheme()),
     darkThemeData: buildThemeData(simplesColorScheme()),
   );
-  static final appThemeSunbreak = AppTheme(
+  static final appThemeSunbreak = FeechTheme(
     name: "Sunbreak",
     lightThemeData: buildThemeData(
       sunbreakLightScheme(),
@@ -929,7 +933,7 @@ class ThemeCollection {
       fontFamily: "CinzelDecorative",
     ),
   );
-  static final appThemeTraditional = AppTheme(
+  static final appThemeTraditional = FeechTheme(
     name: "Traditional",
     lightThemeData: buildThemeData(lightScheme(), fontFamily: "Roboto"),
     darkThemeData: buildThemeData(darkScheme(), fontFamily: "Roboto"),

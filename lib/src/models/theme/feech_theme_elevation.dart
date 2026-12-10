@@ -4,23 +4,14 @@ import 'package:material_ui/material_ui.dart';
 
 // https://m3.material.io/styles/elevation/tokens
 @immutable
-class FeechThemeElevation extends ThemeExtension<FeechThemeElevation> {
-  final int resting0;
-  final int resting1;
-  final int resting2;
-  final int resting3;
-  final int resting4;
-  final int resting5;
-
-  const FeechThemeElevation({
-    this.resting0 = 0,
-    this.resting1 = 1,
-    this.resting2 = 3,
-    this.resting3 = 6,
-    this.resting4 = 8,
-    this.resting5 = 12,
-  });
-
+class const FeechThemeElevation({
+  final int resting0 = 0,
+  final int resting1 = 1,
+  final int resting2 = 3,
+  final int resting3 = 6,
+  final int resting4 = 8,
+  final int resting5 = 12,
+}) extends ThemeExtension<FeechThemeElevation> {
   @override
   FeechThemeElevation copyWith({
     int? resting0,
