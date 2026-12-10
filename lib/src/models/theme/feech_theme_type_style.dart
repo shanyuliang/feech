@@ -8,6 +8,7 @@ part 'feech_theme_type_style.freezed.dart';
 
 part 'feech_theme_type_style.g.dart';
 
+// https://m3.material.io/styles/typography/type-scale-token
 @freezed
 @JsonSerializable()
 class const FeechThemeTypeStyle({

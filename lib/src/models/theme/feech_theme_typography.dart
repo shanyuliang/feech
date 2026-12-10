@@ -1,13 +1,24 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'feech_theme_type_style.dart';
 
+part 'feech_theme_typography.freezed.dart';
+
+part 'feech_theme_typography.g.dart';
+
 // https://m3.material.io/styles/typography/type-scale-token
-@immutable
+@Freezed(copyWith: false)
+@JsonSerializable()
 class const FeechThemeTypography({
   final FeechThemeTypeStyle baseline = const FeechThemeTypeStyle(),
-  final FeechThemeTypeStyle? emphasized,
-}) extends ThemeExtension<FeechThemeTypography> {
+  final FeechThemeTypeStyle emphasized = const FeechThemeTypeStyle(),
+}) extends ThemeExtension<FeechThemeTypography> with _$FeechThemeTypography {
+  factory FeechThemeTypography.fromJson(Map<String, dynamic> json) =>
+      _$FeechThemeTypographyFromJson(json);
+
+  Map<String, dynamic> toJson() => _$FeechThemeTypographyToJson(this);
+
   @override
   FeechThemeTypography copyWith({
     FeechThemeTypeStyle? baseline,
@@ -27,9 +38,7 @@ class const FeechThemeTypography({
     if (other is! FeechThemeTypography) return this;
     return FeechThemeTypography(
       baseline: FeechThemeTypeStyle.lerp(baseline, other.baseline, t),
-      emphasized: emphasized == null || other.emphasized == null
-          ? null
-          : FeechThemeTypeStyle.lerp(emphasized!, other.emphasized!, t),
+      emphasized: FeechThemeTypeStyle.lerp(emphasized, other.emphasized, t),
     );
   }
 }
