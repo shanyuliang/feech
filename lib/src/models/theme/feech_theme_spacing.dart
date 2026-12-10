@@ -1,9 +1,15 @@
 import 'dart:ui';
 
+import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:material_ui/material_ui.dart';
 
+part 'feech_theme_spacing.freezed.dart';
+
+part 'feech_theme_spacing.g.dart';
+
 // https://m3.material.io/styles/spacing/tokens
-@immutable
+@Freezed(copyWith: false)
+@JsonSerializable()
 class const FeechThemeSpacing({
   final int space0 = 0,
   final int space25 = 2,
@@ -23,7 +29,7 @@ class const FeechThemeSpacing({
   final int space700 = 56,
   final int space800 = 64,
   final int space900 = 72,
-}) extends ThemeExtension<FeechThemeSpacing> {
+}) extends ThemeExtension<FeechThemeSpacing> with _$FeechThemeSpacing {
   @override
   FeechThemeSpacing copyWith({
     int? space0,
