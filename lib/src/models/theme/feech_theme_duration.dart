@@ -1,9 +1,15 @@
 import 'dart:ui';
 
+import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:material_ui/material_ui.dart';
 
+part 'feech_theme_duration.freezed.dart';
+
+part 'feech_theme_duration.g.dart';
+
 // https://m3.material.io/styles/motion/easing-and-duration/tokens-specs
-@immutable
+@Freezed(copyWith: false)
+@JsonSerializable()
 class const FeechThemeDuration({
   final Duration short1 = const Duration(milliseconds: 50),
   final Duration short2 = const Duration(milliseconds: 100),
@@ -17,7 +23,7 @@ class const FeechThemeDuration({
   final Duration long2 = const Duration(milliseconds: 500),
   final Duration long3 = const Duration(milliseconds: 550),
   final Duration long4 = const Duration(milliseconds: 600),
-}) extends ThemeExtension<FeechThemeDuration> {
+}) extends ThemeExtension<FeechThemeDuration> with _$FeechThemeDuration {
   @override
   ThemeExtension<FeechThemeDuration> copyWith({
     Duration? short1,

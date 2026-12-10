@@ -1,9 +1,15 @@
 import 'dart:ui';
 
+import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:material_ui/material_ui.dart';
 
+part 'feech_theme_elevation.freezed.dart';
+
+part 'feech_theme_elevation.g.dart';
+
 // https://m3.material.io/styles/elevation/tokens
-@immutable
+@Freezed(copyWith: false)
+@JsonSerializable()
 class const FeechThemeElevation({
   final int resting0 = 0,
   final int resting1 = 1,
@@ -11,7 +17,7 @@ class const FeechThemeElevation({
   final int resting3 = 6,
   final int resting4 = 8,
   final int resting5 = 12,
-}) extends ThemeExtension<FeechThemeElevation> {
+}) extends ThemeExtension<FeechThemeElevation> with _$FeechThemeElevation {
   @override
   FeechThemeElevation copyWith({
     int? resting0,
