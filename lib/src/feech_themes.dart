@@ -1,7 +1,7 @@
 import "package:material_ui/material_ui.dart";
 
-import "models/theme/app_motion.dart";
-import "models/theme/app_spacing.dart";
+import "models/theme/feech_theme_duration.dart";
+import "models/theme/feech_theme_spacing.dart";
 import "models/theme/app_theme.dart";
 
 class FeechThemes {
@@ -15,7 +15,7 @@ class FeechThemes {
       fontFamily: fontFamily,
       package: 'feech',
       extensions: [
-        const AppSpacing(xxs: 4, xs: 8, s: 12, m: 16, l: 24, xl: 32, xxl: 48),
+        const FeechThemeSpacing(),
         const AppMotion(
           fast: Duration(milliseconds: 100),
           normal: Duration(milliseconds: 200),
