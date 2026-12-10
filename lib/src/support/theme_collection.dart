@@ -1,12 +1,11 @@
 import "package:material_ui/material_ui.dart";
 
-import "models/theme/feech_theme_duration.dart";
-import "models/theme/feech_theme_spacing.dart";
-import "models/theme/app_theme.dart";
+import "../models/theme/feech_theme_duration.dart";
+import "../models/theme/feech_theme_spacing.dart";
+import "../models/theme/feech_theme_typography.dart";
 
-class FeechThemes {
-  static ThemeData buildThemeData(
-    ColorScheme colorScheme, {
+class ThemeCollection {
+  static ThemeData buildThemeData(ColorScheme colorScheme, {
     String? fontFamily,
   }) {
     return ThemeData(
@@ -16,11 +15,8 @@ class FeechThemes {
       package: 'feech',
       extensions: [
         const FeechThemeSpacing(),
-        const AppMotion(
-          fast: Duration(milliseconds: 100),
-          normal: Duration(milliseconds: 200),
-          slow: Duration(milliseconds: 300),
-        ),
+        const FeechThemeElevation(),
+        const FeechThemeDuration(),
       ],
     );
   }

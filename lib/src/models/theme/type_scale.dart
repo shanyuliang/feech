@@ -1,1 +1,0 @@
-enum TypeScale { baseline, emphasized }

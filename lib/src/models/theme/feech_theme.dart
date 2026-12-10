@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-class const AppTheme({
+class const FeechTheme({
   required final String name,
   required final ThemeData lightThemeData,
   final ThemeData? darkThemeData,
@@ -10,7 +10,7 @@ class const AppTheme({
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is AppTheme &&
+            other is FeechTheme &&
             (identical(other.name, name) || other.name == name));
   }
 

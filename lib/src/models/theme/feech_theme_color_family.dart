@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-class const ColorFamily({
+class const FeechThemeColorFamily({
   required final Color color,
   required final Color onColor,
   required final Color colorContainer,

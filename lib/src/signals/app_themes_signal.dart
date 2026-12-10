@@ -1,8 +1,8 @@
 import 'package:signals_flutter/signals_flutter.dart';
 
-import '../feech_themes.dart';
-import '../models/theme/app_theme.dart';
-import '../models/theme/app_themes.dart';
+import '../theme_collection.dart';
+import '../models/theme/feech_theme.dart';
+import '../models/theme/feech_themes.dart';
 
 class AppThemesSignal extends Signal<AppThemes> {
   AppThemesSignal()
