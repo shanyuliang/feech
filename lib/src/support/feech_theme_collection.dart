@@ -4,23 +4,34 @@ import "../models/theme/feech_theme.dart";
 import "../models/theme/feech_theme_duration.dart";
 import "../models/theme/feech_theme_elevation.dart";
 import "../models/theme/feech_theme_spacing.dart";
+import "../models/theme/feech_theme_type_style.dart";
 import "../models/theme/feech_theme_typography.dart";
 
 class FeechThemeCollection {
   static ThemeData _buildThemeData({
     required ColorScheme colorScheme,
-    String? fontFamily,
+    String? baselineFontFamily,
+    String? emphasizedFontFamily,
   }) {
     return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
-      fontFamily: fontFamily,
+      fontFamily: baselineFontFamily,
       package: 'feech',
       extensions: [
         const FeechThemeSpacing(),
         const FeechThemeElevation(),
         const FeechThemeDuration(),
-        FeechThemeTypography(),
+        FeechThemeTypography(
+          baseline: FeechThemeTypeStyle.baseline(
+            fontFamily: baselineFontFamily,
+            fontPackage: 'feech',
+          ),
+          emphasized: FeechThemeTypeStyle.emphasized(
+            fontFamily: emphasizedFontFamily,
+            fontPackage: 'feech',
+          ),
+        ),
       ],
     );
   }
@@ -806,121 +817,121 @@ class FeechThemeCollection {
     name: "Black Myth: Wukong",
     lightThemeData: _buildThemeData(
       colorScheme: _blackMythWukongLightScheme(),
-      fontFamily: "HYBlackMythU",
+      baselineFontFamily: "HYBlackMythU",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _blackMythWukongDarkScheme(),
-      fontFamily: "HYBlackMythU",
+      baselineFontFamily: "HYBlackMythU",
     ),
   );
   static final brisbaneOlympic = FeechTheme(
     name: "Brisbane Olympic",
     lightThemeData: _buildThemeData(
       colorScheme: _brisbaneOlympicLightScheme(),
-      fontFamily: "RobotoCondensed",
+      baselineFontFamily: "RobotoCondensed",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _brisbaneOlympicDarkScheme(),
-      fontFamily: "RobotoCondensed",
+      baselineFontFamily: "RobotoCondensed",
     ),
   );
   static final chinesePaladin1 = FeechTheme(
     name: "Chinese Paladin 1",
     lightThemeData: _buildThemeData(
       colorScheme: _chinesePaladin1LightScheme(),
-      fontFamily: "MaShanZheng",
+      baselineFontFamily: "MaShanZheng",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _chinesePaladin1DarkScheme(),
-      fontFamily: "MaShanZheng",
+      baselineFontFamily: "MaShanZheng",
     ),
   );
   static final christmas = FeechTheme(
     name: "Christmas",
     lightThemeData: _buildThemeData(
       colorScheme: _christmasLightScheme(),
-      fontFamily: "MountainsOfChristmas",
+      baselineFontFamily: "MountainsOfChristmas",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _christmasDarkScheme(),
-      fontFamily: "MountainsOfChristmas",
+      baselineFontFamily: "MountainsOfChristmas",
     ),
   );
   static final chronoTrigger = FeechTheme(
     name: "Chrono Trigger",
     lightThemeData: _buildThemeData(
       colorScheme: _chronoTriggerLightScheme(),
-      fontFamily: "ChronoType",
+      baselineFontFamily: "ChronoType",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _chronoTriggerDarkScheme(),
-      fontFamily: "ChronoType",
+      baselineFontFamily: "ChronoType",
     ),
   );
   static final finalFantasy6 = FeechTheme(
     name: "Final Fantasy 6",
     lightThemeData: _buildThemeData(
       colorScheme: _finalFantasy6LightScheme(),
-      fontFamily: "PixelifySans",
+      baselineFontFamily: "PixelifySans",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _finalFantasy6DarkScheme(),
-      fontFamily: "PixelifySans",
+      baselineFontFamily: "PixelifySans",
     ),
   );
   static final friends = FeechTheme(
     name: "Friends",
     lightThemeData: _buildThemeData(
       colorScheme: _friendsLightScheme(),
-      fontFamily: "GabrWFF",
+      baselineFontFamily: "GabrWFF",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _friendsDarkScheme(),
-      fontFamily: "GabrWFF",
+      baselineFontFamily: "GabrWFF",
     ),
   );
   static final halloween = FeechTheme(
     name: "Halloween",
     lightThemeData: _buildThemeData(
       colorScheme: _halloweenLightScheme(),
-      fontFamily: "Creepster",
+      baselineFontFamily: "Creepster",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _halloweenDarkScheme(),
-      fontFamily: "Creepster",
+      baselineFontFamily: "Creepster",
     ),
   );
   static final harryPotter = FeechTheme(
     name: "Harry Potter",
     lightThemeData: _buildThemeData(
       colorScheme: _harryPotterLightScheme(),
-      fontFamily: "HarryP",
+      baselineFontFamily: "HarryP",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _harryPotterDarkScheme(),
-      fontFamily: "HarryP",
+      baselineFontFamily: "HarryP",
     ),
   );
   static final lordOfTheRings = FeechTheme(
     name: "Lord of the Rings",
     lightThemeData: _buildThemeData(
       colorScheme: _lordOfTheRingsLightScheme(),
-      fontFamily: "Ringbearer",
+      baselineFontFamily: "Ringbearer",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _lordOfTheRingsDarkScheme(),
-      fontFamily: "Ringbearer",
+      baselineFontFamily: "Ringbearer",
     ),
   );
   static final marioKart8 = FeechTheme(
     name: "Mario Kart 8",
     lightThemeData: _buildThemeData(
       colorScheme: _marioKart8LightScheme(),
-      fontFamily: "RacingSansOne",
+      baselineFontFamily: "RacingSansOne",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _marioKart8DarkScheme(),
-      fontFamily: "RacingSansOne",
+      baselineFontFamily: "RacingSansOne",
     ),
   );
   static final simples = FeechTheme(
@@ -932,22 +943,22 @@ class FeechThemeCollection {
     name: "Sunbreak",
     lightThemeData: _buildThemeData(
       colorScheme: _sunbreakLightScheme(),
-      fontFamily: "CinzelDecorative",
+      baselineFontFamily: "CinzelDecorative",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _sunbreakDarkScheme(),
-      fontFamily: "CinzelDecorative",
+      baselineFontFamily: "CinzelDecorative",
     ),
   );
   static final traditional = FeechTheme(
     name: "Traditional",
     lightThemeData: _buildThemeData(
       colorScheme: _lightScheme(),
-      fontFamily: "Roboto",
+      baselineFontFamily: "Roboto",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _darkScheme(),
-      fontFamily: "Roboto",
+      baselineFontFamily: "Roboto",
     ),
   );
 }
