@@ -1,14 +1,14 @@
 import "package:material_ui/material_ui.dart";
 
+import "../models/theme/feech_theme.dart";
 import "../models/theme/feech_theme_duration.dart";
 import "../models/theme/feech_theme_elevation.dart";
 import "../models/theme/feech_theme_spacing.dart";
 import "../models/theme/feech_theme_typography.dart";
-import "../models/theme/feech_theme.dart";
 
 class ThemeCollection {
-  static ThemeData buildThemeData(
-    ColorScheme colorScheme, {
+  static ThemeData _buildThemeData({
+    required ColorScheme colorScheme,
     String? fontFamily,
   }) {
     return ThemeData(
@@ -25,7 +25,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme lightScheme() {
+  static ColorScheme _lightScheme() {
     return const ColorScheme(
       brightness: Brightness.light,
       primary: Color(0xff006a37),
@@ -76,7 +76,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme darkScheme() {
+  static ColorScheme _darkScheme() {
     return const ColorScheme(
       brightness: Brightness.dark,
       primary: Color(0xff71dc92),
@@ -127,7 +127,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme simplesColorScheme() {
+  static ColorScheme _simplesColorScheme() {
     return const ColorScheme(
       brightness: Brightness.light,
       primary: Color(0xff0b60b7),
@@ -178,7 +178,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme brisbaneOlympicLightScheme() {
+  static ColorScheme _brisbaneOlympicLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffe5007d),
       brightness: Brightness.light,
@@ -204,7 +204,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme brisbaneOlympicDarkScheme() {
+  static ColorScheme _brisbaneOlympicDarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffff5ca8),
       brightness: Brightness.dark,
@@ -230,7 +230,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme halloweenLightScheme() {
+  static ColorScheme _halloweenLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffd85a00),
       brightness: Brightness.light,
@@ -256,7 +256,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme halloweenDarkScheme() {
+  static ColorScheme _halloweenDarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffffb690),
       brightness: Brightness.dark,
@@ -282,7 +282,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme christmasLightScheme() {
+  static ColorScheme _christmasLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffb71c1c),
       brightness: Brightness.light,
@@ -308,7 +308,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme christmasDarkScheme() {
+  static ColorScheme _christmasDarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffff867e),
       brightness: Brightness.dark,
@@ -334,7 +334,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme sunbreakLightScheme() {
+  static ColorScheme _sunbreakLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff9f2135),
       brightness: Brightness.light,
@@ -360,7 +360,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme sunbreakDarkScheme() {
+  static ColorScheme _sunbreakDarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffff8790),
       brightness: Brightness.dark,
@@ -386,7 +386,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme chronoTriggerLightScheme() {
+  static ColorScheme _chronoTriggerLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff2456a6),
       brightness: Brightness.light,
@@ -412,7 +412,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme chronoTriggerDarkScheme() {
+  static ColorScheme _chronoTriggerDarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff8eafff),
       brightness: Brightness.dark,
@@ -438,7 +438,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme lordOfTheRingsLightScheme() {
+  static ColorScheme _lordOfTheRingsLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff496b45),
       brightness: Brightness.light,
@@ -464,7 +464,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme lordOfTheRingsDarkScheme() {
+  static ColorScheme _lordOfTheRingsDarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffa4c493),
       brightness: Brightness.dark,
@@ -490,7 +490,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme blackMythWukongLightScheme() {
+  static ColorScheme _blackMythWukongLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff7c2d26),
       brightness: Brightness.light,
@@ -516,7 +516,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme blackMythWukongDarkScheme() {
+  static ColorScheme _blackMythWukongDarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffe6a49a),
       brightness: Brightness.dark,
@@ -542,7 +542,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme harryPotterLightScheme() {
+  static ColorScheme _harryPotterLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff3d4d70),
       brightness: Brightness.light,
@@ -568,7 +568,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme harryPotterDarkScheme() {
+  static ColorScheme _harryPotterDarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffaebde8),
       brightness: Brightness.dark,
@@ -594,7 +594,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme friendsLightScheme() {
+  static ColorScheme _friendsLightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff65549a),
       brightness: Brightness.light,
@@ -620,7 +620,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme friendsDarkScheme() {
+  static ColorScheme _friendsDarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffcbb5ff),
       brightness: Brightness.dark,
@@ -646,7 +646,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme marioKart8LightScheme() {
+  static ColorScheme _marioKart8LightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffe52521),
       brightness: Brightness.light,
@@ -672,7 +672,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme marioKart8DarkScheme() {
+  static ColorScheme _marioKart8DarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xffff8a86),
       brightness: Brightness.dark,
@@ -698,7 +698,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme finalFantasy6LightScheme() {
+  static ColorScheme _finalFantasy6LightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff3f568f),
       brightness: Brightness.light,
@@ -724,7 +724,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme finalFantasy6DarkScheme() {
+  static ColorScheme _finalFantasy6DarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff9aafff),
       brightness: Brightness.dark,
@@ -750,7 +750,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme chinesePaladin1LightScheme() {
+  static ColorScheme _chinesePaladin1LightScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff3d716e),
       brightness: Brightness.light,
@@ -776,7 +776,7 @@ class ThemeCollection {
     );
   }
 
-  static ColorScheme chinesePaladin1DarkScheme() {
+  static ColorScheme _chinesePaladin1DarkScheme() {
     final scheme = ColorScheme.fromSeed(
       seedColor: const Color(0xff8fd6ce),
       brightness: Brightness.dark,
@@ -804,138 +804,150 @@ class ThemeCollection {
 
   static final appThemeBlackMythWukong = FeechTheme(
     name: "Black Myth: Wukong",
-    lightThemeData: buildThemeData(
-      blackMythWukongLightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _blackMythWukongLightScheme(),
       fontFamily: "HYBlackMythU",
     ),
-    darkThemeData: buildThemeData(
-      blackMythWukongDarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _blackMythWukongDarkScheme(),
       fontFamily: "HYBlackMythU",
     ),
   );
   static final appThemeBrisbaneOlympic = FeechTheme(
     name: "Brisbane Olympic",
-    lightThemeData: buildThemeData(
-      brisbaneOlympicLightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _brisbaneOlympicLightScheme(),
       fontFamily: "RobotoCondensed",
     ),
-    darkThemeData: buildThemeData(
-      brisbaneOlympicDarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _brisbaneOlympicDarkScheme(),
       fontFamily: "RobotoCondensed",
     ),
   );
   static final appThemeChinesePaladin1 = FeechTheme(
     name: "Chinese Paladin 1",
-    lightThemeData: buildThemeData(
-      chinesePaladin1LightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _chinesePaladin1LightScheme(),
       fontFamily: "MaShanZheng",
     ),
-    darkThemeData: buildThemeData(
-      chinesePaladin1DarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _chinesePaladin1DarkScheme(),
       fontFamily: "MaShanZheng",
     ),
   );
   static final appThemeChristmas = FeechTheme(
     name: "Christmas",
-    lightThemeData: buildThemeData(
-      christmasLightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _christmasLightScheme(),
       fontFamily: "MountainsOfChristmas",
     ),
-    darkThemeData: buildThemeData(
-      christmasDarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _christmasDarkScheme(),
       fontFamily: "MountainsOfChristmas",
     ),
   );
   static final appThemeChronoTrigger = FeechTheme(
     name: "Chrono Trigger",
-    lightThemeData: buildThemeData(
-      chronoTriggerLightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _chronoTriggerLightScheme(),
       fontFamily: "ChronoType",
     ),
-    darkThemeData: buildThemeData(
-      chronoTriggerDarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _chronoTriggerDarkScheme(),
       fontFamily: "ChronoType",
     ),
   );
   static final appThemeFinalFantasy6 = FeechTheme(
     name: "Final Fantasy 6",
-    lightThemeData: buildThemeData(
-      finalFantasy6LightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _finalFantasy6LightScheme(),
       fontFamily: "PixelifySans",
     ),
-    darkThemeData: buildThemeData(
-      finalFantasy6DarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _finalFantasy6DarkScheme(),
       fontFamily: "PixelifySans",
     ),
   );
   static final appThemeFriends = FeechTheme(
     name: "Friends",
-    lightThemeData: buildThemeData(friendsLightScheme(), fontFamily: "GabrWFF"),
-    darkThemeData: buildThemeData(friendsDarkScheme(), fontFamily: "GabrWFF"),
+    lightThemeData: _buildThemeData(
+      colorScheme: _friendsLightScheme(),
+      fontFamily: "GabrWFF",
+    ),
+    darkThemeData: _buildThemeData(
+      colorScheme: _friendsDarkScheme(),
+      fontFamily: "GabrWFF",
+    ),
   );
   static final appThemeHalloween = FeechTheme(
     name: "Halloween",
-    lightThemeData: buildThemeData(
-      halloweenLightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _halloweenLightScheme(),
       fontFamily: "Creepster",
     ),
-    darkThemeData: buildThemeData(
-      halloweenDarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _halloweenDarkScheme(),
       fontFamily: "Creepster",
     ),
   );
   static final appThemeHarryPotter = FeechTheme(
     name: "Harry Potter",
-    lightThemeData: buildThemeData(
-      harryPotterLightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _harryPotterLightScheme(),
       fontFamily: "HarryP",
     ),
-    darkThemeData: buildThemeData(
-      harryPotterDarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _harryPotterDarkScheme(),
       fontFamily: "HarryP",
     ),
   );
   static final appThemeLordOfTheRings = FeechTheme(
     name: "Lord of the Rings",
-    lightThemeData: buildThemeData(
-      lordOfTheRingsLightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _lordOfTheRingsLightScheme(),
       fontFamily: "Ringbearer",
     ),
-    darkThemeData: buildThemeData(
-      lordOfTheRingsDarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _lordOfTheRingsDarkScheme(),
       fontFamily: "Ringbearer",
     ),
   );
   static final appThemeMarioKart8 = FeechTheme(
     name: "Mario Kart 8",
-    lightThemeData: buildThemeData(
-      marioKart8LightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _marioKart8LightScheme(),
       fontFamily: "RacingSansOne",
     ),
-    darkThemeData: buildThemeData(
-      marioKart8DarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _marioKart8DarkScheme(),
       fontFamily: "RacingSansOne",
     ),
   );
   static final appThemeSimples = FeechTheme(
     name: "Simples",
-    lightThemeData: buildThemeData(simplesColorScheme()),
-    darkThemeData: buildThemeData(simplesColorScheme()),
+    lightThemeData: _buildThemeData(colorScheme: _simplesColorScheme()),
+    darkThemeData: _buildThemeData(colorScheme: _simplesColorScheme()),
   );
   static final appThemeSunbreak = FeechTheme(
     name: "Sunbreak",
-    lightThemeData: buildThemeData(
-      sunbreakLightScheme(),
+    lightThemeData: _buildThemeData(
+      colorScheme: _sunbreakLightScheme(),
       fontFamily: "CinzelDecorative",
     ),
-    darkThemeData: buildThemeData(
-      sunbreakDarkScheme(),
+    darkThemeData: _buildThemeData(
+      colorScheme: _sunbreakDarkScheme(),
       fontFamily: "CinzelDecorative",
     ),
   );
   static final appThemeTraditional = FeechTheme(
     name: "Traditional",
-    lightThemeData: buildThemeData(lightScheme(), fontFamily: "Roboto"),
-    darkThemeData: buildThemeData(darkScheme(), fontFamily: "Roboto"),
+    lightThemeData: _buildThemeData(
+      colorScheme: _lightScheme(),
+      fontFamily: "Roboto",
+    ),
+    darkThemeData: _buildThemeData(
+      colorScheme: _darkScheme(),
+      fontFamily: "Roboto",
+    ),
   );
 }
