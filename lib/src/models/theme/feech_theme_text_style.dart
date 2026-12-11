@@ -1,3 +1,4 @@
+import 'package:flutter/widgets.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'feech_theme_text_style.freezed.dart';
@@ -18,4 +19,15 @@ class const FeechThemeTextStyle({
       _$FeechThemeTextStyleFromJson(json);
 
   Map<String, dynamic> toJson() => _$FeechThemeTextStyleToJson(this);
+
+  TextStyle toTextStyle() {
+    return TextStyle(
+      fontSize: fontSize.toDouble(),
+      height: lineHeight / fontSize,
+      fontWeight: FontWeight(fontWeight),
+      letterSpacing: letterSpacing,
+      fontFamily: fontFamily,
+      package: fontPackage,
+    );
+  }
 }

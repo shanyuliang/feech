@@ -13,25 +13,32 @@ class FeechThemeCollection {
     String? baselineFontFamily,
     String? emphasizedFontFamily,
   }) {
+    final feechThemeTypography = FeechThemeTypography(
+      baseline: FeechThemeTypeStyle.baseline(
+        fontFamily: baselineFontFamily,
+        fontPackage: 'feech',
+      ),
+      emphasized: FeechThemeTypeStyle.emphasized(
+        fontFamily: emphasizedFontFamily ?? baselineFontFamily,
+        fontPackage: 'feech',
+      ),
+    );
+    final emphasizedLabelLarge = feechThemeTypography.emphasized.labelLarge;
     return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
       fontFamily: baselineFontFamily,
       package: 'feech',
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          textStyle: emphasizedLabelLarge.toTextStyle(),
+        ),
+      ),
       extensions: [
         const FeechThemeSpacing(),
         const FeechThemeElevation(),
         const FeechThemeDuration(),
-        FeechThemeTypography(
-          baseline: FeechThemeTypeStyle.baseline(
-            fontFamily: baselineFontFamily,
-            fontPackage: 'feech',
-          ),
-          emphasized: FeechThemeTypeStyle.emphasized(
-            fontFamily: emphasizedFontFamily ?? baselineFontFamily,
-            fontPackage: 'feech',
-          ),
-        ),
+        feechThemeTypography,
       ],
     );
   }
@@ -829,10 +836,12 @@ class FeechThemeCollection {
     lightThemeData: _buildThemeData(
       colorScheme: _brisbaneOlympicLightScheme(),
       baselineFontFamily: "RobotoCondensed",
+      emphasizedFontFamily: "BebasNeue",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _brisbaneOlympicDarkScheme(),
       baselineFontFamily: "RobotoCondensed",
+      emphasizedFontFamily: "BebasNeue",
     ),
   );
   static final chinesePaladin1 = FeechTheme(
