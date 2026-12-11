@@ -182,3 +182,8 @@ flutter:
         - asset: assets/fonts/RobotoMono-Variable.ttf
         - asset: assets/fonts/RobotoMono-VariableItalic.ttf
           style: italic
+    - family: SourceSans3
+      fonts:
+        - asset: assets/fonts/SourceSans3-VariableFont_wght.ttf
+        - asset: assets/fonts/SourceSans3-Italic-VariableFont_wght.ttf
+          style: italic
