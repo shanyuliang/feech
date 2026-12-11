@@ -97,6 +97,7 @@ flutter:
     - assets/data/water_fountains.json
     - assets/data/two-min-passenger_zones.json
     - assets/data/primary_colors.json
+    - assets/fonts/licenses/
   shaders:
     - assets/shaders/art_fractal.frag
     - assets/shaders/image_blur.frag
@@ -148,61 +149,17 @@ flutter:
           weight: 700
     - family: NotoSansSC
       fonts:
-        - asset: assets/fonts/NotoSansSC-Thin.ttf
-          weight: 100
-        - asset: assets/fonts/NotoSansSC-ExtraLight.ttf
-          weight: 200
-        - asset: assets/fonts/NotoSansSC-Light.ttf
-          weight: 300
-        - asset: assets/fonts/NotoSansSC-Regular.ttf
-          weight: 400
-        - asset: assets/fonts/NotoSansSC-Medium.ttf
-          weight: 500
-        - asset: assets/fonts/NotoSansSC-SemiBold.ttf
-          weight: 600
-        - asset: assets/fonts/NotoSansSC-Bold.ttf
-          weight: 700
-        - asset: assets/fonts/NotoSansSC-ExtraBold.ttf
-          weight: 800
-        - asset: assets/fonts/NotoSansSC-Black.ttf
-          weight: 900
+        - asset: assets/fonts/NotoSansSC-Variable.ttf
     - family: PatrickHand
       fonts:
         - asset: assets/fonts/PatrickHand-Regular.ttf
     - family: PixelifySans
       fonts:
-        - asset: assets/fonts/PixelifySans.ttf
+        - asset: assets/fonts/PixelifySans-Variable.ttf
     - family: PlayfairDisplay
       fonts:
-        - asset: assets/fonts/PlayfairDisplay-Regular.ttf
-          weight: 400
-        - asset: assets/fonts/PlayfairDisplay-Medium.ttf
-          weight: 500
-        - asset: assets/fonts/PlayfairDisplay-SemiBold.ttf
-          weight: 600
-        - asset: assets/fonts/PlayfairDisplay-Bold.ttf
-          weight: 700
-        - asset: assets/fonts/PlayfairDisplay-ExtraBold.ttf
-          weight: 800
-        - asset: assets/fonts/PlayfairDisplay-Black.ttf
-          weight: 900
-        - asset: assets/fonts/PlayfairDisplay-Italic.ttf
-          weight: 400
-          style: italic
-        - asset: assets/fonts/PlayfairDisplay-MediumItalic.ttf
-          weight: 500
-          style: italic
-        - asset: assets/fonts/PlayfairDisplay-SemiBoldItalic.ttf
-          weight: 600
-          style: italic
-        - asset: assets/fonts/PlayfairDisplay-BoldItalic.ttf
-          weight: 700
-          style: italic
-        - asset: assets/fonts/PlayfairDisplay-ExtraBoldItalic.ttf
-          weight: 800
-          style: italic
-        - asset: assets/fonts/PlayfairDisplay-BlackItalic.ttf
-          weight: 900
+        - asset: assets/fonts/PlayfairDisplay-Variable.ttf
+        - asset: assets/fonts/PlayfairDisplay-VariableItalic.ttf
           style: italic
     - family: RacingSansOne
       fonts:
@@ -212,77 +169,16 @@ flutter:
         - asset: assets/fonts/Ringbearer.ttf
     - family: Roboto
       fonts:
-        - asset: assets/fonts/Roboto-Thin.ttf
-          weight: 100
-        - asset: assets/fonts/Roboto-Light.ttf
-          weight: 300
-        - asset: assets/fonts/Roboto-Regular.ttf
-          weight: 400
-        - asset: assets/fonts/Roboto-Medium.ttf
-          weight: 500
-        - asset: assets/fonts/Roboto-Bold.ttf
-          weight: 700
-        - asset: assets/fonts/Roboto-Black.ttf
-          weight: 900
-        - asset: assets/fonts/Roboto-ThinItalic.ttf
-          weight: 100
-          style: italic
-        - asset: assets/fonts/Roboto-LightItalic.ttf
-          weight: 300
-          style: italic
-        - asset: assets/fonts/Roboto-Italic.ttf
-          weight: 400
-          style: italic
-        - asset: assets/fonts/Roboto-MediumItalic.ttf
-          weight: 500
-          style: italic
-        - asset: assets/fonts/Roboto-BoldItalic.ttf
-          weight: 700
-          style: italic
-        - asset: assets/fonts/Roboto-BlackItalic.ttf
-          weight: 900
+        - asset: assets/fonts/Roboto-Variable.ttf
+        - asset: assets/fonts/Roboto-VariableItalic.ttf
           style: italic
     - family: RobotoCondensed
       fonts:
-        - asset: assets/fonts/RobotoCondensed-Light.ttf
-          weight: 300
-        - asset: assets/fonts/RobotoCondensed-Regular.ttf
-          weight: 400
-        - asset: assets/fonts/RobotoCondensed-Bold.ttf
-          weight: 700
-        - asset: assets/fonts/RobotoCondensed-LightItalic.ttf
-          weight: 300
-          style: italic
-        - asset: assets/fonts/RobotoCondensed-Italic.ttf
-          weight: 400
-          style: italic
-        - asset: assets/fonts/RobotoCondensed-BoldItalic.ttf
-          weight: 700
+        - asset: assets/fonts/RobotoCondensed-Variable.ttf
+        - asset: assets/fonts/RobotoCondensed-VariableItalic.ttf
           style: italic
     - family: RobotoMono
       fonts:
-        - asset: assets/fonts/RobotoMono-Thin.ttf
-          weight: 100
-        - asset: assets/fonts/RobotoMono-Light.ttf
-          weight: 300
-        - asset: assets/fonts/RobotoMono-Regular.ttf
-          weight: 400
-        - asset: assets/fonts/RobotoMono-Medium.ttf
-          weight: 500
-        - asset: assets/fonts/RobotoMono-Bold.ttf
-          weight: 700
-        - asset: assets/fonts/RobotoMono-ThinItalic.ttf
-          weight: 100
-          style: italic
-        - asset: assets/fonts/RobotoMono-LightItalic.ttf
-          weight: 300
-          style: italic
-        - asset: assets/fonts/RobotoMono-Italic.ttf
-          weight: 400
-          style: italic
-        - asset: assets/fonts/RobotoMono-MediumItalic.ttf
-          weight: 500
-          style: italic
-        - asset: assets/fonts/RobotoMono-BoldItalic.ttf
-          weight: 700
+        - asset: assets/fonts/RobotoMono-Variable.ttf
+        - asset: assets/fonts/RobotoMono-VariableItalic.ttf
           style: italic

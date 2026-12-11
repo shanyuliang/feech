@@ -10,6 +10,14 @@ Use the package to simplify your Flutter project development.
 
 If you use `SqliteHelper` on Flutter web, download `sqlite3.wasm` file from [SQLite Download Page](https://sqlite.org/download.html) to your app's `web/` directory (for example `web/sqlite3.wasm`).
 
+### Bundled variable fonts
+
+Noto Sans SC, Playfair Display, Roboto, Roboto Condensed, and Roboto Mono use
+variable fonts from [Google Fonts](https://github.com/google/fonts/tree/0971bed9ebd93c249db44ee5a31ec097da47fe24). Pixelify
+Sans is also variable. Set `TextStyle.fontWeight` to select a weight; use
+`FontVariation` for other supported axes. The downloaded fonts' SIL Open Font
+Licenses are in `assets/fonts/licenses/`.
+
 ## Command to update dependencies
 
 Use `flutter packages get` to fetch new packages.
