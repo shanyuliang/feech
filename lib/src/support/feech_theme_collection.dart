@@ -29,8 +29,23 @@ class FeechThemeCollection {
       colorScheme: colorScheme,
       fontFamily: baselineFontFamily,
       package: 'feech',
+      textButtonTheme: TextButtonThemeData(
+        style: TextButton.styleFrom(
+          textStyle: emphasizedLabelLarge.toTextStyle(),
+        ),
+      ),
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: OutlinedButton.styleFrom(
+          textStyle: emphasizedLabelLarge.toTextStyle(),
+        ),
+      ),
+      filledButtonTheme: FilledButtonThemeData(
+        style: FilledButton.styleFrom(
+          textStyle: emphasizedLabelLarge.toTextStyle(),
+        ),
+      ),
+      elevatedButtonTheme: ElevatedButtonThemeData(
+        style: ElevatedButton.styleFrom(
           textStyle: emphasizedLabelLarge.toTextStyle(),
         ),
       ),
