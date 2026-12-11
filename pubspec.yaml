@@ -90,14 +90,14 @@ flutter:
 
   assets:
     - assets/auth0_landing/
-    - assets/html/
-    - assets/images/
-    - assets/pems/
     - assets/data/toilets_filtered.json
     - assets/data/water_fountains.json
     - assets/data/two-min-passenger_zones.json
     - assets/data/primary_colors.json
     - assets/fonts/licenses/
+    - assets/html/
+    - assets/images/
+    - assets/pems/
   shaders:
     - assets/shaders/art_fractal.frag
     - assets/shaders/image_blur.frag
