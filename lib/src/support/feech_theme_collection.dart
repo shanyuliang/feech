@@ -6,7 +6,7 @@ import "../models/theme/feech_theme_elevation.dart";
 import "../models/theme/feech_theme_spacing.dart";
 import "../models/theme/feech_theme_typography.dart";
 
-class ThemeCollection {
+class FeechThemeCollection {
   static ThemeData _buildThemeData({
     required ColorScheme colorScheme,
     String? fontFamily,

@@ -1,35 +1,35 @@
 import 'package:signals_flutter/signals_flutter.dart';
 
-import '../theme_collection.dart';
+import '../models/app_themes.dart';
 import '../models/theme/feech_theme.dart';
-import '../models/theme/feech_themes.dart';
+import '../support/feech_theme_collection.dart';
 
 class AppThemesSignal extends Signal<AppThemes> {
   AppThemesSignal()
     : super(
         AppThemes(
-          currentAppTheme: FeechThemes.appThemeTraditional,
-          availableAppThemes: [
-            FeechThemes.appThemeBlackMythWukong,
-            FeechThemes.appThemeBrisbaneOlympic,
-            FeechThemes.appThemeChinesePaladin1,
-            FeechThemes.appThemeChristmas,
-            FeechThemes.appThemeChronoTrigger,
-            FeechThemes.appThemeFinalFantasy6,
-            FeechThemes.appThemeFriends,
-            FeechThemes.appThemeHalloween,
-            FeechThemes.appThemeHarryPotter,
-            FeechThemes.appThemeLordOfTheRings,
-            FeechThemes.appThemeMarioKart8,
-            FeechThemes.appThemeSimples,
-            FeechThemes.appThemeSunbreak,
-            FeechThemes.appThemeTraditional,
+          currentTheme: FeechThemeCollection.traditional,
+          availableThemes: [
+            FeechThemeCollection.blackMythWukong,
+            FeechThemeCollection.brisbaneOlympic,
+            FeechThemeCollection.chinesePaladin1,
+            FeechThemeCollection.christmas,
+            FeechThemeCollection.chronoTrigger,
+            FeechThemeCollection.finalFantasy6,
+            FeechThemeCollection.friends,
+            FeechThemeCollection.halloween,
+            FeechThemeCollection.harryPotter,
+            FeechThemeCollection.lordOfTheRings,
+            FeechThemeCollection.marioKart8,
+            FeechThemeCollection.simples,
+            FeechThemeCollection.sunbreak,
+            FeechThemeCollection.traditional,
           ],
         ),
         options: const SignalOptions(name: "AppThemesSignal"),
       );
 
-  void setCurrentAppTheme(AppTheme appTheme) {
-    value = value.copyWith(currentAppTheme: appTheme);
+  void setCurrentTheme(FeechTheme theme) {
+    value = value.copyWith(currentTheme: theme);
   }
 }
