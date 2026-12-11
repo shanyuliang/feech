@@ -8,7 +8,7 @@ class AppThemesSignal extends Signal<AppThemes> {
   AppThemesSignal()
     : super(
         AppThemes(
-          currentTheme: FeechThemeCollection.traditional,
+          currentTheme: FeechThemeCollection.simplifiedChinese,
           availableThemes: [
             FeechThemeCollection.blackMythWukong,
             FeechThemeCollection.brisbaneOlympic,
@@ -22,8 +22,8 @@ class AppThemesSignal extends Signal<AppThemes> {
             FeechThemeCollection.lordOfTheRings,
             FeechThemeCollection.marioKart8,
             FeechThemeCollection.simples,
+            FeechThemeCollection.simplifiedChinese,
             FeechThemeCollection.sunbreak,
-            FeechThemeCollection.traditional,
           ],
         ),
         options: const SignalOptions(name: "AppThemesSignal"),

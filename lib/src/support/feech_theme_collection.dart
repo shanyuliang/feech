@@ -28,7 +28,7 @@ class FeechThemeCollection {
             fontPackage: 'feech',
           ),
           emphasized: FeechThemeTypeStyle.emphasized(
-            fontFamily: emphasizedFontFamily,
+            fontFamily: emphasizedFontFamily ?? baselineFontFamily,
             fontPackage: 'feech',
           ),
         ),
@@ -936,8 +936,14 @@ class FeechThemeCollection {
   );
   static final simples = FeechTheme(
     name: "Simples",
-    lightThemeData: _buildThemeData(colorScheme: _simplesScheme()),
-    darkThemeData: _buildThemeData(colorScheme: _simplesScheme()),
+    lightThemeData: _buildThemeData(
+      colorScheme: _simplesScheme(),
+      baselineFontFamily: "SourceSans3",
+    ),
+    darkThemeData: _buildThemeData(
+      colorScheme: _simplesScheme(),
+      baselineFontFamily: "SourceSans3",
+    ),
   );
   static final sunbreak = FeechTheme(
     name: "Sunbreak",
@@ -950,15 +956,15 @@ class FeechThemeCollection {
       baselineFontFamily: "CinzelDecorative",
     ),
   );
-  static final traditional = FeechTheme(
-    name: "Traditional",
+  static final simplifiedChinese = FeechTheme(
+    name: "Simplified Chinese",
     lightThemeData: _buildThemeData(
       colorScheme: _lightScheme(),
-      baselineFontFamily: "Roboto",
+      baselineFontFamily: "NotoSansSC",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _darkScheme(),
-      baselineFontFamily: "Roboto",
+      baselineFontFamily: "NotoSansSC",
     ),
   );
 }
