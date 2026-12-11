@@ -10,10 +10,15 @@ part 'feech_theme_typography.g.dart';
 // https://m3.material.io/styles/typography/type-scale-token
 @Freezed(copyWith: false)
 @JsonSerializable()
-class const FeechThemeTypography({
-  final FeechThemeTypeStyle baseline = const FeechThemeTypeStyle.baseline(),
-  final FeechThemeTypeStyle emphasized = const FeechThemeTypeStyle.emphasized(),
+class FeechThemeTypography({
+  FeechThemeTypeStyle? baseline,
+  FeechThemeTypeStyle? emphasized,
 }) extends ThemeExtension<FeechThemeTypography> with _$FeechThemeTypography {
+  final FeechThemeTypeStyle baseline =
+      baseline ?? FeechThemeTypeStyle.baseline();
+  final FeechThemeTypeStyle emphasized =
+      emphasized ?? FeechThemeTypeStyle.emphasized();
+
   factory FeechThemeTypography.fromJson(Map<String, dynamic> json) =>
       _$FeechThemeTypographyFromJson(json);
 
@@ -46,5 +51,5 @@ class const FeechThemeTypography({
 extension BuildContextExtensionForFeechThemeTypography on BuildContext {
   FeechThemeTypography get feechThemeTypography =>
       Theme.of(this).extension<FeechThemeTypography>() ??
-      const FeechThemeTypography();
+      FeechThemeTypography();
 }

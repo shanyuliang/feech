@@ -29,194 +29,252 @@ class const FeechThemeTypeStyle({
   required final FeechThemeTextStyle labelSmall,
 }) with _$FeechThemeTypeStyle {
   /// Material 3 baseline type styles.
-  const FeechThemeTypeStyle.baseline({String? fontFamily, String? fontPackage})
+  FeechThemeTypeStyle.baseline({String? fontFamily, String? fontPackage})
     : this(
-        displayLarge: const FeechThemeTextStyle(
+        displayLarge: FeechThemeTextStyle(
           fontSize: 57,
           lineHeight: 64,
           fontWeight: 400,
           letterSpacing: -0.25,
           fontFamily: fontFamily,
-          fontPackage:fontPackage,
+          fontPackage: fontPackage,
         ),
-        displayMedium: const FeechThemeTextStyle(
+        displayMedium: FeechThemeTextStyle(
           fontSize: 45,
           lineHeight: 52,
           fontWeight: 400,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        displaySmall: const FeechThemeTextStyle(
+        displaySmall: FeechThemeTextStyle(
           fontSize: 36,
           lineHeight: 44,
           fontWeight: 400,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        headlineLarge: const FeechThemeTextStyle(
+        headlineLarge: FeechThemeTextStyle(
           fontSize: 32,
           lineHeight: 40,
           fontWeight: 400,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        headlineMedium: const FeechThemeTextStyle(
+        headlineMedium: FeechThemeTextStyle(
           fontSize: 28,
           lineHeight: 36,
           fontWeight: 400,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        headlineSmall: const FeechThemeTextStyle(
+        headlineSmall: FeechThemeTextStyle(
           fontSize: 24,
           lineHeight: 32,
           fontWeight: 400,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        titleLarge: const FeechThemeTextStyle(
+        titleLarge: FeechThemeTextStyle(
           fontSize: 22,
           lineHeight: 28,
           fontWeight: 400,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        titleMedium: const FeechThemeTextStyle(
+        titleMedium: FeechThemeTextStyle(
           fontSize: 16,
           lineHeight: 24,
           fontWeight: 500,
           letterSpacing: 0.15,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        titleSmall: const FeechThemeTextStyle(
+        titleSmall: FeechThemeTextStyle(
           fontSize: 14,
           lineHeight: 20,
           fontWeight: 500,
           letterSpacing: 0.1,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        bodyLarge: const FeechThemeTextStyle(
+        bodyLarge: FeechThemeTextStyle(
           fontSize: 16,
           lineHeight: 24,
           fontWeight: 400,
           letterSpacing: 0.5,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        bodyMedium: const FeechThemeTextStyle(
+        bodyMedium: FeechThemeTextStyle(
           fontSize: 14,
           lineHeight: 20,
           fontWeight: 400,
           letterSpacing: 0.25,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        bodySmall: const FeechThemeTextStyle(
+        bodySmall: FeechThemeTextStyle(
           fontSize: 12,
           lineHeight: 16,
           fontWeight: 400,
           letterSpacing: 0.4,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        labelLarge: const FeechThemeTextStyle(
+        labelLarge: FeechThemeTextStyle(
           fontSize: 14,
           lineHeight: 20,
           fontWeight: 500,
           letterSpacing: 0.1,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        labelMedium: const FeechThemeTextStyle(
+        labelMedium: FeechThemeTextStyle(
           fontSize: 12,
           lineHeight: 16,
           fontWeight: 500,
           letterSpacing: 0.5,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        labelSmall: const FeechThemeTextStyle(
+        labelSmall: FeechThemeTextStyle(
           fontSize: 11,
           lineHeight: 16,
           fontWeight: 500,
           letterSpacing: 0.5,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
       );
 
   /// Material 3 emphasized type styles.
-  const FeechThemeTypeStyle.emphasized()
+  FeechThemeTypeStyle.emphasized({String? fontFamily, String? fontPackage})
     : this(
-        displayLarge: const FeechThemeTextStyle(
+        displayLarge: FeechThemeTextStyle(
           fontSize: 57,
           lineHeight: 64,
           fontWeight: 500,
           letterSpacing: -0.25,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        displayMedium: const FeechThemeTextStyle(
+        displayMedium: FeechThemeTextStyle(
           fontSize: 45,
           lineHeight: 52,
           fontWeight: 500,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        displaySmall: const FeechThemeTextStyle(
+        displaySmall: FeechThemeTextStyle(
           fontSize: 36,
           lineHeight: 44,
           fontWeight: 500,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        headlineLarge: const FeechThemeTextStyle(
+        headlineLarge: FeechThemeTextStyle(
           fontSize: 32,
           lineHeight: 40,
           fontWeight: 500,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        headlineMedium: const FeechThemeTextStyle(
+        headlineMedium: FeechThemeTextStyle(
           fontSize: 28,
           lineHeight: 36,
           fontWeight: 500,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        headlineSmall: const FeechThemeTextStyle(
+        headlineSmall: FeechThemeTextStyle(
           fontSize: 24,
           lineHeight: 32,
           fontWeight: 500,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        titleLarge: const FeechThemeTextStyle(
+        titleLarge: FeechThemeTextStyle(
           fontSize: 22,
           lineHeight: 28,
           fontWeight: 500,
           letterSpacing: 0,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        titleMedium: const FeechThemeTextStyle(
+        titleMedium: FeechThemeTextStyle(
           fontSize: 16,
           lineHeight: 24,
           fontWeight: 700,
           letterSpacing: 0.15,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        titleSmall: const FeechThemeTextStyle(
+        titleSmall: FeechThemeTextStyle(
           fontSize: 14,
           lineHeight: 20,
           fontWeight: 700,
           letterSpacing: 0.1,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        bodyLarge: const FeechThemeTextStyle(
+        bodyLarge: FeechThemeTextStyle(
           fontSize: 16,
           lineHeight: 24,
           fontWeight: 500,
           letterSpacing: 0.5,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        bodyMedium: const FeechThemeTextStyle(
+        bodyMedium: FeechThemeTextStyle(
           fontSize: 14,
           lineHeight: 20,
           fontWeight: 500,
           letterSpacing: 0.25,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        bodySmall: const FeechThemeTextStyle(
+        bodySmall: FeechThemeTextStyle(
           fontSize: 12,
           lineHeight: 16,
           fontWeight: 500,
           letterSpacing: 0.4,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        labelLarge: const FeechThemeTextStyle(
+        labelLarge: FeechThemeTextStyle(
           fontSize: 14,
           lineHeight: 20,
           fontWeight: 700,
           letterSpacing: 0.1,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        labelMedium: const FeechThemeTextStyle(
+        labelMedium: FeechThemeTextStyle(
           fontSize: 12,
           lineHeight: 16,
           fontWeight: 700,
           letterSpacing: 0.5,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
-        labelSmall: const FeechThemeTextStyle(
+        labelSmall: FeechThemeTextStyle(
           fontSize: 11,
           lineHeight: 16,
           fontWeight: 700,
           letterSpacing: 0.5,
+          fontFamily: fontFamily,
+          fontPackage: fontPackage,
         ),
       );
 

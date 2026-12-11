@@ -20,7 +20,7 @@ class FeechThemeCollection {
         const FeechThemeSpacing(),
         const FeechThemeElevation(),
         const FeechThemeDuration(),
-        const FeechThemeTypography(),
+        FeechThemeTypography(),
       ],
     );
   }

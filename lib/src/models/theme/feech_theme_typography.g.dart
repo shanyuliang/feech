@@ -10,10 +10,10 @@ FeechThemeTypography _$FeechThemeTypographyFromJson(
   Map<String, dynamic> json,
 ) => FeechThemeTypography(
   baseline: json['baseline'] == null
-      ? const FeechThemeTypeStyle.baseline()
+      ? null
       : FeechThemeTypeStyle.fromJson(json['baseline'] as Map<String, dynamic>),
   emphasized: json['emphasized'] == null
-      ? const FeechThemeTypeStyle.emphasized()
+      ? null
       : FeechThemeTypeStyle.fromJson(
           json['emphasized'] as Map<String, dynamic>,
         ),
