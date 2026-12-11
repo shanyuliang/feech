@@ -127,7 +127,7 @@ class FeechThemeCollection {
     );
   }
 
-  static ColorScheme _simplesColorScheme() {
+  static ColorScheme _simplesScheme() {
     return const ColorScheme(
       brightness: Brightness.light,
       primary: Color(0xff0b60b7),
@@ -925,8 +925,8 @@ class FeechThemeCollection {
   );
   static final simples = FeechTheme(
     name: "Simples",
-    lightThemeData: _buildThemeData(colorScheme: _simplesColorScheme()),
-    darkThemeData: _buildThemeData(colorScheme: _simplesColorScheme()),
+    lightThemeData: _buildThemeData(colorScheme: _simplesScheme()),
+    darkThemeData: _buildThemeData(colorScheme: _simplesScheme()),
   );
   static final sunbreak = FeechTheme(
     name: "Sunbreak",
