@@ -25,11 +25,14 @@ class FeechThemeCollection {
     );
     final emphasizedLabelLarge = feechThemeTypography.emphasized.labelLarge
         .toTextStyle();
+    final emphasizedLabelSmall = feechThemeTypography.emphasized.labelSmall
+        .toTextStyle();
     return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
       fontFamily: baselineFontFamily,
       package: 'feech',
+      badgeTheme: BadgeThemeData(textStyle: emphasizedLabelSmall),
       textButtonTheme: TextButtonThemeData(
         style: TextButton.styleFrom(textStyle: emphasizedLabelLarge),
       ),
@@ -41,6 +44,9 @@ class FeechThemeCollection {
       ),
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(textStyle: emphasizedLabelLarge),
+      ),
+      floatingActionButtonTheme: FloatingActionButtonThemeData(
+        extendedTextStyle: emphasizedLabelLarge,
       ),
       extensions: [
         const FeechThemeSpacing(),
