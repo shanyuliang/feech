@@ -11,6 +11,8 @@ class const FeechThemeTextStyle({
   required final int lineHeight,
   required final int fontWeight,
   required final double letterSpacing,
+  final String? fontFamily,
+  final String? fontPackage,
 }) with _$FeechThemeTextStyle {
   factory FeechThemeTextStyle.fromJson(Map<String, dynamic> json) =>
       _$FeechThemeTextStyleFromJson(json);

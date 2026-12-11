@@ -28,20 +28,20 @@ $FeechThemeTextStyleCopyWith<FeechThemeTextStyle> get copyWith => _$FeechThemeTe
 @override
 bool operator ==(Object other) {
   final _this = this as FeechThemeTextStyle;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeechThemeTextStyle&&(identical(other.fontSize, _this.fontSize) || other.fontSize == _this.fontSize)&&(identical(other.lineHeight, _this.lineHeight) || other.lineHeight == _this.lineHeight)&&(identical(other.fontWeight, _this.fontWeight) || other.fontWeight == _this.fontWeight)&&(identical(other.letterSpacing, _this.letterSpacing) || other.letterSpacing == _this.letterSpacing));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeechThemeTextStyle&&(identical(other.fontSize, _this.fontSize) || other.fontSize == _this.fontSize)&&(identical(other.lineHeight, _this.lineHeight) || other.lineHeight == _this.lineHeight)&&(identical(other.fontWeight, _this.fontWeight) || other.fontWeight == _this.fontWeight)&&(identical(other.letterSpacing, _this.letterSpacing) || other.letterSpacing == _this.letterSpacing)&&(identical(other.fontFamily, _this.fontFamily) || other.fontFamily == _this.fontFamily)&&(identical(other.fontPackage, _this.fontPackage) || other.fontPackage == _this.fontPackage));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as FeechThemeTextStyle;
-  return Object.hash(runtimeType,_this.fontSize,_this.lineHeight,_this.fontWeight,_this.letterSpacing);
+  return Object.hash(runtimeType,_this.fontSize,_this.lineHeight,_this.fontWeight,_this.letterSpacing,_this.fontFamily,_this.fontPackage);
 }
 
 @override
 String toString() {
   final _this = this as FeechThemeTextStyle;
-  return 'FeechThemeTextStyle(fontSize: ${_this.fontSize}, lineHeight: ${_this.lineHeight}, fontWeight: ${_this.fontWeight}, letterSpacing: ${_this.letterSpacing})';
+  return 'FeechThemeTextStyle(fontSize: ${_this.fontSize}, lineHeight: ${_this.lineHeight}, fontWeight: ${_this.fontWeight}, letterSpacing: ${_this.letterSpacing}, fontFamily: ${_this.fontFamily}, fontPackage: ${_this.fontPackage})';
 }
 
 
@@ -52,7 +52,7 @@ abstract mixin class $FeechThemeTextStyleCopyWith<$Res>  {
   factory $FeechThemeTextStyleCopyWith(FeechThemeTextStyle value, $Res Function(FeechThemeTextStyle) _then) = _$FeechThemeTextStyleCopyWithImpl;
 @useResult
 $Res call({
- int fontSize, int lineHeight, int fontWeight, double letterSpacing
+ int fontSize, int lineHeight, int fontWeight, double letterSpacing, String? fontFamily, String? fontPackage
 });
 
 
@@ -69,13 +69,15 @@ class _$FeechThemeTextStyleCopyWithImpl<$Res>
 
 /// Create a copy of FeechThemeTextStyle
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? fontSize = null,Object? lineHeight = null,Object? fontWeight = null,Object? letterSpacing = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? fontSize = null,Object? lineHeight = null,Object? fontWeight = null,Object? letterSpacing = null,Object? fontFamily = freezed,Object? fontPackage = freezed,}) {
   return _then(FeechThemeTextStyle(
 fontSize: null == fontSize ? _self.fontSize : fontSize // ignore: cast_nullable_to_non_nullable
 as int,lineHeight: null == lineHeight ? _self.lineHeight : lineHeight // ignore: cast_nullable_to_non_nullable
 as int,fontWeight: null == fontWeight ? _self.fontWeight : fontWeight // ignore: cast_nullable_to_non_nullable
 as int,letterSpacing: null == letterSpacing ? _self.letterSpacing : letterSpacing // ignore: cast_nullable_to_non_nullable
-as double,
+as double,fontFamily: freezed == fontFamily ? _self.fontFamily : fontFamily // ignore: cast_nullable_to_non_nullable
+as String?,fontPackage: freezed == fontPackage ? _self.fontPackage : fontPackage // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 

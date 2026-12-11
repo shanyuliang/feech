@@ -12,6 +12,8 @@ FeechThemeTextStyle _$FeechThemeTextStyleFromJson(Map<String, dynamic> json) =>
       lineHeight: (json['lineHeight'] as num).toInt(),
       fontWeight: (json['fontWeight'] as num).toInt(),
       letterSpacing: (json['letterSpacing'] as num).toDouble(),
+      fontFamily: json['fontFamily'] as String?,
+      fontPackage: json['fontPackage'] as String?,
     );
 
 Map<String, dynamic> _$FeechThemeTextStyleToJson(
@@ -21,4 +23,6 @@ Map<String, dynamic> _$FeechThemeTextStyleToJson(
   'lineHeight': instance.lineHeight,
   'fontWeight': instance.fontWeight,
   'letterSpacing': instance.letterSpacing,
+  'fontFamily': instance.fontFamily,
+  'fontPackage': instance.fontPackage,
 };
