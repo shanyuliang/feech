@@ -11,8 +11,8 @@ part 'feech_theme_typography.g.dart';
 @Freezed(copyWith: false)
 @JsonSerializable()
 class const FeechThemeTypography({
-  final FeechThemeTypeStyle baseline = const FeechThemeTypeStyle(),
-  final FeechThemeTypeStyle emphasized = const FeechThemeTypeStyle(),
+  final FeechThemeTypeStyle baseline = const FeechThemeTypeStyle.baseline(),
+  final FeechThemeTypeStyle emphasized = const FeechThemeTypeStyle.emphasized(),
 }) extends ThemeExtension<FeechThemeTypography> with _$FeechThemeTypography {
   factory FeechThemeTypography.fromJson(Map<String, dynamic> json) =>
       _$FeechThemeTypographyFromJson(json);
