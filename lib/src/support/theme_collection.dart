@@ -802,7 +802,7 @@ class ThemeCollection {
     );
   }
 
-  static final appThemeBlackMythWukong = FeechTheme(
+  static final blackMythWukong = FeechTheme(
     name: "Black Myth: Wukong",
     lightThemeData: _buildThemeData(
       colorScheme: _blackMythWukongLightScheme(),
@@ -813,7 +813,7 @@ class ThemeCollection {
       fontFamily: "HYBlackMythU",
     ),
   );
-  static final appThemeBrisbaneOlympic = FeechTheme(
+  static final brisbaneOlympic = FeechTheme(
     name: "Brisbane Olympic",
     lightThemeData: _buildThemeData(
       colorScheme: _brisbaneOlympicLightScheme(),
@@ -824,7 +824,7 @@ class ThemeCollection {
       fontFamily: "RobotoCondensed",
     ),
   );
-  static final appThemeChinesePaladin1 = FeechTheme(
+  static final chinesePaladin1 = FeechTheme(
     name: "Chinese Paladin 1",
     lightThemeData: _buildThemeData(
       colorScheme: _chinesePaladin1LightScheme(),
@@ -835,7 +835,7 @@ class ThemeCollection {
       fontFamily: "MaShanZheng",
     ),
   );
-  static final appThemeChristmas = FeechTheme(
+  static final christmas = FeechTheme(
     name: "Christmas",
     lightThemeData: _buildThemeData(
       colorScheme: _christmasLightScheme(),
@@ -846,7 +846,7 @@ class ThemeCollection {
       fontFamily: "MountainsOfChristmas",
     ),
   );
-  static final appThemeChronoTrigger = FeechTheme(
+  static final chronoTrigger = FeechTheme(
     name: "Chrono Trigger",
     lightThemeData: _buildThemeData(
       colorScheme: _chronoTriggerLightScheme(),
@@ -857,7 +857,7 @@ class ThemeCollection {
       fontFamily: "ChronoType",
     ),
   );
-  static final appThemeFinalFantasy6 = FeechTheme(
+  static final finalFantasy6 = FeechTheme(
     name: "Final Fantasy 6",
     lightThemeData: _buildThemeData(
       colorScheme: _finalFantasy6LightScheme(),
@@ -868,7 +868,7 @@ class ThemeCollection {
       fontFamily: "PixelifySans",
     ),
   );
-  static final appThemeFriends = FeechTheme(
+  static final friends = FeechTheme(
     name: "Friends",
     lightThemeData: _buildThemeData(
       colorScheme: _friendsLightScheme(),
@@ -879,7 +879,7 @@ class ThemeCollection {
       fontFamily: "GabrWFF",
     ),
   );
-  static final appThemeHalloween = FeechTheme(
+  static final halloween = FeechTheme(
     name: "Halloween",
     lightThemeData: _buildThemeData(
       colorScheme: _halloweenLightScheme(),
@@ -890,7 +890,7 @@ class ThemeCollection {
       fontFamily: "Creepster",
     ),
   );
-  static final appThemeHarryPotter = FeechTheme(
+  static final harryPotter = FeechTheme(
     name: "Harry Potter",
     lightThemeData: _buildThemeData(
       colorScheme: _harryPotterLightScheme(),
@@ -901,7 +901,7 @@ class ThemeCollection {
       fontFamily: "HarryP",
     ),
   );
-  static final appThemeLordOfTheRings = FeechTheme(
+  static final lordOfTheRings = FeechTheme(
     name: "Lord of the Rings",
     lightThemeData: _buildThemeData(
       colorScheme: _lordOfTheRingsLightScheme(),
@@ -912,7 +912,7 @@ class ThemeCollection {
       fontFamily: "Ringbearer",
     ),
   );
-  static final appThemeMarioKart8 = FeechTheme(
+  static final marioKart8 = FeechTheme(
     name: "Mario Kart 8",
     lightThemeData: _buildThemeData(
       colorScheme: _marioKart8LightScheme(),
@@ -923,12 +923,12 @@ class ThemeCollection {
       fontFamily: "RacingSansOne",
     ),
   );
-  static final appThemeSimples = FeechTheme(
+  static final simples = FeechTheme(
     name: "Simples",
     lightThemeData: _buildThemeData(colorScheme: _simplesColorScheme()),
     darkThemeData: _buildThemeData(colorScheme: _simplesColorScheme()),
   );
-  static final appThemeSunbreak = FeechTheme(
+  static final sunbreak = FeechTheme(
     name: "Sunbreak",
     lightThemeData: _buildThemeData(
       colorScheme: _sunbreakLightScheme(),
@@ -939,7 +939,7 @@ class ThemeCollection {
       fontFamily: "CinzelDecorative",
     ),
   );
-  static final appThemeTraditional = FeechTheme(
+  static final traditional = FeechTheme(
     name: "Traditional",
     lightThemeData: _buildThemeData(
       colorScheme: _lightScheme(),
