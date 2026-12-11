@@ -23,31 +23,24 @@ class FeechThemeCollection {
         fontPackage: 'feech',
       ),
     );
-    final emphasizedLabelLarge = feechThemeTypography.emphasized.labelLarge;
+    final emphasizedLabelLarge = feechThemeTypography.emphasized.labelLarge
+        .toTextStyle();
     return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
       fontFamily: baselineFontFamily,
       package: 'feech',
       textButtonTheme: TextButtonThemeData(
-        style: TextButton.styleFrom(
-          textStyle: emphasizedLabelLarge.toTextStyle(),
-        ),
+        style: TextButton.styleFrom(textStyle: emphasizedLabelLarge),
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
-        style: OutlinedButton.styleFrom(
-          textStyle: emphasizedLabelLarge.toTextStyle(),
-        ),
+        style: OutlinedButton.styleFrom(textStyle: emphasizedLabelLarge),
       ),
       filledButtonTheme: FilledButtonThemeData(
-        style: FilledButton.styleFrom(
-          textStyle: emphasizedLabelLarge.toTextStyle(),
-        ),
+        style: FilledButton.styleFrom(textStyle: emphasizedLabelLarge),
       ),
       elevatedButtonTheme: ElevatedButtonThemeData(
-        style: ElevatedButton.styleFrom(
-          textStyle: emphasizedLabelLarge.toTextStyle(),
-        ),
+        style: ElevatedButton.styleFrom(textStyle: emphasizedLabelLarge),
       ),
       extensions: [
         const FeechThemeSpacing(),
