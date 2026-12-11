@@ -945,17 +945,6 @@ class FeechThemeCollection {
       baselineFontFamily: "SourceSans3",
     ),
   );
-  static final sunbreak = FeechTheme(
-    name: "Sunbreak",
-    lightThemeData: _buildThemeData(
-      colorScheme: _sunbreakLightScheme(),
-      baselineFontFamily: "CinzelDecorative",
-    ),
-    darkThemeData: _buildThemeData(
-      colorScheme: _sunbreakDarkScheme(),
-      baselineFontFamily: "CinzelDecorative",
-    ),
-  );
   static final simplifiedChinese = FeechTheme(
     name: "Simplified Chinese",
     lightThemeData: _buildThemeData(
@@ -965,6 +954,17 @@ class FeechThemeCollection {
     darkThemeData: _buildThemeData(
       colorScheme: _darkScheme(),
       baselineFontFamily: "NotoSansSC",
+    ),
+  );
+  static final sunbreak = FeechTheme(
+    name: "Sunbreak",
+    lightThemeData: _buildThemeData(
+      colorScheme: _sunbreakLightScheme(),
+      baselineFontFamily: "CinzelDecorative",
+    ),
+    darkThemeData: _buildThemeData(
+      colorScheme: _sunbreakDarkScheme(),
+      baselineFontFamily: "CinzelDecorative",
     ),
   );
 }
