@@ -42,3 +42,9 @@ class const FeechThemeTypography({
     );
   }
 }
+
+extension BuildContextExtensionForFeechThemeTypography on BuildContext {
+  FeechThemeTypography get feechThemeTypography =>
+      Theme.of(this).extension<FeechThemeTypography>() ??
+      const FeechThemeTypography();
+}

@@ -103,3 +103,9 @@ class const FeechThemeSpacing({
     );
   }
 }
+
+extension BuildContextExtensionForFeechThemeSpacing on BuildContext {
+  FeechThemeSpacing get feechThemeSpacing =>
+      Theme.of(this).extension<FeechThemeSpacing>() ??
+      const FeechThemeSpacing();
+}

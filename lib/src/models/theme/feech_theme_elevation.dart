@@ -58,3 +58,9 @@ class const FeechThemeElevation({
     );
   }
 }
+
+extension BuildContextExtensionForFeechThemeElevation on BuildContext {
+  FeechThemeElevation get feechThemeElevation =>
+      Theme.of(this).extension<FeechThemeElevation>() ??
+      const FeechThemeElevation();
+}

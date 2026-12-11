@@ -151,3 +151,9 @@ class const FeechThemeDuration({
     );
   }
 }
+
+extension BuildContextExtensionForFeechThemeDuration on BuildContext {
+  FeechThemeDuration get feechThemeDuration =>
+      Theme.of(this).extension<FeechThemeDuration>() ??
+      const FeechThemeDuration();
+}
