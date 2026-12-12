@@ -27,6 +27,8 @@ class FeechThemeCollection {
         .toTextStyle();
     final emphasizedLabelSmall = feechThemeTypography.emphasized.labelSmall
         .toTextStyle();
+    final baselineLabelLarge = feechThemeTypography.baseline.labelLarge
+        .toTextStyle();
     return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
@@ -47,6 +49,26 @@ class FeechThemeCollection {
       ),
       floatingActionButtonTheme: FloatingActionButtonThemeData(
         extendedTextStyle: emphasizedLabelLarge,
+      ),
+      menuButtonTheme: MenuButtonThemeData(
+        style: ButtonStyle(
+          textStyle: WidgetStateProperty.resolveWith(
+            (states) => states.contains(WidgetState.selected)
+                ? emphasizedLabelLarge
+                : baselineLabelLarge,
+          ),
+        ),
+      ),
+      popupMenuTheme: PopupMenuThemeData(
+        labelTextStyle: WidgetStateProperty.resolveWith((states) {
+          final style = states.contains(WidgetState.selected)
+              ? emphasizedLabelLarge
+              : baselineLabelLarge;
+          final color = states.contains(WidgetState.disabled)
+              ? colorScheme.onSurface.withValues(alpha: 0.38)
+              : colorScheme.onSurface;
+          return style.copyWith(color: color);
+        }),
       ),
       extensions: [
         const FeechThemeSpacing(),
