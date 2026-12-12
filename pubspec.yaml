@@ -109,6 +109,12 @@ flutter:
     - assets/shaders/water_ripple.frag
     - assets/shaders/wave.frag
   fonts:
+    - family: Aniron
+      fonts:
+        - asset: assets/fonts/Aniron-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Aniron-Bold.ttf
+          weight: 700
     - family: BebasNeue
       fonts:
         - asset: assets/fonts/BebasNeue-Regular.ttf

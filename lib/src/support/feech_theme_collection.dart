@@ -962,10 +962,12 @@ class FeechThemeCollection {
     lightThemeData: _buildThemeData(
       colorScheme: _lordOfTheRingsLightScheme(),
       baselineFontFamily: "Ringbearer",
+      emphasizedFontFamily: "Aniron",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _lordOfTheRingsDarkScheme(),
       baselineFontFamily: "Ringbearer",
+      emphasizedFontFamily: "Aniron",
     ),
   );
   static final marioKart8 = FeechTheme(
