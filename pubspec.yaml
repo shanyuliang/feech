@@ -158,7 +158,7 @@ flutter:
         - asset: assets/fonts/NotoSansSC-Variable.ttf
     - family: Oswald
       fonts:
-        - asset: assets/fonts/Oswald-VariableFont-wght.ttf
+        - asset: assets/fonts/Oswald-VariableFont_wght.ttf
     - family: PatrickHand
       fonts:
         - asset: assets/fonts/PatrickHand-Regular.ttf
