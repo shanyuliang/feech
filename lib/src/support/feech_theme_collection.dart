@@ -34,6 +34,7 @@ class FeechThemeCollection {
       colorScheme: colorScheme,
       fontFamily: baselineFontFamily,
       package: 'feech',
+      typography: Typography.material2025(),
       badgeTheme: BadgeThemeData(textStyle: emphasizedLabelSmall),
       textButtonTheme: TextButtonThemeData(
         style: TextButton.styleFrom(textStyle: emphasizedLabelLarge),
