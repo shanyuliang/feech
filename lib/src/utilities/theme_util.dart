@@ -28,8 +28,8 @@ ThemeData buildM3EThemeData({
   final emphasizedThemeData = ThemeData(
     useMaterial3: true,
     colorScheme: colorScheme,
-    fontFamily: emphasizedFontFamily,
-    package: emphasizedFontPackage,
+    fontFamily: emphasizedFontFamily ?? baselineFontFamily,
+    package: emphasizedFontPackage ?? baselineFontPackage,
     typography: Typography.material2025(),
   );
   final textTheme = baselineThemeData.textTheme.copyWith(
