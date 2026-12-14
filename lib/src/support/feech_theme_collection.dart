@@ -996,11 +996,11 @@ class FeechThemeCollection {
     name: "Simplified Chinese",
     lightThemeData: _buildThemeData(
       colorScheme: _lightScheme(),
-      baselineFontFamily: "NotoSansSC",
+      baselineFontFamily: "AlimamaDaoLiTi",
     ),
     darkThemeData: _buildThemeData(
       colorScheme: _darkScheme(),
-      baselineFontFamily: "NotoSansSC",
+      baselineFontFamily: "AlimamaDaoLiTi",
     ),
   );
   static final sunbreak = FeechTheme(

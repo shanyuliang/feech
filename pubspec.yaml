@@ -109,6 +109,9 @@ flutter:
     - assets/shaders/water_ripple.frag
     - assets/shaders/wave.frag
   fonts:
+    - family: AlimamaDaoLiTi
+      fonts:
+        - asset: assets/fonts/AlimamaDaoLiTi.ttf
     - family: Aniron
       fonts:
         - asset: assets/fonts/Aniron-Regular.ttf
