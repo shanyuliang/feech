@@ -10,10 +10,17 @@ class AudioPlaybackAudioPlayersSignal extends AudioPlaybackSignal {
   final _audioPlayer = AudioPlayer();
   late Future<void> _audioPlayerInit;
 
-  AudioPlaybackAudioPlayersSignal() : super(const AudioPlaybackState(), options: const SignalOptions(name: 'AudioPlaybackAudioPlayersSignal')) {
+  AudioPlaybackAudioPlayersSignal()
+    : super(
+        const AudioPlaybackState(),
+        options: const SignalOptions(name: 'AudioPlaybackAudioPlayersSignal'),
+      ) {
     AudioLogger.logLevel = AudioLogLevel.info;
     _audioPlayerInit = _audioPlayer.setReleaseMode(ReleaseMode.stop);
-    _audioPlayer.positionUpdater = TimerPositionUpdater(interval: const Duration(milliseconds: 200), getPosition: _audioPlayer.getCurrentPosition);
+    _audioPlayer.positionUpdater = TimerPositionUpdater(
+      interval: const Duration(milliseconds: 200),
+      getPosition: _audioPlayer.getCurrentPosition,
+    );
     _audioPlayer.eventStream.listen((AudioEvent event) {
       debugPrint(event.eventType.name);
     });
@@ -77,5 +84,10 @@ class AudioPlaybackAudioPlayersSignal extends AudioPlaybackSignal {
       case PlayerState.disposed:
         return AudioPlayerState.disposed;
     }
+  }
+
+  @override
+  Future<void> seekTo(Duration position) async {
+    _audioPlayer.seek(position);
   }
 }

@@ -10,7 +10,11 @@ import 'audio_playback_signal.dart';
 class AudioPlaybackJustAudioSignal extends AudioPlaybackSignal {
   final _audioPlayer = AudioPlayer();
 
-  AudioPlaybackJustAudioSignal() : super(const AudioPlaybackState(), options: const SignalOptions(name: 'AudioPlaybackJustAudioSignal')) {
+  AudioPlaybackJustAudioSignal()
+    : super(
+        const AudioPlaybackState(),
+        options: const SignalOptions(name: 'AudioPlaybackJustAudioSignal'),
+      ) {
     _audioPlayer.playerStateStream.listen((playerState) {
       set(peek().copyWith(playerState: _toAudioPlayerState(playerState)));
     });
@@ -68,5 +72,10 @@ class AudioPlaybackJustAudioSignal extends AudioPlaybackSignal {
       return AudioPlayerState.stopped;
     }
     return AudioPlayerState.disposed;
+  }
+
+  @override
+  Future<void> seekTo(Duration position) async {
+    _audioPlayer.seek(position);
   }
 }

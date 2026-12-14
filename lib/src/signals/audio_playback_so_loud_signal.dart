@@ -15,7 +15,11 @@ class AudioPlaybackSoLoudSignal extends AudioPlaybackSignal {
   late SoundHandle _soundHandle;
   Timer? _timer;
 
-  AudioPlaybackSoLoudSignal() : super(const AudioPlaybackState(), options: const SignalOptions(name: 'AudioPlaybackSoLoudSignal'));
+  AudioPlaybackSoLoudSignal()
+    : super(
+        const AudioPlaybackState(),
+        options: const SignalOptions(name: 'AudioPlaybackSoLoudSignal'),
+      );
 
   void _startTrackingPosition() {
     set(peek().copyWith(duration: _soLoud.getLength(_audioSource)));
@@ -23,7 +27,9 @@ class AudioPlaybackSoLoudSignal extends AudioPlaybackSignal {
     _timer = Timer.periodic(const Duration(milliseconds: 200), (timer) {
       final isPlaying = _soLoud.getIsValidVoiceHandle(_soundHandle);
       final isPaused = _soLoud.getPause(_soundHandle);
-      final playerState = isPlaying ? (isPaused ? AudioPlayerState.paused : AudioPlayerState.playing) : AudioPlayerState.stopped;
+      final playerState = isPlaying
+          ? (isPaused ? AudioPlayerState.paused : AudioPlayerState.playing)
+          : AudioPlayerState.stopped;
       final position = _soLoud.getPosition(_soundHandle);
       set(peek().copyWith(playerState: playerState, position: position));
       if (!isPlaying) {
@@ -73,5 +79,10 @@ class AudioPlaybackSoLoudSignal extends AudioPlaybackSignal {
   @override
   void clearPlayerStateWhenAppPaused() {
     value = value.copyWith(playerStateWhenAppPaused: null);
+  }
+
+  @override
+  Future<void> seekTo(Duration position) async {
+    _soLoud.seek(_soundHandle, position);
   }
 }

@@ -13,6 +13,8 @@ abstract class AudioPlaybackSignal extends Signal<AudioPlaybackState> {
 
   Future<void> stop();
 
+  Future<void> seekTo(Duration position);
+
   void rememberPlayerStateWhenAppPaused();
 
   void clearPlayerStateWhenAppPaused();
