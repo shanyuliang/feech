@@ -137,6 +137,7 @@ export 'src/utilities/in_flight_call_serializer.dart';
 export 'src/utilities/only_once_executor.dart';
 export 'src/utilities/spki_pin_checker.dart';
 export 'src/utilities/string_util.dart';
+export 'src/utilities/theme_util.dart';
 export 'src/widgets/app_initialise_widget.dart';
 export 'src/widgets/app_web_view/app_web_view_state.dart';
 export 'src/widgets/app_web_view/app_web_view_state_provider.dart';

@@ -1,85 +1,9 @@
 import "package:material_ui/material_ui.dart";
 
 import "../models/theme/feech_theme.dart";
-import "../models/theme/feech_theme_duration.dart";
-import "../models/theme/feech_theme_elevation.dart";
-import "../models/theme/feech_theme_spacing.dart";
-import "../models/theme/feech_theme_type_style.dart";
-import "../models/theme/feech_theme_typography.dart";
+import "../utilities/theme_util.dart";
 
 class FeechThemeCollection {
-  static ThemeData _buildThemeData({
-    required ColorScheme colorScheme,
-    String? baselineFontFamily,
-    String? emphasizedFontFamily,
-  }) {
-    final feechThemeTypography = FeechThemeTypography(
-      baseline: FeechThemeTypeStyle.baseline(
-        fontFamily: baselineFontFamily,
-        fontPackage: 'feech',
-      ),
-      emphasized: FeechThemeTypeStyle.emphasized(
-        fontFamily: emphasizedFontFamily ?? baselineFontFamily,
-        fontPackage: 'feech',
-      ),
-    );
-    final emphasizedLabelLarge = feechThemeTypography.emphasized.labelLarge
-        .toTextStyle();
-    final emphasizedLabelSmall = feechThemeTypography.emphasized.labelSmall
-        .toTextStyle();
-    final baselineLabelLarge = feechThemeTypography.baseline.labelLarge
-        .toTextStyle();
-    return ThemeData(
-      useMaterial3: true,
-      colorScheme: colorScheme,
-      fontFamily: baselineFontFamily,
-      package: 'feech',
-      typography: Typography.material2025(),
-      badgeTheme: BadgeThemeData(textStyle: emphasizedLabelSmall),
-      textButtonTheme: TextButtonThemeData(
-        style: TextButton.styleFrom(textStyle: emphasizedLabelLarge),
-      ),
-      outlinedButtonTheme: OutlinedButtonThemeData(
-        style: OutlinedButton.styleFrom(textStyle: emphasizedLabelLarge),
-      ),
-      filledButtonTheme: FilledButtonThemeData(
-        style: FilledButton.styleFrom(textStyle: emphasizedLabelLarge),
-      ),
-      elevatedButtonTheme: ElevatedButtonThemeData(
-        style: ElevatedButton.styleFrom(textStyle: emphasizedLabelLarge),
-      ),
-      floatingActionButtonTheme: FloatingActionButtonThemeData(
-        extendedTextStyle: emphasizedLabelLarge,
-      ),
-      menuButtonTheme: MenuButtonThemeData(
-        style: ButtonStyle(
-          textStyle: WidgetStateProperty.resolveWith(
-            (states) => states.contains(WidgetState.selected)
-                ? emphasizedLabelLarge
-                : baselineLabelLarge,
-          ),
-        ),
-      ),
-      popupMenuTheme: PopupMenuThemeData(
-        labelTextStyle: WidgetStateProperty.resolveWith((states) {
-          final style = states.contains(WidgetState.selected)
-              ? emphasizedLabelLarge
-              : baselineLabelLarge;
-          final color = states.contains(WidgetState.disabled)
-              ? colorScheme.onSurface.withValues(alpha: 0.38)
-              : colorScheme.onSurface;
-          return style.copyWith(color: color);
-        }),
-      ),
-      extensions: [
-        const FeechThemeSpacing(),
-        const FeechThemeElevation(),
-        const FeechThemeDuration(),
-        feechThemeTypography,
-      ],
-    );
-  }
-
   static ColorScheme _lightScheme() {
     return const ColorScheme(
       brightness: Brightness.light,
@@ -859,160 +783,192 @@ class FeechThemeCollection {
 
   static final blackMythWukong = FeechTheme(
     name: "Black Myth: Wukong",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _blackMythWukongLightScheme(),
       baselineFontFamily: "HYBlackMythU",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _blackMythWukongDarkScheme(),
       baselineFontFamily: "HYBlackMythU",
+      baselineFontPackage: "feech",
     ),
   );
   static final brisbaneOlympic = FeechTheme(
     name: "Brisbane Olympic",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _brisbaneOlympicLightScheme(),
       baselineFontFamily: "RobotoCondensed",
+      baselineFontPackage: "feech",
       emphasizedFontFamily: "BebasNeue",
+      emphasizedFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _brisbaneOlympicDarkScheme(),
       baselineFontFamily: "RobotoCondensed",
+      baselineFontPackage: "feech",
       emphasizedFontFamily: "BebasNeue",
+      emphasizedFontPackage: "feech",
     ),
   );
   static final chinesePaladin1 = FeechTheme(
     name: "Chinese Paladin 1",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _chinesePaladin1LightScheme(),
       baselineFontFamily: "MaShanZheng",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _chinesePaladin1DarkScheme(),
       baselineFontFamily: "MaShanZheng",
+      baselineFontPackage: "feech",
     ),
   );
   static final christmas = FeechTheme(
     name: "Christmas",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _christmasLightScheme(),
       baselineFontFamily: "MountainsOfChristmas",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _christmasDarkScheme(),
       baselineFontFamily: "MountainsOfChristmas",
+      baselineFontPackage: "feech",
     ),
   );
   static final chronoTrigger = FeechTheme(
     name: "Chrono Trigger",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _chronoTriggerLightScheme(),
       baselineFontFamily: "ChronoType",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _chronoTriggerDarkScheme(),
       baselineFontFamily: "ChronoType",
+      baselineFontPackage: "feech",
     ),
   );
   static final finalFantasy6 = FeechTheme(
     name: "Final Fantasy 6",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _finalFantasy6LightScheme(),
       baselineFontFamily: "PixelifySans",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _finalFantasy6DarkScheme(),
       baselineFontFamily: "PixelifySans",
+      baselineFontPackage: "feech",
     ),
   );
   static final friends = FeechTheme(
     name: "Friends",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _friendsLightScheme(),
       baselineFontFamily: "GabrWFF",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _friendsDarkScheme(),
       baselineFontFamily: "GabrWFF",
+      baselineFontPackage: "feech",
     ),
   );
   static final halloween = FeechTheme(
     name: "Halloween",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _halloweenLightScheme(),
       baselineFontFamily: "Creepster",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _halloweenDarkScheme(),
       baselineFontFamily: "Creepster",
+      baselineFontPackage: "feech",
     ),
   );
   static final harryPotter = FeechTheme(
     name: "Harry Potter",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _harryPotterLightScheme(),
       baselineFontFamily: "HarryP",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _harryPotterDarkScheme(),
       baselineFontFamily: "HarryP",
+      baselineFontPackage: "feech",
     ),
   );
   static final lordOfTheRings = FeechTheme(
     name: "Lord of the Rings",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _lordOfTheRingsLightScheme(),
       baselineFontFamily: "Ringbearer",
+      baselineFontPackage: "feech",
       emphasizedFontFamily: "Aniron",
+      emphasizedFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _lordOfTheRingsDarkScheme(),
       baselineFontFamily: "Ringbearer",
+      baselineFontPackage: "feech",
       emphasizedFontFamily: "Aniron",
+      emphasizedFontPackage: "feech",
     ),
   );
   static final marioKart8 = FeechTheme(
     name: "Mario Kart 8",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _marioKart8LightScheme(),
       baselineFontFamily: "RacingSansOne",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _marioKart8DarkScheme(),
       baselineFontFamily: "RacingSansOne",
+      baselineFontPackage: "feech",
     ),
   );
   static final simples = FeechTheme(
     name: "Simples",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _simplesScheme(),
       baselineFontFamily: "SourceSans3",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _simplesScheme(),
       baselineFontFamily: "SourceSans3",
+      baselineFontPackage: "feech",
     ),
   );
   static final simplifiedChinese = FeechTheme(
     name: "Simplified Chinese",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _lightScheme(),
       baselineFontFamily: "AlimamaDaoLiTi",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _darkScheme(),
       baselineFontFamily: "AlimamaDaoLiTi",
+      baselineFontPackage: "feech",
     ),
   );
   static final sunbreak = FeechTheme(
     name: "Sunbreak",
-    lightThemeData: _buildThemeData(
+    lightThemeData: buildM3EThemeData(
       colorScheme: _sunbreakLightScheme(),
       baselineFontFamily: "CinzelDecorative",
+      baselineFontPackage: "feech",
     ),
-    darkThemeData: _buildThemeData(
+    darkThemeData: buildM3EThemeData(
       colorScheme: _sunbreakDarkScheme(),
       baselineFontFamily: "CinzelDecorative",
+      baselineFontPackage: "feech",
     ),
   );
 }
