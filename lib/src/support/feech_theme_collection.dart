@@ -1,6 +1,7 @@
 import "package:material_ui/material_ui.dart";
 
 import "../models/theme/feech_theme.dart";
+import "../models/theme/feech_theme_unlocalized_text_category.dart";
 import "../utilities/theme_util.dart";
 
 class FeechThemeCollection {
@@ -951,11 +952,13 @@ class FeechThemeCollection {
       colorScheme: _lightScheme(),
       baselineFontFamily: "AlimamaDaoLiTi",
       baselineFontPackage: "feech",
+      unlocalizedTextCategory: FeechThemeUnlocalizedTextCategory.dense,
     ),
     darkThemeData: buildM3EThemeData(
       colorScheme: _darkScheme(),
       baselineFontFamily: "AlimamaDaoLiTi",
       baselineFontPackage: "feech",
+      unlocalizedTextCategory: FeechThemeUnlocalizedTextCategory.dense,
     ),
   );
   static final sunbreak = FeechTheme(

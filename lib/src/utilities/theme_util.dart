@@ -5,6 +5,7 @@ import '../models/theme/feech_theme_elevation.dart';
 import '../models/theme/feech_theme_spacing.dart';
 import '../models/theme/feech_theme_type_style.dart';
 import '../models/theme/feech_theme_typography.dart';
+import '../models/theme/feech_theme_unlocalized_text_category.dart';
 
 ThemeData buildM3EThemeData({
   ColorScheme? colorScheme,
@@ -12,6 +13,8 @@ ThemeData buildM3EThemeData({
   String? baselineFontPackage,
   String? emphasizedFontFamily,
   String? emphasizedFontPackage,
+  FeechThemeUnlocalizedTextCategory unlocalizedTextCategory =
+      FeechThemeUnlocalizedTextCategory.englishLike,
 }) {
   final baselineThemeData = ThemeData(
     useMaterial3: true,
@@ -55,10 +58,14 @@ ThemeData buildM3EThemeData({
     labelMediumEmphasized: emphasizedThemeData.textTheme.labelMediumEmphasized,
     labelSmallEmphasized: emphasizedThemeData.textTheme.labelSmallEmphasized,
   );
-  // Component themes cannot be localized later like ThemeData.textTheme.
-  final componentTextTheme = baselineThemeData.typography.englishLike.merge(
-    textTheme,
-  );
+  final componentTextTheme = switch (unlocalizedTextCategory) {
+    FeechThemeUnlocalizedTextCategory.englishLike =>
+      baselineThemeData.typography.englishLike.merge(textTheme),
+    FeechThemeUnlocalizedTextCategory.dense =>
+      baselineThemeData.typography.dense.merge(textTheme),
+    FeechThemeUnlocalizedTextCategory.tall =>
+      baselineThemeData.typography.tall.merge(textTheme),
+  };
   final themeData = baselineThemeData.copyWith(
     textTheme: textTheme,
     badgeTheme: BadgeThemeData(

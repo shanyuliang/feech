@@ -56,6 +56,7 @@ export 'src/models/theme/feech_theme_text_style.dart';
 export 'src/models/theme/feech_theme_type_style.dart';
 export 'src/models/theme/feech_theme_typography.dart';
 export 'src/models/theme/feech_theme_typography_type_style.dart';
+export 'src/models/theme/feech_theme_unlocalized_text_category.dart';
 export 'src/models/time_granularity.dart';
 export 'src/models/timezone_mode.dart';
 export 'src/models/tts.dart';
