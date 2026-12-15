@@ -55,42 +55,52 @@ ThemeData buildM3EThemeData({
     labelMediumEmphasized: emphasizedThemeData.textTheme.labelMediumEmphasized,
     labelSmallEmphasized: emphasizedThemeData.textTheme.labelSmallEmphasized,
   );
+  // Component themes cannot be localized later like ThemeData.textTheme.
+  final componentTextTheme = baselineThemeData.typography.englishLike.merge(
+    textTheme,
+  );
   final themeData = baselineThemeData.copyWith(
     textTheme: textTheme,
-    badgeTheme: BadgeThemeData(textStyle: textTheme.labelSmallEmphasized),
+    badgeTheme: BadgeThemeData(
+      textStyle: componentTextTheme.labelSmallEmphasized,
+    ),
     textButtonTheme: TextButtonThemeData(
-      style: TextButton.styleFrom(textStyle: textTheme.labelLargeEmphasized),
+      style: TextButton.styleFrom(
+        textStyle: componentTextTheme.labelLargeEmphasized,
+      ),
     ),
     outlinedButtonTheme: OutlinedButtonThemeData(
       style: OutlinedButton.styleFrom(
-        textStyle: textTheme.labelLargeEmphasized,
+        textStyle: componentTextTheme.labelLargeEmphasized,
       ),
     ),
     filledButtonTheme: FilledButtonThemeData(
-      style: FilledButton.styleFrom(textStyle: textTheme.labelLargeEmphasized),
+      style: FilledButton.styleFrom(
+        textStyle: componentTextTheme.labelLargeEmphasized,
+      ),
     ),
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
-        textStyle: textTheme.labelLargeEmphasized,
+        textStyle: componentTextTheme.labelLargeEmphasized,
       ),
     ),
     floatingActionButtonTheme: FloatingActionButtonThemeData(
-      extendedTextStyle: textTheme.labelLargeEmphasized,
+      extendedTextStyle: componentTextTheme.labelLargeEmphasized,
     ),
     menuButtonTheme: MenuButtonThemeData(
       style: ButtonStyle(
         textStyle: WidgetStateProperty.resolveWith(
           (states) => states.contains(WidgetState.selected)
-              ? textTheme.labelLargeEmphasized
-              : textTheme.labelLarge,
+              ? componentTextTheme.labelLargeEmphasized
+              : componentTextTheme.labelLarge,
         ),
       ),
     ),
     popupMenuTheme: PopupMenuThemeData(
       labelTextStyle: WidgetStateProperty.resolveWith((states) {
         final style = states.contains(WidgetState.selected)
-            ? textTheme.labelLargeEmphasized
-            : textTheme.labelLarge;
+            ? componentTextTheme.labelLargeEmphasized
+            : componentTextTheme.labelLarge;
         final color = states.contains(WidgetState.disabled)
             ? colorScheme?.onSurface.withValues(alpha: 0.38)
             : colorScheme?.onSurface;
