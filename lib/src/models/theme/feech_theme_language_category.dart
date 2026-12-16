@@ -1,7 +1,7 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 @JsonEnum()
-enum FeechThemeUnlocalizedTextCategory {
+enum FeechThemeLanguageCategory {
   // English, French, Russian, etc.
   englishLike,
   // Chinese, Japanese and Korean.
