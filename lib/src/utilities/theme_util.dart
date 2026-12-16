@@ -2,23 +2,27 @@ import 'package:material_ui/material_ui.dart';
 
 import '../models/theme/feech_theme_duration.dart';
 import '../models/theme/feech_theme_elevation.dart';
+import '../models/theme/feech_theme_language_category.dart';
 import '../models/theme/feech_theme_spacing.dart';
-import '../models/theme/feech_theme_unlocalized_text_category.dart';
 
 ThemeData buildM3EThemeData({
   ColorScheme? colorScheme,
-  String? baselineFontFamily,
-  String? baselineFontPackage,
-  String? emphasizedFontFamily,
-  String? emphasizedFontPackage,
-  FeechThemeUnlocalizedTextCategory unlocalizedTextCategory =
-      FeechThemeUnlocalizedTextCategory.englishLike,
+  String? baselinePlainFontFamily,
+  String? baselinePlainFontPackage,
+  String? baselineBrandFontFamily,
+  String? baselineBrandFontPackage,
+  String? emphasizedPlainFontFamily,
+  String? emphasizedPlainFontPackage,
+  String? emphasizedBrandFontFamily,
+  String? emphasizedBrandFontPackage,
+  FeechThemeLanguageCategory languageCategory =
+      FeechThemeLanguageCategory.englishLike,
 }) {
-  final baselineThemeData = ThemeData(
+  final baselinePlainThemeData = ThemeData(
     useMaterial3: true,
     colorScheme: colorScheme,
-    fontFamily: baselineFontFamily,
-    package: baselineFontPackage,
+    fontFamily: baselinePlainFontFamily,
+    package: baselinePlainFontPackage,
     typography: Typography.material2025(),
     extensions: [
       const FeechThemeSpacing(),
@@ -26,45 +30,81 @@ ThemeData buildM3EThemeData({
       const FeechThemeDuration(),
     ],
   );
-  final emphasizedThemeData = ThemeData(
+  final baselineBrandThemeData = ThemeData(
     useMaterial3: true,
     colorScheme: colorScheme,
-    fontFamily: emphasizedFontFamily ?? baselineFontFamily,
-    package: emphasizedFontPackage ?? baselineFontPackage,
+    fontFamily: baselineBrandFontFamily ?? baselinePlainFontFamily,
+    package: baselineBrandFontPackage ?? baselinePlainFontPackage,
     typography: Typography.material2025(),
   );
-  final textTheme = baselineThemeData.textTheme.copyWith(
-    displayLargeEmphasized:
-        emphasizedThemeData.textTheme.displayLargeEmphasized,
-    displayMediumEmphasized:
-        emphasizedThemeData.textTheme.displayMediumEmphasized,
-    displaySmallEmphasized:
-        emphasizedThemeData.textTheme.displaySmallEmphasized,
-    headlineLargeEmphasized:
-        emphasizedThemeData.textTheme.headlineLargeEmphasized,
-    headlineMediumEmphasized:
-        emphasizedThemeData.textTheme.headlineMediumEmphasized,
-    headlineSmallEmphasized:
-        emphasizedThemeData.textTheme.headlineSmallEmphasized,
-    titleLargeEmphasized: emphasizedThemeData.textTheme.titleLargeEmphasized,
-    titleMediumEmphasized: emphasizedThemeData.textTheme.titleMediumEmphasized,
-    titleSmallEmphasized: emphasizedThemeData.textTheme.titleSmallEmphasized,
-    bodyLargeEmphasized: emphasizedThemeData.textTheme.bodyLargeEmphasized,
-    bodyMediumEmphasized: emphasizedThemeData.textTheme.bodyMediumEmphasized,
-    bodySmallEmphasized: emphasizedThemeData.textTheme.bodySmallEmphasized,
-    labelLargeEmphasized: emphasizedThemeData.textTheme.labelLargeEmphasized,
-    labelMediumEmphasized: emphasizedThemeData.textTheme.labelMediumEmphasized,
-    labelSmallEmphasized: emphasizedThemeData.textTheme.labelSmallEmphasized,
+  final emphasizedPlainThemeData = ThemeData(
+    useMaterial3: true,
+    colorScheme: colorScheme,
+    fontFamily: emphasizedPlainFontFamily ?? baselinePlainFontFamily,
+    package: emphasizedPlainFontPackage ?? baselinePlainFontPackage,
+    typography: Typography.material2025(),
   );
-  final componentTextTheme = switch (unlocalizedTextCategory) {
-    FeechThemeUnlocalizedTextCategory.englishLike =>
-      baselineThemeData.typography.englishLike.merge(textTheme),
-    FeechThemeUnlocalizedTextCategory.dense =>
-      baselineThemeData.typography.dense.merge(textTheme),
-    FeechThemeUnlocalizedTextCategory.tall =>
-      baselineThemeData.typography.tall.merge(textTheme),
+  final emphasizedBrandThemeData = ThemeData(
+    useMaterial3: true,
+    colorScheme: colorScheme,
+    fontFamily:
+        emphasizedBrandFontFamily ??
+        baselineBrandFontFamily ??
+        baselinePlainFontFamily,
+    package:
+        emphasizedBrandFontPackage ??
+        baselineBrandFontPackage ??
+        baselinePlainFontPackage,
+    typography: Typography.material2025(),
+  );
+  final textTheme = baselinePlainThemeData.textTheme.copyWith(
+    displayLarge: baselineBrandThemeData.textTheme.displayLarge,
+    displayMedium: baselineBrandThemeData.textTheme.displayMedium,
+    displaySmall: baselineBrandThemeData.textTheme.displaySmall,
+    headlineLarge: baselineBrandThemeData.textTheme.headlineLarge,
+    headlineMedium: baselineBrandThemeData.textTheme.headlineMedium,
+    headlineSmall: baselineBrandThemeData.textTheme.headlineSmall,
+    titleLarge: baselineBrandThemeData.textTheme.titleLarge,
+    titleMedium: baselineBrandThemeData.textTheme.titleMedium,
+    titleSmall: baselineBrandThemeData.textTheme.titleSmall,
+    displayLargeEmphasized:
+        emphasizedBrandThemeData.textTheme.displayLargeEmphasized,
+    displayMediumEmphasized:
+        emphasizedBrandThemeData.textTheme.displayMediumEmphasized,
+    displaySmallEmphasized:
+        emphasizedBrandThemeData.textTheme.displaySmallEmphasized,
+    headlineLargeEmphasized:
+        emphasizedBrandThemeData.textTheme.headlineLargeEmphasized,
+    headlineMediumEmphasized:
+        emphasizedBrandThemeData.textTheme.headlineMediumEmphasized,
+    headlineSmallEmphasized:
+        emphasizedBrandThemeData.textTheme.headlineSmallEmphasized,
+    titleLargeEmphasized:
+        emphasizedBrandThemeData.textTheme.titleLargeEmphasized,
+    titleMediumEmphasized:
+        emphasizedBrandThemeData.textTheme.titleMediumEmphasized,
+    titleSmallEmphasized:
+        emphasizedBrandThemeData.textTheme.titleSmallEmphasized,
+    bodyLargeEmphasized: emphasizedPlainThemeData.textTheme.bodyLargeEmphasized,
+    bodyMediumEmphasized:
+        emphasizedPlainThemeData.textTheme.bodyMediumEmphasized,
+    bodySmallEmphasized: emphasizedPlainThemeData.textTheme.bodySmallEmphasized,
+    labelLargeEmphasized:
+        emphasizedPlainThemeData.textTheme.labelLargeEmphasized,
+    labelMediumEmphasized:
+        emphasizedPlainThemeData.textTheme.labelMediumEmphasized,
+    labelSmallEmphasized:
+        emphasizedPlainThemeData.textTheme.labelSmallEmphasized,
+  );
+  final componentTextTheme = switch (languageCategory) {
+    FeechThemeLanguageCategory.englishLike =>
+      baselinePlainThemeData.typography.englishLike.merge(textTheme),
+    FeechThemeLanguageCategory.dense =>
+      baselinePlainThemeData.typography.dense.merge(textTheme),
+    FeechThemeLanguageCategory.tall =>
+      baselinePlainThemeData.typography.tall.merge(textTheme),
   };
-  final themeData = baselineThemeData.copyWith(
+  final themeData = baselinePlainThemeData.copyWith(
     textTheme: textTheme,
     badgeTheme: BadgeThemeData(
       textStyle: componentTextTheme.labelSmallEmphasized,
