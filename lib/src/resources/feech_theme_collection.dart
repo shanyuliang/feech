@@ -960,6 +960,278 @@ class FeechThemeCollection {
     );
   }
 
+  static ColorScheme _chineseLiterature6LightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffb22c2d),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffb22c2d),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffeedbda),
+      onPrimaryContainer: const Color(0xff4a1517),
+      secondary: const Color(0xff7a736e),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffebe7df),
+      onSecondaryContainer: const Color(0xff47413d),
+      tertiary: const Color(0xff8a6f56),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xfff0e3d4),
+      onTertiaryContainer: const Color(0xff43301f),
+      error: const Color(0xffba1a1a),
+      onError: const Color(0xffffffff),
+      errorContainer: const Color(0xffffdad6),
+      onErrorContainer: const Color(0xff410002),
+      surface: const Color(0xfff7f5f0),
+      onSurface: const Color(0xff2b2b2b),
+      onSurfaceVariant: const Color(0xff7a736e),
+      outline: const Color(0xff9b948e),
+      outlineVariant: const Color(0xffe6e2d8),
+      surfaceDim: const Color(0xffe1ded5),
+      surfaceBright: const Color(0xfffdfbf7),
+      surfaceContainerLowest: const Color(0xfffdfbf7),
+      surfaceContainerLow: const Color(0xfffaf8f3),
+      surfaceContainer: const Color(0xfff5f3ed),
+      surfaceContainerHigh: const Color(0xffeeece5),
+      surfaceContainerHighest: const Color(0xffe6e2d8),
+    );
+  }
+
+  static ColorScheme _chineseLiterature6DarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffd49b54),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffd49b54),
+      onPrimary: const Color(0xff402808),
+      primaryContainer: const Color(0xff65451f),
+      onPrimaryContainer: const Color(0xfff6dfbc),
+      secondary: const Color(0xffb7b2aa),
+      onSecondary: const Color(0xff35332f),
+      secondaryContainer: const Color(0xff45443f),
+      onSecondaryContainer: const Color(0xffddd7cf),
+      tertiary: const Color(0xffc9a58a),
+      onTertiary: const Color(0xff43301f),
+      tertiaryContainer: const Color(0xff604a38),
+      onTertiaryContainer: const Color(0xfff0e3d4),
+      error: const Color(0xffffb4ab),
+      onError: const Color(0xff690005),
+      errorContainer: const Color(0xff93000a),
+      onErrorContainer: const Color(0xffffdad6),
+      surface: const Color(0xff18191c),
+      onSurface: const Color(0xffe5e2dc),
+      onSurfaceVariant: const Color(0xff8e8c88),
+      outline: const Color(0xff76736f),
+      outlineVariant: const Color(0xff41413f),
+      surfaceDim: const Color(0xff18191c),
+      surfaceBright: const Color(0xff3b3d40),
+      surfaceContainerLowest: const Color(0xff121315),
+      surfaceContainerLow: const Color(0xff1d1e21),
+      surfaceContainer: const Color(0xff23252a),
+      surfaceContainerHigh: const Color(0xff2d2f33),
+      surfaceContainerHighest: const Color(0xff383a3e),
+    );
+  }
+
+  static ColorScheme _chineseLiterature7LightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff5b8c85),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff5b8c85),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffdce9e6),
+      onPrimaryContainer: const Color(0xff1d4742),
+      secondary: const Color(0xff6e7f8d),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffe6ecef),
+      onSecondaryContainer: const Color(0xff394850),
+      tertiary: const Color(0xffc59b5f),
+      onTertiary: const Color(0xff2f2108),
+      tertiaryContainer: const Color(0xfff4e4ca),
+      onTertiaryContainer: const Color(0xff4d390f),
+      surface: const Color(0xfff2f6f7),
+      onSurface: const Color(0xff1f2d3d),
+      onSurfaceVariant: const Color(0xff6e7f8d),
+      outline: const Color(0xff87949a),
+      outlineVariant: const Color(0xffd6dfe1),
+      surfaceDim: const Color(0xffdce4e5),
+      surfaceBright: const Color(0xffffffff),
+      surfaceContainerLowest: const Color(0xffffffff),
+      surfaceContainerLow: const Color(0xfff8fafb),
+      surfaceContainer: const Color(0xfff2f6f7),
+      surfaceContainerHigh: const Color(0xffe9eff0),
+      surfaceContainerHighest: const Color(0xffdde5e7),
+    );
+  }
+
+  static ColorScheme _chineseLiterature7DarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff96bbb5),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff96bbb5),
+      onPrimary: const Color(0xff1d4742),
+      primaryContainer: const Color(0xff345f59),
+      onPrimaryContainer: const Color(0xffdce9e6),
+      secondary: const Color(0xffb3c0c8),
+      onSecondary: const Color(0xff394850),
+      secondaryContainer: const Color(0xff50616b),
+      onSecondaryContainer: const Color(0xffe6ecef),
+      tertiary: const Color(0xffdcb978),
+      onTertiary: const Color(0xff4d390f),
+      tertiaryContainer: const Color(0xff70582c),
+      onTertiaryContainer: const Color(0xfff4e4ca),
+      surface: const Color(0xff182126),
+      onSurface: const Color(0xffdfe7e9),
+      onSurfaceVariant: const Color(0xffb3c0c8),
+      outline: const Color(0xff85949a),
+      outlineVariant: const Color(0xff435057),
+      surfaceDim: const Color(0xff182126),
+      surfaceBright: const Color(0xff3e4a4f),
+      surfaceContainerLowest: const Color(0xff11191d),
+      surfaceContainerLow: const Color(0xff20292d),
+      surfaceContainer: const Color(0xff243034),
+      surfaceContainerHigh: const Color(0xff2d3a3e),
+      surfaceContainerHighest: const Color(0xff38464a),
+    );
+  }
+
+  static ColorScheme _chineseLiterature8LightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffd49b54),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffa56d28),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xfff1dfc4),
+      onPrimaryContainer: const Color(0xff402808),
+      secondary: const Color(0xff777269),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffe8e4dc),
+      onSecondaryContainer: const Color(0xff46433d),
+      tertiary: const Color(0xffb22c2d),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffeedbda),
+      onTertiaryContainer: const Color(0xff4a1517),
+      surface: const Color(0xfff7f5f0),
+      onSurface: const Color(0xff2b2b2b),
+      onSurfaceVariant: const Color(0xff7a736e),
+      outline: const Color(0xff9b948e),
+      outlineVariant: const Color(0xffe6e2d8),
+      surfaceDim: const Color(0xffe1ded5),
+      surfaceBright: const Color(0xfffdfbf7),
+      surfaceContainerLowest: const Color(0xfffdfbf7),
+      surfaceContainerLow: const Color(0xfffaf8f3),
+      surfaceContainer: const Color(0xfff5f3ed),
+      surfaceContainerHigh: const Color(0xffeeece5),
+      surfaceContainerHighest: const Color(0xffe6e2d8),
+    );
+  }
+
+  static ColorScheme _chineseLiterature8DarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffd49b54),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffd49b54),
+      onPrimary: const Color(0xff402808),
+      primaryContainer: const Color(0xff65451f),
+      onPrimaryContainer: const Color(0xfff6dfbc),
+      secondary: const Color(0xffb7b2aa),
+      onSecondary: const Color(0xff35332f),
+      secondaryContainer: const Color(0xff45443f),
+      onSecondaryContainer: const Color(0xffddd7cf),
+      tertiary: const Color(0xffd59f9b),
+      onTertiary: const Color(0xff4a1517),
+      tertiaryContainer: const Color(0xff6c2829),
+      onTertiaryContainer: const Color(0xffeedbda),
+      surface: const Color(0xff18191c),
+      onSurface: const Color(0xffe5e2dc),
+      onSurfaceVariant: const Color(0xff8e8c88),
+      outline: const Color(0xff76736f),
+      outlineVariant: const Color(0xff41413f),
+      surfaceDim: const Color(0xff18191c),
+      surfaceBright: const Color(0xff3b3d40),
+      surfaceContainerLowest: const Color(0xff121315),
+      surfaceContainerLow: const Color(0xff1d1e21),
+      surfaceContainer: const Color(0xff23252a),
+      surfaceContainerHigh: const Color(0xff2d2f33),
+      surfaceContainerHighest: const Color(0xff383a3e),
+    );
+  }
+
+  static ColorScheme _chineseLiterature9LightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffc93756),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffc93756),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xfff8dde3),
+      onPrimaryContainer: const Color(0xff641329),
+      secondary: const Color(0xff789262),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffdfe8d5),
+      onSecondaryContainer: const Color(0xff39452e),
+      tertiary: const Color(0xfff0c239),
+      onTertiary: const Color(0xff352700),
+      tertiaryContainer: const Color(0xfff9edbd),
+      onTertiaryContainer: const Color(0xff574700),
+      surface: const Color(0xfff8f6f2),
+      onSurface: const Color(0xff262626),
+      onSurfaceVariant: const Color(0xff65615c),
+      outline: const Color(0xff88827c),
+      outlineVariant: const Color(0xffded8cf),
+      surfaceDim: const Color(0xffe2dfd8),
+      surfaceBright: const Color(0xffffffff),
+      surfaceContainerLowest: const Color(0xffffffff),
+      surfaceContainerLow: const Color(0xfffcfaf7),
+      surfaceContainer: const Color(0xfff8f6f2),
+      surfaceContainerHigh: const Color(0xffefede7),
+      surfaceContainerHighest: const Color(0xffe5e2da),
+    );
+  }
+
+  static ColorScheme _chineseLiterature9DarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff065279),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff63bbd0),
+      onPrimary: const Color(0xff003543),
+      primaryContainer: const Color(0xff065279),
+      onPrimaryContainer: const Color(0xffbfeaf3),
+      secondary: const Color(0xffaabd98),
+      onSecondary: const Color(0xff2d3b22),
+      secondaryContainer: const Color(0xff4b5f3e),
+      onSecondaryContainer: const Color(0xffdfe8d5),
+      tertiary: const Color(0xffefca63),
+      onTertiary: const Color(0xff574700),
+      tertiaryContainer: const Color(0xff776300),
+      onTertiaryContainer: const Color(0xfff9edbd),
+      surface: const Color(0xff181b1c),
+      onSurface: const Color(0xffe5e2da),
+      onSurfaceVariant: const Color(0xffc7c2b8),
+      outline: const Color(0xff918c82),
+      outlineVariant: const Color(0xff47473f),
+      surfaceDim: const Color(0xff181b1c),
+      surfaceBright: const Color(0xff3d4242),
+      surfaceContainerLowest: const Color(0xff121516),
+      surfaceContainerLow: const Color(0xff202425),
+      surfaceContainer: const Color(0xff252929),
+      surfaceContainerHigh: const Color(0xff2f3434),
+      surfaceContainerHighest: const Color(0xff3a3f3f),
+    );
+  }
+
   static final blackMythWukong = FeechTheme(
     name: "Black Myth: Wukong",
     lightThemeData: buildM3EThemeData(
@@ -1062,6 +1334,74 @@ class FeechThemeCollection {
       colorScheme: _chineseLiterature5DarkScheme(),
       baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
       baselinePlainFontFamilyFallback: ["packages/feech_font_youyuan/YouYuan"],
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+  );
+  static final chineseLiterature6 = FeechTheme(
+    name: "Chinese Literature 6",
+    lightThemeData: buildM3EThemeData(
+      colorScheme: _chineseLiterature6LightScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: ["packages/feech_font_li/LiShu"],
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+    darkThemeData: buildM3EThemeData(
+      colorScheme: _chineseLiterature6DarkScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: ["packages/feech_font_li/LiShu"],
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+  );
+  static final chineseLiterature7 = FeechTheme(
+    name: "Chinese Literature 7",
+    lightThemeData: buildM3EThemeData(
+      colorScheme: _chineseLiterature7LightScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: [
+        "packages/feech_font_fangsong/FangSong",
+      ],
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+    darkThemeData: buildM3EThemeData(
+      colorScheme: _chineseLiterature7DarkScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: [
+        "packages/feech_font_fangsong/FangSong",
+      ],
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+  );
+  static final chineseLiterature8 = FeechTheme(
+    name: "Chinese Literature 8",
+    lightThemeData: buildM3EThemeData(
+      colorScheme: _chineseLiterature8LightScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: [
+        "packages/feech_font_fangsong/FangSong",
+      ],
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+    darkThemeData: buildM3EThemeData(
+      colorScheme: _chineseLiterature8DarkScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: [
+        "packages/feech_font_fangsong/FangSong",
+      ],
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+  );
+  static final chineseLiterature9 = FeechTheme(
+    name: "Chinese Literature 9",
+    lightThemeData: buildM3EThemeData(
+      colorScheme: _chineseLiterature9LightScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: ["packages/feech_font_kai/KaiTi"],
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+    darkThemeData: buildM3EThemeData(
+      colorScheme: _chineseLiterature9DarkScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: ["packages/feech_font_kai/KaiTi"],
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
