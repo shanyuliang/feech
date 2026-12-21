@@ -1357,17 +1357,13 @@ class FeechThemeCollection {
     lightThemeData: buildM3EThemeData(
       colorScheme: _chineseLiterature7LightScheme(),
       baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: [
-        "packages/feech_font_fangsong/FangSong",
-      ],
+      baselinePlainFontFamilyFallback: ["packages/feech_font_hei/HeiTi"],
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
     darkThemeData: buildM3EThemeData(
       colorScheme: _chineseLiterature7DarkScheme(),
       baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: [
-        "packages/feech_font_fangsong/FangSong",
-      ],
+      baselinePlainFontFamilyFallback: ["packages/feech_font_hei/HeiTi"],
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
