@@ -854,6 +854,21 @@ class FeechThemeCollection {
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
+  static final chineseLiterature3 = FeechTheme(
+    name: "Chinese Literature 3",
+    lightThemeData: buildM3EThemeData(
+      colorScheme: _uberLightScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: ["packages/feech_font_hei/HeiTi"],
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+    darkThemeData: buildM3EThemeData(
+      colorScheme: _uberDarkScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: ["packages/feech_font_hei/HeiTi"],
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+  );
   static final christmas = FeechTheme(
     name: "Christmas",
     lightThemeData: buildM3EThemeData(
@@ -961,17 +976,6 @@ class FeechThemeCollection {
     darkThemeData: buildM3EThemeData(
       colorScheme: _sunbreakDarkScheme(),
       baselinePlainFontFamily: "packages/feech_font_en/CinzelDecorative",
-    ),
-  );
-  static final uber = FeechTheme(
-    name: "Uber",
-    lightThemeData: buildM3EThemeData(
-      colorScheme: _uberLightScheme(),
-      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-    ),
-    darkThemeData: buildM3EThemeData(
-      colorScheme: _uberDarkScheme(),
-      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
     ),
   );
 }
