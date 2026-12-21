@@ -8,12 +8,16 @@ import '../models/theme/feech_theme_spacing.dart';
 ThemeData buildM3EThemeData({
   ColorScheme? colorScheme,
   String? baselinePlainFontFamily,
+  List<String>? baselinePlainFontFamilyFallback,
   String? baselinePlainFontPackage,
   String? baselineBrandFontFamily,
+  List<String>? baselineBrandFontFamilyFallback,
   String? baselineBrandFontPackage,
   String? emphasizedPlainFontFamily,
+  List<String>? emphasizedPlainFontFamilyFallback,
   String? emphasizedPlainFontPackage,
   String? emphasizedBrandFontFamily,
+  List<String>? emphasizedBrandFontFamilyFallback,
   String? emphasizedBrandFontPackage,
   FeechThemeLanguageCategory languageCategory =
       FeechThemeLanguageCategory.englishLike,
@@ -22,6 +26,7 @@ ThemeData buildM3EThemeData({
     useMaterial3: true,
     colorScheme: colorScheme,
     fontFamily: baselinePlainFontFamily,
+    fontFamilyFallback: baselinePlainFontFamilyFallback,
     package: baselinePlainFontPackage,
     typography: Typography.material2025(),
     extensions: [
@@ -34,6 +39,8 @@ ThemeData buildM3EThemeData({
     useMaterial3: true,
     colorScheme: colorScheme,
     fontFamily: baselineBrandFontFamily ?? baselinePlainFontFamily,
+    fontFamilyFallback:
+        baselineBrandFontFamilyFallback ?? baselinePlainFontFamilyFallback,
     package: baselineBrandFontPackage ?? baselinePlainFontPackage,
     typography: Typography.material2025(),
   );
@@ -41,6 +48,8 @@ ThemeData buildM3EThemeData({
     useMaterial3: true,
     colorScheme: colorScheme,
     fontFamily: emphasizedPlainFontFamily ?? baselinePlainFontFamily,
+    fontFamilyFallback:
+        emphasizedPlainFontFamilyFallback ?? baselinePlainFontFamilyFallback,
     package: emphasizedPlainFontPackage ?? baselinePlainFontPackage,
     typography: Typography.material2025(),
   );
@@ -51,6 +60,10 @@ ThemeData buildM3EThemeData({
         emphasizedBrandFontFamily ??
         baselineBrandFontFamily ??
         baselinePlainFontFamily,
+    fontFamilyFallback:
+        emphasizedBrandFontFamilyFallback ??
+        baselineBrandFontFamilyFallback ??
+        baselinePlainFontFamilyFallback,
     package:
         emphasizedBrandFontPackage ??
         baselineBrandFontPackage ??
