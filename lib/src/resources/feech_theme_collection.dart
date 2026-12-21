@@ -818,16 +818,14 @@ class FeechThemeCollection {
     name: "Chinese Literature",
     lightThemeData: buildM3EThemeData(
       colorScheme: _lightScheme(),
-      baselinePlainFontFamily: "NotoSans",
-      baselinePlainFontFamilyFallback: ["LiShu"],
-      baselinePlainFontPackage: "feech_font_li",
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: ["packages/feech_font_li/LiShu"],
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
     darkThemeData: buildM3EThemeData(
       colorScheme: _darkScheme(),
-      baselinePlainFontFamily: "NotoSans",
-      baselinePlainFontFamilyFallback: ["LiShu"],
-      baselinePlainFontPackage: "feech_font_li",
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: ["packages/feech_font_li/LiShu"],
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
@@ -835,16 +833,14 @@ class FeechThemeCollection {
     name: "Chinese Paladin 1",
     lightThemeData: buildM3EThemeData(
       colorScheme: _chinesePaladin1LightScheme(),
-      baselinePlainFontFamily: "NotoSans",
-      baselinePlainFontFamilyFallback: ["KaiTi"],
-      baselinePlainFontPackage: "feech_font_kai",
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: ["packages/feech_font_kai/KaiTi"],
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
     darkThemeData: buildM3EThemeData(
       colorScheme: _chinesePaladin1DarkScheme(),
-      baselinePlainFontFamily: "NotoSans",
-      baselinePlainFontFamilyFallback: ["KaiTi"],
-      baselinePlainFontPackage: "feech_font_kai",
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+      baselinePlainFontFamilyFallback: ["packages/feech_font_kai/KaiTi"],
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
