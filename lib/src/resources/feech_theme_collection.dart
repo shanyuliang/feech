@@ -814,18 +814,37 @@ class FeechThemeCollection {
       baselineBrandFontPackage: "feech_font_en",
     ),
   );
+  static final chineseLiterature = FeechTheme(
+    name: "Chinese Literature",
+    lightThemeData: buildM3EThemeData(
+      colorScheme: _lightScheme(),
+      baselinePlainFontFamily: "Roboto",
+      baselinePlainFontFamilyFallback: ["LiShu"],
+      baselinePlainFontPackage: "feech_font_li",
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+    darkThemeData: buildM3EThemeData(
+      colorScheme: _darkScheme(),
+      baselinePlainFontFamily: "Roboto",
+      baselinePlainFontFamilyFallback: ["LiShu"],
+      baselinePlainFontPackage: "feech_font_li",
+      languageCategory: FeechThemeLanguageCategory.dense,
+    ),
+  );
   static final chinesePaladin1 = FeechTheme(
     name: "Chinese Paladin 1",
     lightThemeData: buildM3EThemeData(
       colorScheme: _chinesePaladin1LightScheme(),
-      baselinePlainFontFamily: "YouYuan",
-      baselinePlainFontPackage: "feech_font_youyuan",
+      baselinePlainFontFamily: "Roboto",
+      baselinePlainFontFamilyFallback: ["KaiTi"],
+      baselinePlainFontPackage: "feech_font_kai",
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
     darkThemeData: buildM3EThemeData(
       colorScheme: _chinesePaladin1DarkScheme(),
-      baselinePlainFontFamily: "YouYuan",
-      baselinePlainFontPackage: "feech_font_youyuan",
+      baselinePlainFontFamily: "Roboto",
+      baselinePlainFontFamilyFallback: ["KaiTi"],
+      baselinePlainFontPackage: "feech_font_kai",
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
@@ -948,21 +967,6 @@ class FeechThemeCollection {
       colorScheme: _simplesScheme(),
       baselinePlainFontFamily: "SourceSans3",
       baselinePlainFontPackage: "feech_font_en",
-    ),
-  );
-  static final simplifiedChinese = FeechTheme(
-    name: "Simplified Chinese",
-    lightThemeData: buildM3EThemeData(
-      colorScheme: _lightScheme(),
-      baselinePlainFontFamily: "LiShu",
-      baselinePlainFontPackage: "feech_font_li",
-      languageCategory: FeechThemeLanguageCategory.dense,
-    ),
-    darkThemeData: buildM3EThemeData(
-      colorScheme: _darkScheme(),
-      baselinePlainFontFamily: "LiShu",
-      baselinePlainFontPackage: "feech_font_li",
-      languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
   static final sunbreak = FeechTheme(
