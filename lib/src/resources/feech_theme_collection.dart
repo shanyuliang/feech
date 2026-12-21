@@ -730,6 +730,74 @@ class FeechThemeCollection {
     );
   }
 
+  static ColorScheme _uberLightScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xff000000),
+      brightness: Brightness.light,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xff000000),
+      onPrimary: const Color(0xffffffff),
+      primaryContainer: const Color(0xffe8e8e8),
+      onPrimaryContainer: const Color(0xff000000),
+      secondary: const Color(0xff276ef1),
+      onSecondary: const Color(0xffffffff),
+      secondaryContainer: const Color(0xffd8e5ff),
+      onSecondaryContainer: const Color(0xff002d73),
+      tertiary: const Color(0xff05a357),
+      onTertiary: const Color(0xffffffff),
+      tertiaryContainer: const Color(0xffb8f4cf),
+      onTertiaryContainer: const Color(0xff00391c),
+      error: const Color(0xffd50000),
+      onError: const Color(0xffffffff),
+      errorContainer: const Color(0xffffdad6),
+      onErrorContainer: const Color(0xff410002),
+      surface: const Color(0xffffffff),
+      onSurface: const Color(0xff000000),
+      onSurfaceVariant: const Color(0xff545454),
+      outline: const Color(0xff767676),
+      outlineVariant: const Color(0xffd6d6d6),
+      shadow: const Color(0xff000000),
+      scrim: const Color(0xff000000),
+      inverseSurface: const Color(0xff161616),
+      inversePrimary: const Color(0xffffffff),
+    );
+  }
+
+  static ColorScheme _uberDarkScheme() {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xffffffff),
+      brightness: Brightness.dark,
+    );
+    return scheme.copyWith(
+      primary: const Color(0xffffffff),
+      onPrimary: const Color(0xff000000),
+      primaryContainer: const Color(0xff303030),
+      onPrimaryContainer: const Color(0xffffffff),
+      secondary: const Color(0xff89afff),
+      onSecondary: const Color(0xff002d73),
+      secondaryContainer: const Color(0xff174ea6),
+      onSecondaryContainer: const Color(0xffd8e5ff),
+      tertiary: const Color(0xff6ee7a8),
+      onTertiary: const Color(0xff00391c),
+      tertiaryContainer: const Color(0xff006e3a),
+      onTertiaryContainer: const Color(0xffb8f4cf),
+      error: const Color(0xffffb4ab),
+      onError: const Color(0xff690005),
+      errorContainer: const Color(0xff93000a),
+      onErrorContainer: const Color(0xffffdad6),
+      surface: const Color(0xff000000),
+      onSurface: const Color(0xffffffff),
+      onSurfaceVariant: const Color(0xffbcbcbc),
+      outline: const Color(0xff8c8c8c),
+      outlineVariant: const Color(0xff3d3d3d),
+      shadow: const Color(0xff000000),
+      scrim: const Color(0xff000000),
+      inverseSurface: const Color(0xffffffff),
+      inversePrimary: const Color(0xff000000),
+    );
+  }
+
   static final blackMythWukong = FeechTheme(
     name: "Black Myth: Wukong",
     lightThemeData: buildM3EThemeData(
@@ -771,8 +839,8 @@ class FeechThemeCollection {
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
-  static final chinesePaladin1 = FeechTheme(
-    name: "Chinese Paladin 1",
+  static final chineseLiterature2 = FeechTheme(
+    name: "Chinese Literature 2",
     lightThemeData: buildM3EThemeData(
       colorScheme: _chinesePaladin1LightScheme(),
       baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
@@ -893,6 +961,17 @@ class FeechThemeCollection {
     darkThemeData: buildM3EThemeData(
       colorScheme: _sunbreakDarkScheme(),
       baselinePlainFontFamily: "packages/feech_font_en/CinzelDecorative",
+    ),
+  );
+  static final uber = FeechTheme(
+    name: "Uber",
+    lightThemeData: buildM3EThemeData(
+      colorScheme: _uberLightScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
+    ),
+    darkThemeData: buildM3EThemeData(
+      colorScheme: _uberDarkScheme(),
+      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
     ),
   );
 }
