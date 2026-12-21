@@ -818,14 +818,14 @@ class FeechThemeCollection {
     name: "Chinese Literature",
     lightThemeData: buildM3EThemeData(
       colorScheme: _lightScheme(),
-      baselinePlainFontFamily: "Roboto",
+      baselinePlainFontFamily: "NotoSans",
       baselinePlainFontFamilyFallback: ["LiShu"],
       baselinePlainFontPackage: "feech_font_li",
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
     darkThemeData: buildM3EThemeData(
       colorScheme: _darkScheme(),
-      baselinePlainFontFamily: "Roboto",
+      baselinePlainFontFamily: "NotoSans",
       baselinePlainFontFamilyFallback: ["LiShu"],
       baselinePlainFontPackage: "feech_font_li",
       languageCategory: FeechThemeLanguageCategory.dense,
@@ -835,14 +835,14 @@ class FeechThemeCollection {
     name: "Chinese Paladin 1",
     lightThemeData: buildM3EThemeData(
       colorScheme: _chinesePaladin1LightScheme(),
-      baselinePlainFontFamily: "Roboto",
+      baselinePlainFontFamily: "NotoSans",
       baselinePlainFontFamilyFallback: ["KaiTi"],
       baselinePlainFontPackage: "feech_font_kai",
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
     darkThemeData: buildM3EThemeData(
       colorScheme: _chinesePaladin1DarkScheme(),
-      baselinePlainFontFamily: "Roboto",
+      baselinePlainFontFamily: "NotoSans",
       baselinePlainFontFamilyFallback: ["KaiTi"],
       baselinePlainFontPackage: "feech_font_kai",
       languageCategory: FeechThemeLanguageCategory.dense,
