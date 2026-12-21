@@ -1,11 +1,13 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:signals_flutter/signals_flutter.dart';
 
-import '../models/app_themes.dart';
 import '../models/theme/feech_theme.dart';
-import '../support/feech_theme_collection.dart';
+import '../resources/feech_theme_collection.dart';
+
+part 'app_themes_signal.freezed.dart';
 
 class AppThemesSignal extends Signal<AppThemes> {
-  AppThemesSignal()
+  AppThemesSignal({AppThemes appThemes = const AppThemes()})
     : super(
         AppThemes(
           currentTheme: FeechThemeCollection.simplifiedChinese,
@@ -33,3 +35,9 @@ class AppThemesSignal extends Signal<AppThemes> {
     value = value.copyWith(currentTheme: theme);
   }
 }
+
+@freezed
+class const AppThemes({
+  final FeechTheme? currentTheme,
+  final List<FeechTheme> availableThemes = const [],
+}) with _$AppThemes;
