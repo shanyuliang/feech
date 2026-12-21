@@ -1040,13 +1040,13 @@ class FeechThemeCollection {
     lightThemeData: buildM3EThemeData(
       colorScheme: _chineseLiterature4LightScheme(),
       baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: ["packages/feech_font_song/SongTi"],
+      baselinePlainFontFamilyFallback: ["packages/feech_font_hei/HeiTi"],
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
     darkThemeData: buildM3EThemeData(
       colorScheme: _chineseLiterature4DarkScheme(),
       baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: ["packages/feech_font_song/SongTi"],
+      baselinePlainFontFamilyFallback: ["packages/feech_font_hei/HeiTi"],
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
