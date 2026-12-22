@@ -5,13 +5,11 @@ import '../../support/state_status.dart';
 
 part 'camera_meta.freezed.dart';
 
-@Freezed()
-abstract class CameraMeta with _$CameraMeta {
-  const factory CameraMeta({
-    List<CameraDescription>? cameraDescriptions,
-    CameraDescription? selectedCameraDescription,
-    CameraController? selectedCameraController,
-    String? imagePath,
-    @Default(StateStatus.initial) StateStatus stateStatus,
-  }) = _CameraMeta;
-}
+@freezed
+class const CameraMeta({
+  final List<CameraDescription>? cameraDescriptions,
+  final CameraDescription? selectedCameraDescription,
+  final CameraController? selectedCameraController,
+  final String? imagePath,
+  final StateStatus stateStatus = StateStatus.initial,
+}) with _$CameraMeta;

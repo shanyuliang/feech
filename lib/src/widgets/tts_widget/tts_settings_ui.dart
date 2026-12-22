@@ -1,49 +1,50 @@
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:signals_flutter/signals_flutter.dart';
 
-import '../../providers/tts_provider.dart';
+import '../../signals/tts_signal.dart';
 
-class TtsSettingsUI extends ConsumerStatefulWidget {
-  const TtsSettingsUI({super.key});
+class TtsSettingsUI extends SignalStatefulWidget {
+  final TtsSignal ttsSignal;
+  const TtsSettingsUI({super.key, required this.ttsSignal});
 
   @override
-  ConsumerState<ConsumerStatefulWidget> createState() => _TtsSettingsUIState();
+  State<StatefulWidget> createState() => _TtsSettingsUIState();
 }
 
-class _TtsSettingsUIState extends ConsumerState<TtsSettingsUI> {
+class _TtsSettingsUIState extends State<TtsSettingsUI> {
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.all(8.0),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Text("Settings - Text to Speech", style: Theme.of(context).textTheme.titleMedium),
-          const SizedBox(height: 8),
-          _buildSelectedLocale(),
-          _buildSelectedVoice(),
-        ],
-      ),
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Text(
+          "Settings - Text to Speech",
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
+        const SizedBox(height: 8),
+        _buildSelectedLocale(),
+        _buildSelectedVoice(),
+      ],
     );
   }
 
   Widget _buildSelectedLocale() {
-    final selectedLocaleId = ref.watch(ttsProvider).value?.selectedLocaleId;
+    final selectedLocaleId = widget.ttsSignal.value.value?.selectedLocaleId;
     return ListTile(
       leading: const Icon(Icons.language_outlined),
       title: Text(selectedLocaleId ?? ''),
       subtitle: const Text('Language'),
       trailing: const Icon(Icons.chevron_right_outlined),
       onTap: () async {
-        final tts = ref.read(ttsProvider).value;
+        final tts = widget.ttsSignal.value.value;
         if (tts != null) {
-          final selectedLocaleId = await context.pushNamed<String>(
+          final newSelectedLocaleId = await context.pushNamed<String>(
             "ttsSelectLocaleDialog",
             extra: tts.getSupportedLocales(),
           );
-          if (selectedLocaleId != null) {
-            ref.read(ttsProvider.notifier).setSelectedLocaleId(selectedLocaleId);
+          if (newSelectedLocaleId != null) {
+            widget.ttsSignal.setSelectedTtsLocaleId(newSelectedLocaleId);
           }
         }
       },
@@ -51,21 +52,21 @@ class _TtsSettingsUIState extends ConsumerState<TtsSettingsUI> {
   }
 
   Widget _buildSelectedVoice() {
-    final selectedVoiceId = ref.watch(ttsProvider).value?.selectedVoiceId;
+    final selectedVoiceId = widget.ttsSignal.value.value?.selectedVoiceId;
     return ListTile(
       leading: const Icon(Icons.settings_voice_outlined),
       title: Text(selectedVoiceId ?? ''),
       subtitle: const Text('Voice'),
       trailing: const Icon(Icons.chevron_right_outlined),
       onTap: () async {
-        final tts = ref.read(ttsProvider).value;
+        final tts = widget.ttsSignal.value.value;
         if (tts != null) {
-          final selectedVoiceId = await context.pushNamed<String>(
+          final newSelectedVoiceId = await context.pushNamed<String>(
             "ttsSelectVoiceDialog",
             extra: tts.getSupportedVoices(tts.selectedLocaleId),
           );
-          if (selectedVoiceId != null) {
-            ref.read(ttsProvider.notifier).setSelectedVoiceId(selectedVoiceId);
+          if (newSelectedVoiceId != null) {
+            widget.ttsSignal.setSelectedTtsVoiceId(newSelectedVoiceId);
           }
         }
       },

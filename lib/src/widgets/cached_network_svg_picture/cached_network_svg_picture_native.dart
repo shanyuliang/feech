@@ -1,14 +1,14 @@
 import 'dart:io';
 
-import 'package:feech/src/support/app_cache_manager.dart';
-import 'package:feech/src/support/network/app_client.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:signals_flutter/signals_flutter.dart';
 
-import '../../providers/svg_file_provider.dart';
+import '../../signals/svg_file_signal.dart';
+import '../../support/app_cache_manager.dart';
+import '../../support/network/app_client.dart';
 
-class CachedNetworkSvgPicture extends ConsumerWidget {
+class CachedNetworkSvgPicture extends SignalWidget {
   final String url;
   final Map<String, String>? headers;
   final double? width;
@@ -23,6 +23,7 @@ class CachedNetworkSvgPicture extends ConsumerWidget {
   final bool excludeFromSemantics;
   final Clip clipBehavior;
   final Color? backgroundColor;
+  final SvgFileSignal svgFileSignal;
 
   CachedNetworkSvgPicture({
     super.key,
@@ -40,17 +41,28 @@ class CachedNetworkSvgPicture extends ConsumerWidget {
     this.excludeFromSemantics = false,
     this.clipBehavior = Clip.antiAlias,
     this.backgroundColor,
-  }) : colorFilter = colorFilter ?? (backgroundColor != null ? ColorFilter.mode(backgroundColor, BlendMode.dstOver) : null);
+  }) : colorFilter =
+           colorFilter ??
+           (backgroundColor != null
+               ? ColorFilter.mode(backgroundColor, BlendMode.dstOver)
+               : null),
+       svgFileSignal = SvgFileSignal(
+         appCacheManager: AppCacheManager(httpClient: AppClient()),
+         svgLink: url,
+         headers: headers,
+       );
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final asyncUrlAndFile = ref.watch(svgFileProvider(appCacheManager: AppCacheManager(httpClient: AppClient()), svgLink: url, headers: headers));
-    return asyncUrlAndFile.when(
+  Widget build(BuildContext context) {
+    final asyncUrlAndFile = svgFileSignal.value;
+    return asyncUrlAndFile.map(
       loading: () {
-        return loadingBuilder?.call(context) ?? _cachedSvgPictureDefaultPlaceholder(context);
+        return loadingBuilder?.call(context) ??
+            _cachedSvgPictureDefaultPlaceholder(context);
       },
       error: (Object error, StackTrace stackTrace) {
-        return errorBuilder?.call(context) ?? _cachedSvgPictureDefaultPlaceholder(context);
+        return errorBuilder?.call(context) ??
+            _cachedSvgPictureDefaultPlaceholder(context);
       },
       data: ((String, File?) urlAndFile) {
         final file = urlAndFile.$2;
@@ -61,7 +73,8 @@ class CachedNetworkSvgPicture extends ConsumerWidget {
             height: height,
             fit: fit,
             alignment: alignment,
-            placeholderBuilder: loadingBuilder ?? _cachedSvgPictureDefaultPlaceholder,
+            placeholderBuilder:
+                loadingBuilder ?? _cachedSvgPictureDefaultPlaceholder,
             colorFilter: colorFilter,
             allowDrawingOutsideViewBox: allowDrawingOutsideViewBox,
             semanticsLabel: semanticsLabel,
@@ -69,7 +82,8 @@ class CachedNetworkSvgPicture extends ConsumerWidget {
             clipBehavior: clipBehavior,
           );
         } else {
-          return errorBuilder?.call(context) ?? _cachedSvgPictureDefaultPlaceholder(context);
+          return errorBuilder?.call(context) ??
+              _cachedSvgPictureDefaultPlaceholder(context);
         }
       },
     );

@@ -1,13 +1,14 @@
 import 'dart:developer' as developer;
 
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:signals_flutter/signals_flutter.dart';
 import 'package:speech_to_text/speech_to_text.dart';
 
 import '../../constants.dart';
-import '../../providers/stt_provider.dart';
+import '../../signals/stt_signal.dart';
 
-class SttWidget extends ConsumerStatefulWidget {
+class SttWidget extends SignalStatefulWidget {
+  final SttSignal sttSignal;
   final SpeechStatusListener? onStatus;
   final SpeechErrorListener? onError;
   final SpeechResultListener? onResult;
@@ -15,6 +16,7 @@ class SttWidget extends ConsumerStatefulWidget {
 
   const SttWidget({
     super.key,
+    required this.sttSignal,
     this.onStatus,
     this.onError,
     this.onResult,
@@ -22,10 +24,11 @@ class SttWidget extends ConsumerStatefulWidget {
   });
 
   @override
-  ConsumerState<ConsumerStatefulWidget> createState() => _SttWidgetState();
+  State<StatefulWidget> createState() => _SttWidgetState();
 }
 
-class _SttWidgetState extends ConsumerState<SttWidget> with SingleTickerProviderStateMixin {
+class _SttWidgetState extends State<SttWidget>
+    with SingleTickerProviderStateMixin {
   late AnimationController _animationController;
   late Animation _colorTween;
 
@@ -38,7 +41,10 @@ class _SttWidgetState extends ConsumerState<SttWidget> with SingleTickerProvider
       upperBound: 1.0,
       duration: const Duration(milliseconds: 300),
     );
-    _colorTween = ColorTween(begin: Colors.green, end: Colors.redAccent).animate(_animationController);
+    _colorTween = ColorTween(
+      begin: Colors.green,
+      end: Colors.redAccent,
+    ).animate(_animationController);
   }
 
   @override
@@ -84,13 +90,21 @@ class _SttWidgetState extends ConsumerState<SttWidget> with SingleTickerProvider
     );
     if (speech.isAvailable) {
       if (speech.isNotListening) {
-        speech.listen(onResult: widget.onResult, localeId: ref.watch(sttProvider).value?.selectedLocale?.localeId);
+        speech.listen(
+          onResult: widget.onResult,
+          listenOptions: SpeechListenOptions(
+            localeId: widget.sttSignal.value.value?.selectedLocale?.localeId,
+          ),
+        );
       } else {
         speech.stop();
       }
     } else {
       if (widget.debugLogDiagnostics) {
-        developer.log("SttWidget The user has denied the use of speech recognition.", name: debugTag);
+        developer.log(
+          "SttWidget The user has denied the use of speech recognition.",
+          name: debugTag,
+        );
       }
     }
   }

@@ -1,62 +1,57 @@
 import 'package:flutter/widgets.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod/misc.dart';
+import 'package:signals_flutter/signals_flutter.dart';
 
-import '../providers/app_initialise_provider.dart';
+import '../signals/app_initialise_signal.dart';
 
-class AppInitialiseWidget extends ConsumerStatefulWidget {
-  /// [initialiseList] is a list of `provider.notifier` or `asyncProvider.future`
-  final List<ProviderBase> initialiseList;
-  final int minWaitDurationInMilliseconds;
-  final bool debugLogDiagnostics;
+class AppInitialiseWidget extends SignalStatefulWidget {
   final Widget Function(BuildContext context) loadedChild;
   final Widget Function(BuildContext context)? loadingChild;
   final Widget Function(BuildContext context)? loadErrorChild;
   final VoidCallback? onLoading;
   final VoidCallback? onLoadError;
   final VoidCallback? onLoaded;
+  final bool debugLogDiagnostics;
+  final AppInitialiseSignal appInitialiseSignal;
 
-  const AppInitialiseWidget({
+  AppInitialiseWidget({
     super.key,
-    required this.initialiseList,
+    List<FutureSignal> initialiseList = const [],
+    int minWaitDurationInMilliseconds = 0,
+    bool inOrder = false,
     required this.loadedChild,
     this.loadingChild,
     this.loadErrorChild,
-    this.minWaitDurationInMilliseconds = 0,
     this.onLoading,
     this.onLoadError,
     this.onLoaded,
     this.debugLogDiagnostics = false,
-  });
+  }) : appInitialiseSignal = AppInitialiseSignal(
+         initialiseList: initialiseList,
+         minWaitDurationInMilliseconds: minWaitDurationInMilliseconds,
+         inOrder: inOrder,
+         debugLogDiagnostics: debugLogDiagnostics,
+       );
 
   @override
-  ConsumerState<ConsumerStatefulWidget> createState() => _AppInitialiseWidgetState();
+  State<StatefulWidget> createState() => _AppInitialiseWidgetState();
 }
 
-class _AppInitialiseWidgetState extends ConsumerState<AppInitialiseWidget> {
+class _AppInitialiseWidgetState extends State<AppInitialiseWidget> {
   @override
   Widget build(BuildContext context) {
-    return ref
-        .watch(
-          appInitialiseProvider(
-            initialiseList: widget.initialiseList,
-            minWaitDurationInMilliseconds: widget.minWaitDurationInMilliseconds,
-            debugLogDiagnostics: widget.debugLogDiagnostics,
-          ),
-        )
-        .when(
-          data: (_) {
-            widget.onLoaded?.call();
-            return widget.loadedChild.call(context);
-          },
-          error: (_, _) {
-            widget.onLoadError?.call();
-            return widget.loadErrorChild?.call(context) ?? const SizedBox.shrink();
-          },
-          loading: () {
-            widget.onLoading?.call();
-            return widget.loadingChild?.call(context) ?? const SizedBox.shrink();
-          },
-        );
+    return widget.appInitialiseSignal.value.map(
+      data: (_) {
+        widget.onLoaded?.call();
+        return widget.loadedChild.call(context);
+      },
+      error: (_, _) {
+        widget.onLoadError?.call();
+        return widget.loadErrorChild?.call(context) ?? const SizedBox.shrink();
+      },
+      loading: () {
+        widget.onLoading?.call();
+        return widget.loadingChild?.call(context) ?? const SizedBox.shrink();
+      },
+    );
   }
 }
