@@ -1273,21 +1273,6 @@ class FeechThemeCollection {
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
-  static final chineseLiterature2 = FeechTheme(
-    name: "Chinese Literature 2",
-    lightThemeData: buildM3EThemeData(
-      colorScheme: _chineseLiterature2LightScheme(),
-      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: ["packages/feech_font_kai/KaiTi"],
-      languageCategory: FeechThemeLanguageCategory.dense,
-    ),
-    darkThemeData: buildM3EThemeData(
-      colorScheme: _chineseLiterature2DarkScheme(),
-      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: ["packages/feech_font_kai/KaiTi"],
-      languageCategory: FeechThemeLanguageCategory.dense,
-    ),
-  );
   static final chineseLiterature3 = FeechTheme(
     name: "Chinese Literature 3",
     lightThemeData: buildM3EThemeData(
@@ -1334,55 +1319,6 @@ class FeechThemeCollection {
       colorScheme: _chineseLiterature5DarkScheme(),
       baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
       baselinePlainFontFamilyFallback: ["packages/feech_font_youyuan/YouYuan"],
-      languageCategory: FeechThemeLanguageCategory.dense,
-    ),
-  );
-  static final chineseLiterature6 = FeechTheme(
-    name: "Chinese Literature 6",
-    lightThemeData: buildM3EThemeData(
-      colorScheme: _chineseLiterature6LightScheme(),
-      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: ["packages/feech_font_li/LiShu"],
-      languageCategory: FeechThemeLanguageCategory.dense,
-    ),
-    darkThemeData: buildM3EThemeData(
-      colorScheme: _chineseLiterature6DarkScheme(),
-      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: ["packages/feech_font_li/LiShu"],
-      languageCategory: FeechThemeLanguageCategory.dense,
-    ),
-  );
-  static final chineseLiterature7 = FeechTheme(
-    name: "Chinese Literature 7",
-    lightThemeData: buildM3EThemeData(
-      colorScheme: _chineseLiterature7LightScheme(),
-      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: ["packages/feech_font_hei/HeiTi"],
-      languageCategory: FeechThemeLanguageCategory.dense,
-    ),
-    darkThemeData: buildM3EThemeData(
-      colorScheme: _chineseLiterature7DarkScheme(),
-      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: ["packages/feech_font_hei/HeiTi"],
-      languageCategory: FeechThemeLanguageCategory.dense,
-    ),
-  );
-  static final chineseLiterature8 = FeechTheme(
-    name: "Chinese Literature 8",
-    lightThemeData: buildM3EThemeData(
-      colorScheme: _chineseLiterature8LightScheme(),
-      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: [
-        "packages/feech_font_fangsong/FangSong",
-      ],
-      languageCategory: FeechThemeLanguageCategory.dense,
-    ),
-    darkThemeData: buildM3EThemeData(
-      colorScheme: _chineseLiterature8DarkScheme(),
-      baselinePlainFontFamily: "packages/feech_font_en/NotoSans",
-      baselinePlainFontFamilyFallback: [
-        "packages/feech_font_fangsong/FangSong",
-      ],
       languageCategory: FeechThemeLanguageCategory.dense,
     ),
   );
